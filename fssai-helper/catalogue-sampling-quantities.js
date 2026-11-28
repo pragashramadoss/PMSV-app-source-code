@@ -349,6 +349,12 @@
     ['06-06-2-rice-flour-for-preparation-of-fortified-rice-kernel-frk',['39','Clause 2.4.6(24A) identifies the rice flour used as the input for making fortified kernels.','https://fssai.gov.in/upload/notifications/2024/10/671b28f9586dfGAZETTE%20NOTIFICATION%20DATED%2021.10.2024.pdf']],
     ['06-06-2-edible-cassava-or-tapioca-flour',['39','Clause 2.4.32 describes flour ground or milled from cassava chips or paste. Tapioca sago is a different sampled article.',cereals]],
     ['06-06-2-water-chestnut-flour-singhare-ka-atta',['39','Clause 2.3.64 defines singhare ka atta as flour ground from dried water chestnuts.','https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_3_Fruit%20%20Vegetable%20products.pdf']],
+    ['06-06-2-solvent-extract-soya-flour',['39','Solvent-extracted soya flour under 2.4.13(1) is ground to powder or grits. Item 39 covers the finished milled product.',cereals+'#page=51']],
+    ['06-06-2-solvent-extracted-groundnut-flour',['39','For the finished groundnut flour defined in 2.4.13(2), use the other milled product entry. Record the solvent-extracted form.',cereals+'#page=51']],
+    ['06-06-2-solvent-extracted-sesame-flour',['39','Clause 2.4.13(3) specifies sesame flour after oil extraction. Use item 39 for the finished flour.',cereals+'#page=52']],
+    ['06-06-2-solvent-extracted-coconut-flour',['39','Clause 2.4.13(4) specifies flour from coconut kernel or copra after oil extraction. Use item 39 for the finished flour.',cereals+'#page=53']],
+    ['06-06-2-solvent-extracted-cotton-seed-flour',['39','Clause 2.4.13(5) specifies cottonseed flour after oil extraction. Use item 39 for the finished flour.',cereals+'#page=54']],
+    ['06-06-2-expeller-pressed-edible-groundnut-flour',['39','For the finished edible groundnut flour defined in 2.4.16, use the other milled product entry. Record the expeller-pressed form.',cereals+'#page=57']],
     ['fssai-2-16-hemp-seed-flour',['39','The hemp seed standard defines this flour as seeds milled to powder, with or without oil extraction.','https://www.fssai.gov.in/upload/notifications/2021/11/619b553646e10Gazette_Notification_Oil_Flour_22_11_2021.pdf']]
   ]);
   for(const [id,[item]] of identities)listed.set(id,item);

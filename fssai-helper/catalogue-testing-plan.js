@@ -1046,6 +1046,10 @@
       for(const row of root.PMSVFormulation?.planRows(key)||[])add('Finished-product formulation',row.status,row);
       const milkArtwork=root.PMSVMilkLogo?.row(key,date);
       if(milkArtwork)add('Pre-packaged artwork',milkArtwork.status,milkArtwork);
+      if(key===root.PMSVCoffee?.blend){
+        const declaration=root.PMSVCoffee.labelRow(date);
+        add('Pre-packaged artwork',declaration.status,declaration);
+      }
       for(const row of root.PMSVLabGuide?.blendTestRows(key)||[])add('Finished blend laboratory sample',row.status,row);
       for(const row of root.PMSVEggResidueReports?.additionalRows(key)||[]){
         add(row.role,row.status,{...row,limit:row.referenceValue,unit:row.referenceUnit});

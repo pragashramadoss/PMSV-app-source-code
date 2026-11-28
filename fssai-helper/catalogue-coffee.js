@@ -46,35 +46,73 @@
   function blendNote(){
     return 'Identify the blend as roasted-ground or instant, and regular or decaffeinated. Check the 51% coffee minimum by mass for ground blends and on dry matter for instant blends. Match the front declaration to the approved recipe. A raw-bean residue report applies only to its sampled ingredient lot.';
   }
+  const directionDate='2026-07-21',effectiveDate='2027-07-01';
+  const productDirection='https://fssai.gov.in/upload/advisories/2021/11/6195ef50cb7b3Letter_Compliance_Coffee_Chicory_18_11_2021.pdf#page=1';
+  const proofFields=['coffeeArtwork','coffeeFront','coffeePdp','coffeeHeight','coffeePrint','chicoryPrint'];
+  const scale=10000000000n;
+  function decimal(value){
+    const text=String(value??'').trim();
+    if(!/^(?:\d{1,12}(?:\.\d{1,10})?|\.\d{1,10})$/.test(text))return null;
+    const [whole,frac='']=text.split('.');
+    return BigInt(whole||'0')*scale+BigInt(frac.padEnd(10,'0'));
+  }
+  function format(n){
+    const fraction=String(n%scale).padStart(10,'0').replace(/0+$/,'');
+    return String(n/scale)+(fraction?'.'+fraction:'');
+  }
+  function percentages(value){
+    const coffee=decimal(value);
+    return coffee!==null&&coffee>0n&&coffee<100n*scale?{coffee,chicory:100n*scale-coffee}:null;
+  }
   function ratio(value){
-    const text=String(value||'').trim();
-    if(!/^\d{1,3}(?:\.\d{1,10})?$/.test(text))return '';
-    const [whole,frac='']=text.split('.'),scale=10n**BigInt(frac.length);
-    const coffee=BigInt(whole)*scale+BigInt(frac||0),chicory=100n*scale-coffee;
-    if(coffee<=0n||chicory<=0n)return '';
-    const format=n=>{
-      const tail=(n%scale).toString().padStart(frac.length,'0').replace(/0+$/,'');
-      return String(n/scale)+(tail?'.'+tail:'');
-    };
-    return 'COFFEE : CHICORY = '+format(coffee)+' : '+format(chicory);
+    const p=percentages(value);
+    return p?'COFFEE : CHICORY = '+format(p.coffee)+' : '+format(p.chicory):'';
+  }
+  function validDate(date){
+    return typeof date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(date)&&Number.isFinite(Date.parse(date))&&new Date(date).toISOString().slice(0,10)===date;
+  }
+  function proofNotes(state,recipe){
+    const revision=String(state.coffeeArtwork||'').trim();
+    if(!revision)return proofFields.slice(1).some(k=>state[k])?'Enter the artwork revision to associate the measurements with the proof.':'';
+    const notes=['Artwork '+revision+'.'];
+    if(state.coffeeFront==='yes')notes.push('Declaration observed on the front.');
+    else if(state.coffeeFront==='no')notes.push('Declaration missing from the front.');
+    else notes.push('Confirm that the declaration is on the front.');
+    const pdp=decimal(state.coffeePdp),height=decimal(state.coffeeHeight);
+    if(pdp===null||pdp===0n)notes.push('Enter the actual positive PDP area in cm².');
+    else{
+      const minimum=pdp>100n*scale?2n:1n;
+      notes.push('PDP '+format(pdp)+' cm². Minimum font height '+minimum+' mm.');
+      if(height===null)notes.push('Measure the smallest font height at print scale.');
+      else notes.push('Measured '+format(height)+' mm, '+(height>=minimum*scale?'meets':'below')+' the minimum.');
+    }
+    const coffee=decimal(state.coffeePrint),chicory=decimal(state.chicoryPrint);
+    if(coffee===null||chicory===null)notes.push('Enter both printed percentages.');
+    else{
+      notes.push('Printed COFFEE '+format(coffee)+'%, CHICORY '+format(chicory)+'%.');
+      if(coffee<=0n||chicory<=0n||coffee+chicory!==100n*scale)notes.push('Review the printed percentages. Both ingredients must be present and the two shares must total 100%.');
+      else if(!recipe)notes.push('Enter the approved two-ingredient recipe to compare the printed shares.');
+      else notes.push(coffee===recipe.coffee&&chicory===recipe.chicory?'Printed shares match the entered recipe.':'Printed shares differ from the entered recipe.');
+    }
+    return notes.join(' ');
   }
   function labelRow(date,state={}){
     const article='Labelling and Display, Schedule II, paragraph 2.2',parameter='Front-of-pack coffee and chicory declaration';
     const base={article,parameter,form:'Packaged coffee–chicory blend',status:'Review front artwork'};
-    if(!/^\d{4}-\d{2}-\d{2}$/.test(date||''))return {...base,notes:'Enter an assessment date to select the applicable wording.',source:gazette+'#page=3'};
+    if(!validDate(date))return {...base,status:'Assessment date needed',notes:'Enter a valid assessment date to select the applicable wording.',source:direction+'#page=2'};
     if(date<'2026-07-01')return {...base,parameter:'Coffee and chicory package declaration',status:'Review pack artwork',notes:'Use the earlier Schedule II declaration for the relevant ground or instant blend.',source:earlier};
-    const source=[gazette+'#page=3',gazette+'#page=4'];
-    let notes='Use the Gazette declaration for the actual ground or instant blend and give both percentages on the front.';
-    if(date>='2026-07-21'){
-      source.push(direction+'#page=1',direction+'#page=2');
-      notes+=' The 21 July direction also permits either a percentage split headed COFFEE : CHICORY, or a clearly discernible graphic giving both percentages. It applies pending final notification.';
-      if(selected(blend,state)){
-        const preview=ratio(state.coffeePct);
-        if(preview)notes+=' Draft from the entered recipe percentages: '+preview+'.';
-        else if(state.coffeePct?.trim())notes+=' Enter the coffee share as a decimal percentage above 0 and below 100 for a two-ingredient blend.';
-      }
+    if(date<directionDate)return {...base,notes:'Use the 2025 Gazette front declaration for the actual ground or instant blend and give both percentages.',source:[gazette+'#page=3',gazette+'#page=4'].join(' | ')};
+    const planning=date<effectiveDate;
+    const notes=[planning?'The 21 July 2026 direction holds the 2025 notification in abeyance. Continue declaring the coffee and chicory percentages on the label. The following front and font checks are for artwork planning until 1 July 2027.':'The 21 July 2026 direction specifies this front declaration from 1 July 2027 for ground and instant coffee–chicory mixtures.'];
+    notes.push('Show COFFEE …%, CHICORY …% on the front. Minimum font height is 1 mm for a PDP up to and including 100 cm² and 2 mm above 100 cm².');
+    if(selected(blend,state)){
+      const p=percentages(state.coffeePct);
+      if(p)notes.push('Recipe preview: COFFEE '+format(p.coffee)+'%, CHICORY '+format(p.chicory)+'%.');
+      else if(state.coffeePct)notes.push('Enter a valid coffee percentage above 0 and below 100.');
+      const proof=proofNotes(state,p);
+      if(proof)notes.push(proof);
     }
-    return {...base,notes,source:source.join(' | ')};
+    return {...base,status:planning?'Artwork planning for 1 July 2027':'Front declaration in force from 1 July 2027',notes:notes.join(' '),source:[direction+'#page=1',direction+'#page=2',productDirection,earlier].join(' | ')};
   }
   function rawBeanRow(id){
     const section=root.PMSV_REVIEW_REGISTER.pesticideReview;
@@ -84,5 +122,5 @@
       status:id===blend?'Ingredient sample only':'Confirm raw bean sample',limit,unit:'mg/kg',notes:'Apply to the identified lot of '+article+'. Record the sampling stage and laboratory report. Roasted, extracted and blended samples require a separate residue assessment.',
       source:section.sources.gazette+'#page='+page};
   }
-  root.PMSVCoffee=Object.freeze({blend,ids,profiles,selected,ratio,blendNote,labelRow,rawBeanRow,chapter});
+  root.PMSVCoffee=Object.freeze({blend,ids,profiles,selected,ratio,blendNote,labelRow,rawBeanRow,chapter,directionDate,effectiveDate,validDate,proofFields});
 })(globalThis);

@@ -8,7 +8,7 @@
   const list = root.PMSV_CATALOGUE || [];
   const ids = new Set(list.map(p => p.id));
   const ayurveda=root.PMSVAyurvedaPlan,powders=root.PMSVPowderStandards,coffee=root.PMSVCoffee;
-  const valid = E?.date === '2026-11-20' && R && registry?.latestRound === 170 && spice?.products.size===registry.finishedSampleReview?.spiceMicroProducts && egg?.products.size===registry.finishedSampleReview?.eggMicroProducts && registry.carobReview?.referenceRows === 3 && registry.sampleScopeReview?.referenceRows === 35 && registry.catechuReview?.referenceRows === 2 && registry.additiveSolventReview?.products === 4 && registry.openProductReview?.products === 12 && registry.polyolReview?.referenceRows === 9 && registry.singharaReview?.criteria===8 && sulphites?.profiles.size===registry.sulphiteReview?.products && plan?.openScope().size === registry.firstSourceReview?.pending && registry.saltAndIngredientReview?.saltSampleCriteria === 4 && registry.importAndFormReview?.metalRows?.length === 6 && composition?.sampleProfiles.size === 2 && registry.ingredientReview?.silverId === P?.silverId && coffee?.profiles.size === 3 && registry.coffeeReview?.forms === 10 && powders?.products.size === 6 && registry.powderReview?.comparisons === 26 && registry.sugarReview?.metalRow === 'Pb2' && root.PMSVRecipeSamples?.ids?.length === 6 && registry.recipeSampleReview?.criteria === 11 && registry.casingReview?.casingCriteria === 20 && registry.botanicalReview?.criteria === 18 && registry.additiveMetalReview?.criteria === 12 && ayurveda && registry.ayurvedaPlanReview?.rules?.length === 10 && registry.childCropReview?.criteria === 15 && registry.spiceFoodReview?.products === 2 && registry.dextrinReview?.productId === P?.dextrinId && registry.cocoaMixReview?.namingRows === 11 && cocoaMix && registry.lactoseReview?.comparisons === 6 && registry.vendingPlanReview?.entries === 74 && water && registry.groupPesticideReview?.comparisons === 9 && registry.firstSourceReview?.withRoute === 524 && registry.metalReportingReview?.products === 533 && registry.multiMetalReview?.products === 533 && registry.toxinLabReview?.products === 533 && registry.measuredPlanReview?.products === 533 && registry.worksheetPlanEvidenceReview?.products === 533 && registry.contaminantEditionReview?.products === 533 && registry.veterinaryEditionReview?.seafoodProducts === 24 && registry.residueTestingPlanReview?.products === 533 && plan?.available && registry.testingPlanReview?.products === 533 && composition?.profiles.size === registry.variantCompositionReview?.products && registry.shelfLifeReview?.products===533 && L && registry.lotDateReview?.products===533 && registry.dateMarkingReview?.products===533 && T && registry.batchSiteReview?.products===533 && S && registry.smallPackReview?.products===533 && O && registry.ingredientOrderReview?.products===533 && Q?.requestColumns?.length===3 && registry.recipeRequestReview?.products===533 && registry.ingredientPercentageReview?.products===533 && registry.ethyleneOxideReview?.products===533 && Y && registry.spicePanelReview?.marketedProducts===36 && X && registry.pesticideReview?.gazetteRows===1098 && V && registry.veterinaryReview?.toleranceRows===358 && P?.fields?.length && registry.metalPanelReview?.rows===382 && C?.fields?.length && registry.cropArticleReview?.sourceRows===45 && root.PMSVMetalScope && root.PMSVBroadContaminants && registry.records?.length === 137 &&
+  const valid = E?.date === '2026-11-20' && R && registry?.latestRound === 171 && spice?.products.size===registry.finishedSampleReview?.spiceMicroProducts && egg?.products.size===registry.finishedSampleReview?.eggMicroProducts && registry.carobReview?.referenceRows === 3 && registry.sampleScopeReview?.referenceRows === 35 && registry.catechuReview?.referenceRows === 2 && registry.additiveSolventReview?.products === 4 && registry.openProductReview?.products === 12 && registry.polyolReview?.referenceRows === 9 && registry.singharaReview?.criteria===8 && sulphites?.profiles.size===registry.sulphiteReview?.products && plan?.openScope().size === registry.firstSourceReview?.pending && registry.saltAndIngredientReview?.saltSampleCriteria === 4 && registry.importAndFormReview?.metalRows?.length === 6 && composition?.sampleProfiles.size === 2 && registry.ingredientReview?.silverId === P?.silverId && coffee?.profiles.size === 3 && registry.coffeeReview?.forms === 10 && powders?.products.size === 6 && registry.powderReview?.comparisons === 26 && registry.sugarReview?.metalRow === 'Pb2' && root.PMSVRecipeSamples?.ids?.length === 6 && registry.recipeSampleReview?.criteria === 11 && registry.casingReview?.casingCriteria === 20 && registry.botanicalReview?.criteria === 18 && registry.additiveMetalReview?.criteria === 12 && ayurveda && registry.ayurvedaPlanReview?.rules?.length === 10 && registry.childCropReview?.criteria === 15 && registry.spiceFoodReview?.products === 2 && registry.dextrinReview?.productId === P?.dextrinId && registry.cocoaMixReview?.namingRows === 11 && cocoaMix && registry.lactoseReview?.comparisons === 6 && registry.vendingPlanReview?.entries === 74 && water && registry.groupPesticideReview?.comparisons === 9 && registry.firstSourceReview?.withRoute === 524 && registry.metalReportingReview?.products === 533 && registry.multiMetalReview?.products === 533 && registry.toxinLabReview?.products === 533 && registry.measuredPlanReview?.products === 533 && registry.worksheetPlanEvidenceReview?.products === 533 && registry.contaminantEditionReview?.products === 533 && registry.veterinaryEditionReview?.seafoodProducts === 24 && registry.residueTestingPlanReview?.products === 533 && plan?.available && registry.testingPlanReview?.products === 533 && composition?.profiles.size === registry.variantCompositionReview?.products && registry.shelfLifeReview?.products===533 && L && registry.lotDateReview?.products===533 && registry.dateMarkingReview?.products===533 && T && registry.batchSiteReview?.products===533 && S && registry.smallPackReview?.products===533 && O && registry.ingredientOrderReview?.products===533 && Q?.requestColumns?.length===3 && registry.recipeRequestReview?.products===533 && registry.ingredientPercentageReview?.products===533 && registry.ethyleneOxideReview?.products===533 && Y && registry.spicePanelReview?.marketedProducts===36 && X && registry.pesticideReview?.gazetteRows===1098 && V && registry.veterinaryReview?.toleranceRows===358 && P?.fields?.length && registry.metalPanelReview?.rows===382 && C?.fields?.length && registry.cropArticleReview?.sourceRows===45 && root.PMSVMetalScope && root.PMSVBroadContaminants && registry.records?.length === 137 &&
     ['culinarySauceReview','tomatoSoybeanReview','tomatoJuiceReview','cannedTomatoReview','thermalPackReview','fruitCocktailReview','vegetableMealReview','gingerPasteReview','tomatoConcentrateReview'].every(k=>registry[k]) && ids.size === 533 && list.length === ids.size &&
     [E.products,R.products].every(rows => Object.keys(rows).length === ids.size && [...ids].every(id => Object.hasOwn(rows,id))) &&
     [...ids].every(id => {
@@ -30,7 +30,7 @@
   const lab=root.PMSVLabGuide, importDocs=root.PMSVImportDocuments;
   const broad=root.PMSVBroadContaminants;
   const sampling=root.PMSVSamplingQuantities, formulation=root.PMSVFormulation;
-  const fields = [...(egg?.fields||[]),...(spice?.fields||[]),'microForm','microFormRef','microPh','microPhRef',...(root.PMSVMilkLogo?.fields||[]),...(root.PMSVEggResidueReports?.fields||[]),...(root.PMSVCocoaGrades?.fields||[]),...(root.PMSVCacaoResidues?.reviewFields||[]),...(formulation?.chocolateFields||[]),...(formulation?.assayFields||[]),'dispatchRow',...(sampling?.lotFields||[]),...broad.reportFields,...(importDocs?.fields||[]),'drySpecies',...(lab?.basisFields||[]),...(lab?.beanFields||[]),...(sulphites?.fields||[]),'ingredientSubtype','coffeeForm','coffeePct','compVariant','compSweetener','lotDateDraft','batchSiteDraft','smallPackDraft','orderDraft','quidDraft','reference','article','note','criterion','result','unitConfirmed','compReport','pack','commodityKey','broadForm','broadRef','metalForm','metalFormRef','metalPack','metalPackRef','mercuryArticle','mercuryArticleRef',...(C?.fields||[]),...(P?.fields||[]),...(V?.fields||[]),...(X?.fields||[]),...(Y?.fields||[]),...(water?.fields||[]),...(ayurveda?.fields||[]),...(cocoaMix?.fields||[])];
+  const fields = [...(egg?.fields||[]),...(spice?.fields||[]),'microForm','microFormRef','microPh','microPhRef',...(root.PMSVMilkLogo?.fields||[]),...(root.PMSVEggResidueReports?.fields||[]),...(root.PMSVCocoaGrades?.fields||[]),...(root.PMSVCacaoResidues?.reviewFields||[]),...(formulation?.chocolateFields||[]),...(formulation?.assayFields||[]),'dispatchRow',...(sampling?.lotFields||[]),...broad.reportFields,...(importDocs?.fields||[]),'drySpecies',...(lab?.basisFields||[]),...(lab?.beanFields||[]),...(sulphites?.fields||[]),'ingredientSubtype','coffeeForm','coffeePct',...(coffee?.proofFields||[]),'compVariant','compSweetener','lotDateDraft','batchSiteDraft','smallPackDraft','orderDraft','quidDraft','reference','article','note','criterion','result','unitConfirmed','compReport','pack','commodityKey','broadForm','broadRef','metalForm','metalFormRef','metalPack','metalPackRef','mercuryArticle','mercuryArticleRef',...(C?.fields||[]),...(P?.fields||[]),...(V?.fields||[]),...(X?.fields||[]),...(Y?.fields||[]),...(water?.fields||[]),...(ayurveda?.fields||[]),...(cocoaMix?.fields||[])];
   const portal = 'https://foodocopoeia.fssai.gov.in/home.aspx';
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
   const human = name => String(name || '').replace(/_/g,' ').replace(/^./, c => c.toUpperCase());
@@ -469,9 +469,18 @@
     const pages=form?form.source.split(' | ').map(u=>href(u,'Product standard p. '+u.split('#page=')[1])).join(' '):'';
     const label=id===coffee.blend?coffee.labelRow(state.vetDate,state):null;
     const held=form?.rows.filter(r=>r.review).map(r=>'<p>'+esc(r.spec.parameter)+' · '+esc(r.review)+'</p>').join('')||'';
-    const artwork=label?'<h5>Coffee and chicory on the front of the pack</h5><p data-coffee-label>'+esc(label.notes)+'</p>'+
-      label.source.split(' | ').map(u=>href(u,(u.includes('Direction')?'Direction':'Label provision')+' p. '+u.split('#page=')[1])).join(' ')+
-      (form&&state.vetDate>='2026-07-21'?'<label>Coffee percentage from approved two-ingredient recipe<input inputmode="decimal" maxlength="14" data-ws-field="coffeePct" value="'+esc(state.coffeePct)+'"></label>':''):'';
+    let artwork='';
+    if(label){
+      const input=(key,title,numeric=false)=>'<label>'+esc(title)+'<input data-ws-field="'+key+'" '+(numeric?'inputmode="decimal" maxlength="23"':'maxlength="140"')+' value="'+esc(state[key])+'"></label>';
+      artwork='<h5>Coffee–chicory pack declaration</h5><label>Artwork assessment date<input type="date" data-coffee-date value="'+esc(state.vetDate)+'"></label>';
+      if(form&&coffee.validDate(state.vetDate)&&state.vetDate>=coffee.directionDate){
+        artwork+=input('coffeePct','Coffee in the approved two-ingredient recipe (%)',true)+input('coffeeArtwork','Artwork revision or proof reference')+
+          '<label>Percentage declaration on the front<select data-ws-field="coffeeFront"><option value="">Select after checking the proof</option><option value="yes"'+(state.coffeeFront==='yes'?' selected':'')+'>Present</option><option value="no"'+(state.coffeeFront==='no'?' selected':'')+'>Absent</option></select></label>'+
+          input('coffeePdp','Actual principal display panel area (cm²)',true)+input('coffeeHeight','Smallest font height in the declaration at print scale (mm)',true)+
+          input('coffeePrint','Printed coffee (%)',true)+input('chicoryPrint','Printed chicory (%)',true);
+      }
+      artwork+='<p role="status" data-coffee-label>'+esc(label.notes)+'</p>'+label.source.split(' | ').map(u=>href(u,(u.includes('6a604e4037173')?'21 July direction':u.includes('6195ef50')?'Coffee–chicory product declaration':'Labelling regulation')+' p. '+u.split('#page=')[1])).join(' ');
+    }
     return '<h4>Coffee and chicory checks</h4>'+selector+pages+held+artwork+measurement(id);
   }
   function variantTable(id) {
@@ -700,7 +709,7 @@
       });
     }
     node.addEventListener('input',e=>{
-      const el=e.target,k=el.matches('[data-plan-vet-date],[data-sampling-date],[data-milk-date]')?'vetDate':el.dataset.wsField;
+      const el=e.target,k=el.matches('[data-plan-vet-date],[data-sampling-date],[data-milk-date],[data-coffee-date]')?'vetDate':el.dataset.wsField;
       if(el.hasAttribute('data-plan-total-as'))node.querySelector('[data-plan-as-result]').textContent=plan.fishOilScreen(el.value);
       if(el.hasAttribute('data-ws-add'))node.querySelector('[data-ws-add-results]').innerHTML=addResults(id,el.value);
       if(el.hasAttribute('data-ws-category-add'))node.querySelector('[data-ws-category-results]').innerHTML=categoryResults(id,el.value);
@@ -873,20 +882,22 @@
       if(coffee.profiles.has(id)){
         const panel=node.querySelector('[data-coffee-panel]');
         if(k==='coffeeForm'&&previous!==state.coffeeForm){
-          for(const field of ['criterion','result','compReport','unitConfirmed','coffeePct'])state[field]='';
+          for(const field of ['criterion','result','compReport','unitConfirmed','coffeePct',...coffee.proofFields])state[field]='';
           panel.innerHTML=coffeePanel(id);
           panel.querySelector('[data-ws-field="coffeeForm"]').focus();
           if(id==='coffee'&&state.pestRole!=='ingredient')X.update(node,id,k,state,previous);
         }
-        if(id===coffee.blend&&k==='reference'&&previous.trim()&&previous!==state.reference){
-          state.coffeePct='';
-          const pct=panel.querySelector('[data-ws-field="coffeePct"]');
-          if(pct)pct.value='';
-          panel.querySelector('[data-coffee-label]').textContent=coffee.labelRow(state.vetDate,state).notes;
+        if(id===coffee.blend){
+          const clear=k==='reference'?['coffeePct',...coffee.proofFields]:k==='coffeeArtwork'?coffee.proofFields.slice(1):[];
+          if(previous&&previous!==state[k])for(const field of clear){
+            state[field]='';
+            const input=panel.querySelector('[data-ws-field="'+field+'"]');
+            if(input)input.value='';
+          }
+          if(k==='coffeePct'||k==='reference'||coffee.proofFields.includes(k))panel.querySelector('[data-coffee-label]').textContent=coffee.labelRow(state.vetDate,state).notes;
         }
-        if(k==='coffeePct')panel.querySelector('[data-coffee-label]').textContent=coffee.labelRow(state.vetDate,state).notes;
         if(k==='vetDate')panel.innerHTML=coffeePanel(id);
-        if(['coffeeForm','coffeePct','vetDate'].includes(k))refreshPlan();
+        if(['coffeeForm','coffeePct','vetDate',...coffee.proofFields].includes(k))refreshPlan();
       }
       if(formulation?.productRules.has(id)&&(k==='compVariant'||formulation.assayFields.includes(k))){
         const panel=node.querySelector('[data-formulation]');
@@ -961,7 +972,7 @@
       if(k==='vetDate'){
         C.update(node,id,k,state,previous);
         if(id===P.sajjiId||id===P.catechuId||id===P.carobId||plan.metalEdition(previous)!==plan.metalEdition(state.vetDate))P.update(node,id,k,state,previous);
-        for(const input of node.querySelectorAll('[data-plan-vet-date],[data-sampling-date],[data-milk-date],[data-ws-field="vetDate"]'))input.value=state.vetDate;
+        for(const input of node.querySelectorAll('[data-plan-vet-date],[data-sampling-date],[data-milk-date],[data-coffee-date],[data-ws-field="vetDate"]'))input.value=state.vetDate;
       }
       if(k.startsWith('panelKhar')||(id===P.sajjiId&&k==='vetDate')||['metalForm','metalFormRef','mercuryArticle','mercuryArticleRef','panel_Hg','panel_HgRef','panelFpc','panelFpcRef'].includes(k)){
         const result=root.PMSVBroadContaminants.scope(id,state.broadForm,state.broadRef,state).h;

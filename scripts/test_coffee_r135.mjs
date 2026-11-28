@@ -32,9 +32,40 @@ const state={coffeeForm:'instant',coffeePct:'70.25'};
 assert.equal(C.ratio('70.25'),'COFFEE : CHICORY = 70.25 : 29.75');
 for(const bad of ['','100','110','0','-1','NaN','80/20'])assert.equal(C.ratio(bad),'');
 for(const [date,show] of [['2026-06-30',false],['2026-07-01',false],['2026-07-20',false],['2026-07-21',true],['2026-11-24',true]]){
-  const r=C.labelRow(date,state);assert.equal(r.source.includes('Direction'),show);assert.equal(r.notes.includes('70.25 : 29.75'),show);
+  const r=C.labelRow(date,state);assert.equal(r.source.includes('Direction'),show);assert.equal(r.notes.includes('COFFEE 70.25%, CHICORY 29.75%'),show);
 }
-assert(C.labelRow('2026-11-24',{coffeePct:'80'}).notes.indexOf('80 : 20')<0);
+assert(!C.labelRow('2026-11-24',{coffeePct:'80'}).notes.includes('COFFEE 80%'));
+const proof={...state,coffeeArtwork:'Proof 17',coffeeFront:'yes',coffeePdp:'100',coffeeHeight:'1',coffeePrint:'70.25',chicoryPrint:'29.750'};
+for(const date of ['2026-07-21','2026-11-28','2026-12-01','2027-06-30','2027-07-01']){
+  const row=C.labelRow(date,proof),planning=date<'2027-07-01';
+  assert.equal(row.status.startsWith('Artwork planning'),planning);
+  assert.equal(row.notes.includes('in abeyance'),planning);
+  assert.match(row.notes,/COFFEE 70.25%, CHICORY 29.75%/);
+  assert.match(row.notes,/Printed shares match the entered recipe/);
+  assert.match(row.notes,/Minimum font height 1 mm. Measured 1 mm, meets the minimum/);
+  assert.doesNotMatch(row.notes,/percentage split headed|discernible graphic|70.25 :/);
+}
+for(const [pdp,height,outcome] of [['99.9','0.9999999999','below'],['100.0000000000','1','meets'],['100.0000000001','1.9999999999','below'],['101','2','meets']]){
+  const r=C.labelRow('2027-07-01',{...proof,coffeePdp:pdp,coffeeHeight:height});
+  assert(r.notes.includes(outcome+' the minimum'));
+}
+for(const date of ['','2026-02-30','2027-07-01x'])assert.equal(C.labelRow(date,proof).status,'Assessment date needed');
+const review=overrides=>C.labelRow('2027-07-01',{...proof,...overrides}).notes;
+assert.match(review({coffeeFront:'no'}),/missing from the front/);
+assert.match(review({coffeeHeight:''}),/Measure the smallest/);
+assert.match(review({coffeePdp:'0'}),/positive PDP/);
+assert.match(review({chicoryPrint:''}),/Enter both printed/);
+assert.match(review({coffeePrint:'75',chicoryPrint:'25'}),/differ from the entered recipe/);
+assert.match(review({coffeePrint:'75'}),/must total 100%/);
+assert.doesNotMatch(review({coffeeArtwork:''}),/meets the minimum/);
+assert.doesNotMatch(C.labelRow('2026-07-20',proof).notes,/Proof 17|font height/);
+assert(P.coffeeRows(C.blend,'2026-11-28',proof).some(r=>r[9].includes('Proof 17')));
+assert(!P.coffeeRows(null,'2026-11-28',proof).some(r=>r[9].includes('Proof 17')));
+for(const date of ['2026-11-28','2026-12-01']){
+  const open=P.openProductRows(C.blend,date).find(r=>r[3]==='Pre-packaged artwork');
+  assert.equal(open[4],C.labelRow(date).status);
+  assert.equal(open[10],C.labelRow(date).notes);
+}
 const check=(id,form,role)=>X.current(id,{coffeeForm:form,pestRole:role,pestMatrix:'coffee'}).options.some(r=>r.serial===129);
 assert(check('coffee','green','product'));assert(!check('coffee','roasted_ground','product'));
 assert(!check(C.blend,'instant','product'));assert(check(C.blend,'instant','ingredient'));

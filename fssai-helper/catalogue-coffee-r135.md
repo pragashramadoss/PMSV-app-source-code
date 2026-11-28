@@ -16,7 +16,7 @@ For water-soluble ash in decaffeinated roasted and ground coffee, the 2019 Gazet
 
 ## Front of the pack
 
-The August 2025 Gazette specifies declarations for ground and instant coffee–chicory packs with effect from 1 July 2026. FSSAI's direction of 21 July 2026 also permits a coffee-to-chicory percentage split or a clearly discernible graphic showing both percentages on the front. The direction applies pending final notification. The worksheet previews the split using the entered two-ingredient recipe. A sample or lot result and an artwork percentage are recorded independently. [Gazette, PDF pp. 3–4](https://www.fssai.gov.in/upload/notifications/2025/08/689d8d163d422coffee%20chicory_gazette.pdf#page=3) · [FSSAI direction, PDF pp. 1–2](https://www.fssai.gov.in/upload/advisories/2026/07/6a604e4037173Direction_Coffee%20Chicory.pdf#page=2)
+Updated in R171. The July 2026 direction held the 2025 front declaration in abeyance and set 1 July 2027 for the revised front wording and font heights. Use the dated worksheet for the pack being reviewed. [R171 artwork check](catalogue-coffee-artwork-flour-sampling-r171.md). [Gazette, PDF pp. 3–4](https://www.fssai.gov.in/upload/notifications/2025/08/689d8d163d422coffee%20chicory_gazette.pdf#page=3) · [FSSAI direction, PDF pp. 1–2](https://www.fssai.gov.in/upload/advisories/2026/07/6a604e4037173Direction_Coffee%20Chicory.pdf#page=2)
 
 ## Raw coffee-bean sample
 

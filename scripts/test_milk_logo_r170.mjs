@@ -34,7 +34,7 @@ for(const d of [cur,next]){
   assert.equal(lab.blendTestRows(bean,{coffeeForm:'instant'})[0].article,'2.10.4.2');
   assert(p.gapEvidence(bean,d).sources.includes('page=590'));
   const open=p.openProductRows(null,d);
-  assert.equal(open.filter(r=>r[3]==='Pre-packaged artwork').length,2);
+  assert.equal(open.filter(r=>r[3]==='Pre-packaged artwork'&&r[6]==='Milk logo · scope and artwork').length,2);
   assert.equal(open.filter(r=>r[3]==='Finished blend laboratory sample'&&r[6]==='Ochratoxin'&&!r[7]).length,2);
 }
 console.log('92 product decisions, four exact PDP bands, colour, 2028 commencement, private measurements and both coffee forms verified.');

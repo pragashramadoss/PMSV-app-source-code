@@ -53,6 +53,17 @@ for(const [id,[item,,source]] of g.identities){
   assert.equal(r.key,item);
   assert(r.source.includes(source));
 }
+for(const name of ['solvent-extract-soya','solvent-extracted-groundnut','solvent-extracted-sesame','solvent-extracted-coconut','solvent-extracted-cotton-seed','expeller-pressed-edible-groundnut']){
+  const id='06-06-2-'+name+'-flour';
+  for(const date of [current,'2026-12-01','2027-04-01']){
+    const record=g.decision(id,date);
+    assert.deepEqual([record.key,record.quantity,record.unit],['39',500,'g']);
+    assert(record.source.includes('Lab_Sample_Regulations.pdf#page=4'));
+    assert(record.source.includes('Cereal_products.pdf#page='));
+  }
+}
+assert.equal(g.decision('04-04-1-groundnut-kernel-deshelled',current).key,'31');
+assert.equal(g.decision('04-04-1-coconut-milk-powder',current).quantity,'');
 const sample={dispatchPurpose:'domestic',dispatchLot:'Egg powder / E1',dispatchUnspecified:'yes',dispatchAmount:'350',dispatchUnit:'g',dispatchEvidence:'FA consultation Q17',dispatchRecordDate:current};
 let entry=g.exportRows(unknown,current,sample)[1];
 assert.equal(entry[6],'');assert.equal(entry[12],'4 parts');assert.equal(entry[13],'350');assert.equal(entry[15],'Food Analyst consultation');
