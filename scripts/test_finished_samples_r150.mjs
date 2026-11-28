@@ -14,7 +14,7 @@ const plan=ctx.PMSVTestingPlan,ws=ctx.PMSVCatalogueWorksheets;
 assert(ws.available);
 assert.equal(g.profiles.size,reg.productProfiles);
 assert.equal(Array.from(g.profiles.values()).flatMap(p=>p.methods).length,reg.methodReferences);
-for(const [date,count] of [['2026-11-26',237],['2026-12-01',315]]){
+for(const [date,count] of [['2026-11-26',240],['2026-12-01',318]]){
   const summary=ws.sourceSummaryRows(date).slice(1);
   assert.equal(summary.length,533);
   assert.equal(new Set(summary.map(r=>r[0])).size,533);
@@ -37,14 +37,16 @@ for(const [date,count] of [['2026-11-26',237],['2026-12-01',315]]){
   assert(guidance.every(r=>!r[7]&&!r[8]&&g.isRecognitionSource(r[14])));
   assert(!g.isRecognitionSource('https://example.com/#page=32'));
   const methods=rows.filter(r=>r[4]==='Analytical reference');
-  assert.equal(methods.length,34);
+  assert.equal(methods.length,26);
+  assert.equal(rows.filter(r=>r[4]===g.consultationStatus).length,8);
+  assert.equal(rows.filter(r=>r[4]===g.codexStatus).length,3);
   const controls=rows.filter(r=>r[4]==='Codex prevention guidance');
   assert.equal(controls.length,reg.preventionReferences);
   assert(controls.every(r=>r.slice(7,13).every(v=>v==='')&&g.isControlSource(r[14])));
   assert(!g.isControlSource(controls[0][14]+'&other=1'));
   for(const id of new Set(rows.map(r=>r[0]))){
     const exported=plan.exportRows(id,date).slice(1).filter(r=>r[2]===g.referenceArea);
-    const refs=rows.filter(r=>r[0]===id&&['Analytical reference','Codex prevention guidance','Laboratory recognition guidance','Dry-basis calculation','FSSAI laboratory parameter for the blend'].includes(r[4]));
+    const refs=rows.filter(r=>r[0]===id&&[g.codexStatus,g.consultationStatus,'Analytical reference','Codex prevention guidance','Laboratory recognition guidance','Dry-basis calculation','FSSAI laboratory parameter for the blend'].includes(r[4]));
     assert.equal(exported.length,refs.length);
     assert(exported.every(r=>r[7]===''&&r[8]===''&&refs.some(v=>v[3]===r[4]&&v[5]===r[5]&&v[6]===r[3]&&v[14]===r[14]&&r[9].includes(v[15]))));
   }
@@ -62,6 +64,36 @@ for(const [date,count] of [['2026-11-26',237],['2026-12-01',315]]){
 }
 assert.equal(g.rows(null,'2010-01-01').length,1);
 assert.equal(g.rows('coffee').length,1);
+const mass=plan.routeIds.cocoa, chocolate='05-05-1-chocolate';
+const mix='05-05-1-dry-mixtures-of-cocoa-and-sugars',powder='05-05-1-cocoa-powder';
+for(const date of ['2026-11-28','2026-12-01']){
+  const [columns,...methods]=g.cocoaMethodRows(date);
+  assert.equal(methods.length,reg.cocoaMethodMappings);
+  assert.equal(methods.filter(r=>r[6]===g.consultationStatus).length,reg.cocoaConsultationMethods);
+  assert.equal(methods.filter(r=>r[6]===g.codexStatus).length,reg.cocoaCodexMappings);
+  assert(methods.every(r=>r.length===columns.length&&r[2]===date&&r[9].includes('#page=')));
+  for(const [id,count] of [[mass,11],[chocolate,7],[powder,1],[mix,1]]){
+    assert.equal(methods.filter(r=>r[0]===id).length,count);
+    const refs=plan.exportRows(id,date).filter(r=>[g.codexStatus,g.consultationStatus].includes(r[6]));
+    assert.equal(refs.length,count);
+    for(const r of refs){
+      assert.equal(r[7],'');assert.equal(r[8],'');
+      assert(methods.some(m=>m[0]===id&&m[4]===r[5]&&m[5]===r[3]&&m[6]===r[6]&&r[14].split(' | ')[0]===m[9]));
+    }
+  }
+  const shell=methods.filter(r=>r[0]===mass&&r[6]===g.codexStatus&&r[4].includes('shell'));
+  assert.deepEqual(Array.from(shell,r=>r[5]),['AOAC 968.10','AOAC 970.23']);
+  assert(methods.filter(r=>r[6]===g.consultationStatus).every(r=>r[10].includes('26062024.pdf')));
+  assert(methods.filter(r=>r[0]===mix||r[0]===powder).every(r=>r[4]==='Moisture'&&r[9].endsWith('#page=17')));
+  const fat=methods.find(r=>r[0]===chocolate&&r[4]==='Vegetable fat other than cocoa butter');
+  assert.match(fat[8],/detects.*percentage.*GC-FID.*milk-fat correction/);
+  assert(fat[10].endsWith('#page=10'));
+  assert.equal(g.referenceEntries(g.bean,undefined,date).filter(r=>r.status===g.codexStatus).length,0);
+}
+assert.equal(g.methodsFor(mass,'2024-06-25').length,0);
+assert.equal(g.methodsFor(mass,'2024-06-26').length,8);
+assert.equal(g.methodsFor(mass,'2026-07-09').length,8);
+assert.equal(g.methodsFor(mass,'2026-07-10').length,11);
 const s={beanTotal:'100',beanSample:'C-150',beanMould:'4',beanSlaty:'8',beanInsect:'2',beanGermFlat:'4'};
 assert.equal(g.countResults(s).length,reg.beanCountChecks);
 assert(g.countResults(s).every(r=>r.status==='At or below maximum'));

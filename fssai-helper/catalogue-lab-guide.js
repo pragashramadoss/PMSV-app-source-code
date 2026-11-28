@@ -9,6 +9,16 @@
   const files='https://fssai.gov.in/upload/uploadfiles/files/';
   const coffeeManual=files+'Manual%20of%20Methods%20of%20Analysis%20for%20Beverages%20Tea%2C%20Coffee%20and%20Chicory.pdf';
   const cocoaManual=files+'Manual%20of%20methods-sugar%20and%20confectionary%20including%20sweetening%20agent.pdf';
+  const consultationNotice=files+'Notice%20for%20comments_26062024.pdf#page=1';
+  const codexDocs='https://codex.fao.org/docs/codexlibraries/standardsdocument/';
+  const codexMethods=codexDocs+'cxs_234e-pdf-401.pdf';
+  const chocolateMethod=codexDocs+'cxs_087e-pdf-60.pdf#page=10';
+  const cocoaMethodSources=new Set([codexMethods+'#page=16',codexMethods+'#page=17',chocolateMethod]);
+  const isCocoaMethodSource=url=>cocoaMethodSources.has(url);
+  const chocolate='05-05-1-chocolate', cocoaPowder='05-05-1-cocoa-powder', cocoaMix='05-05-1-dry-mixtures-of-cocoa-and-sugars';
+  const cocoaProducts=new Set([cocoa,chocolate,cocoaPowder,cocoaMix]);
+  const consultationStatus='FSSAI consultation method · final adoption unverified';
+  const codexStatus='Codex analytical method · international reference';
   const beeManual=files+'Manual%20of%20Honey%20and%20Other%20bee%20Hive%20Products_05082024.pdf';
   const dairyManual=files+'Manual-Dairy-Revision1.pdf';
   const cerealManual=files+'Manual-Cereals-Revision1.pdf';
@@ -18,8 +28,8 @@
   function profile(id,article,sample,boundary,reference){
     profiles.set(id,{article,sample,boundary,reference,methods:[]});
   }
-  function method(id,form,parameter,code,locator,url,note,variants){
-    profiles.get(id).methods.push({form,parameter,code,locator,url,note,variants});
+  function method(id,form,parameter,code,locator,url,note,variants,details){
+    profiles.get(id).methods.push({form,parameter,code,locator,url,note,variants,...details});
   }
 
   const ground=['regular_roasted_ground','decaffeinated_roasted_ground'];
@@ -42,18 +52,42 @@
 
   profile(coconut,'2.3.63','Dried coconut milk','Check moisture on the powder, fat on a dry basis, free fatty acids in the extracted fat as lauric acid, and bulk density in g/mL. Trace the kernel and any carrier separately.',root.PMSVPowderStandards.products.get(coconut).gazette);
   profile(bean,'2.3.54','Whole fermented and dried cocoa beans','Use the count of examined beans for the four defect percentages, and mass for moisture. Record germinated and flat beans together, counting a bean once within this combined class.',source('food-54',29));
-  profile(cocoa,'2.7.8','Cocoa mass or liquor, or pressed cake','Keep shell alone distinct from shell plus germ. Check the material, the analyte actually reported and the fat-free dry matter or alkali-free basis before using a result.',cocoaManual);
-  method(cocoa,'Mass, liquor or cake','Shell and germ on fat-free dry matter','04C.031:2024','printed pp. 74–79',cocoaManual,'Request the fat-free dry-matter result. The product standard lists this separately from shell only.');
-  method(cocoa,'Mass, liquor or cake','Shell on an alkali-free basis','04C.032:2024','printed pp. 80–84',cocoaManual,'The method heading names shell and germ. The standard specifies shell only on this basis. Confirm the laboratory measured shell only before comparing.');
-
+  const cocoaChapter='https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_7%20%28Sweets%20and%20Confectionary%29.pdf';
+  profile(cocoa,'2.7.8','Cocoa mass or liquor, or pressed cake','Record the sampled material, whether the laboratory measured shell alone or shell plus germ, and the reporting basis. The 2024 FSSAI sweets manual was circulated for public comment.',cocoaChapter+'#page=13');
+  profile(chocolate,'2.7.4','Finished chocolate','Identify the chocolate type, the portion tested and the reporting basis. For a filled product, record whether the result covers the coating or the whole piece.',cocoaChapter+'#page=7');
+  profile(cocoaPowder,'2.7.7','Cocoa powder','Record the fat grade and the moisture of the powder as supplied. Use the composition table for the declared grade.',cocoaChapter+'#page=12');
+  profile(cocoaMix,'2.7.6','Dry mixture of cocoa and sugars','Identify the marketed dry mix and the sample before reconstitution. Use the product standard for the declared mix.',cocoaChapter+'#page=10');
+  const consultation={status:consultationStatus,from:'2024-06-26',support:consultationNotice,supportLabel:'FSSAI consultation notice'};
   for(const [code,pages,name,note] of [
-    ['001','2–3','Moisture','Record which moisture procedure was used for the sampled mass, liquor or cake.'],
-    ['003','6–7','Moisture','Vacuum-oven procedure for the processed cocoa sample.'],
-    ['005','11–12','Acid-insoluble ash','Identify the sampled material and report the basis used for the ash result.'],
-    ['007','15–16','Alkalinity of total ash','For clause 2.7.8, report potassium oxide equivalent on a moisture- and fat-free basis.'],
-    ['018','42–44','Cocoa butter','Clause 2.7.8 gives a cocoa-butter range for mass or liquor. Its cake column marks that criterion inapplicable.'],
-    ['019','45–47','Crude fibre','Document the sample fraction and reporting basis. Use the applicable product standard for interpretation.']
-  ])method(cocoa,'Mass, liquor or cake',name,'04C.'+code+':2024','printed pp. '+pages,cocoaManual,note);
+    ['031','74–79','Shell and germ on fat-free dry matter','Request the combined shell-and-germ result on fat-free dry matter.'],
+    ['032','80–84','Shell on an alkali-free basis','The method heading names shell and germ. Confirm the laboratory measured shell alone on the alkali-free basis required by the Indian product standard.'],
+    ['001','2–3','Moisture','Identify the moisture procedure and the sampled material.'],
+    ['003','6–7','Moisture','Record use of the vacuum-oven procedure for this material.'],
+    ['005','11–12','Acid-insoluble ash','Report the basis used for the ash result.'],
+    ['007','15–16','Alkalinity of total ash','Report potassium oxide equivalent on the moisture- and fat-free basis required by clause 2.7.8.'],
+    ['018','42–44','Cocoa butter','Clause 2.7.8 gives a range for mass or liquor. The cake column marks that criterion inapplicable.'],
+    ['019','45–47','Crude fibre','Identify the sample fraction and reporting basis.']
+  ]){
+    const pdfPage=parseInt(pages,10)+4;
+    method(cocoa,'Mass, liquor or cake',name,'04C.'+code+':2024','printed pp. '+pages,cocoaManual+'#page='+pdfPage,note,null,consultation);
+  }
+  const codex={status:codexStatus,from:'2026-07-10'};
+  function codexMethod(id,parameter,code,page,note,extra={}){
+    method(id,profiles.get(id).sample,parameter,code,'CXS 234-1999 (2026), Table 3, PDF p. '+page,codexMethods+'#page='+page,note,null,{...codex,...extra});
+  }
+  codexMethod(cocoa,'Cocoa shell by spiral-vessel count','AOAC 968.10',16,'Microscopy measures shell. Record the reported basis before using the shell-only criterion. A combined shell-and-germ result requires separate evidence.');
+  codexMethod(cocoa,'Cocoa shell by stone-cell count','AOAC 970.23',16,'Identify the counted structures and the basis of the shell result. Record the sampled mass, liquor or cake.');
+  codexMethod(cocoa,'Fat','AOAC 963.15 or IOCCC 14',16,'Report extracted fat for the stated material. Use the cocoa-butter composition range only for mass or liquor.');
+  codexMethod(chocolate,'Cocoa butter','AOAC 963.15 / IOCCC 14',16,'Identify other sources of fat in the formula and document how the laboratory assigned the cocoa-butter fraction.');
+  codexMethod(chocolate,'Fat-free cocoa solids','ICA 26 / AOAC 977.10 and AOAC 931.05',16,'Report fat-free cocoa solids and their basis. Total cocoa solids require a separate determination or calculation.');
+  codexMethod(chocolate,'Fat-free milk solids from milk protein','ICA 26, 17 and 13 / AOAC 977.10, 955.04 C and 939.02',16,'Identify the milk-protein measurement and the calculation used for the milk-solids fraction.');
+  codexMethod(chocolate,'Total fat on dry basis','ICA 26 / AOAC 977.10 and AOAC 963.15',16,'Record moisture and total extracted fat for the same sample. Report total fat on dry matter.');
+  codexMethod(chocolate,'Milk fat','IOCCC 5 / AOAC 945.34, 925.41B and 920.80',16,'Report the milk-fat fraction separately from total fat.');
+  codexMethod(chocolate,'Moisture','IOCCC 26 or AOAC 977.10, or AOAC 931.04 or IOCCC 1',16,'Identify the procedure used. The table includes a Karl Fischer option and drying alternatives.');
+  codexMethod(chocolate,'Vegetable fat other than cocoa butter','AOCS Ce 10/02 and CXS 87-1981 §6.2',16,'Ce 10/02 detects evidence of refined vegetable fat. For a percentage, section 6.2.2 describes a separate GC-FID determination and a milk-fat correction for milk chocolate.',{support:chocolateMethod,supportLabel:'Codex chocolate standard §6.2'});
+  for(const id of [cocoaPowder,cocoaMix]){
+    codexMethod(id,'Moisture','IOCCC 26 or AOAC 977.10',17,'Identify the Karl Fischer water result and the dry product as sampled before reconstitution.');
+  }
 
   profile(arrow,'2.4.14','Separated and purified arrowroot starch','Establish the species and separation process. The FSSAI manual illustrates Maranta. IS 1006:1984 shows both Maranta in Figure 1 and Curcuma in Figure 2. Record the declared source and the figure used.',cerealManual+'#page=77');
   method(arrow,'Starch declared as Maranta arundinacea','Microscopic appearance of starch granules','03.024:2023','PDF pp. 75–77',cerealManual+'#page=77','Use the Maranta illustration as an identity reference. The method scope names cereal starches. Document suitability for this sample before issuing a result. The illustration does not establish Curcuma identity.');
@@ -160,19 +194,32 @@
       .map(([,form,article,page])=>({area:referenceArea,form,article,parameter:'Ochratoxin',status:'FSSAI laboratory parameter for the blend',limit:'',unit:'',locator:'PDF p. '+page,
         source:coffeeParameterOrder+'#page='+page,notes:'The 2016 order lists ochratoxin for this finished blend without a numerical maximum or a specific ochratoxin designation. Confirm analyte and legal matrix before using the CTR ochratoxin A value for coffee.'}));
   }
-  function referenceEntries(id,state){
+  function methodsFor(id,date=root.PMSVVeterinary.reviewDate){
+    return (profiles.get(id)?.methods||[]).filter(m=>!m.from||m.from<=date);
+  }
+  function cocoaMethodRows(date=root.PMSVVeterinary.reviewDate){
+    const out=[['Catalogue ID','Product','Assessment date','Sample','Parameter','Method','Source status','Source location','Reporting instructions','Method source','Supporting source']];
+    if(!plan.metalEdition(date))return out;
+    for(const id of cocoaProducts){
+      for(const m of methodsFor(id,date)){
+        out.push([id,root.PMSVCatalogueRules.products[id].name,date,m.form,m.parameter,m.code,m.status,m.locator,m.note,m.url,m.support||'']);
+      }
+    }
+    return out;
+  }
+  function referenceEntries(id,state,date=root.PMSVVeterinary.reviewDate){
     const entries=[];
     function add(form,parameter,article,status,source,locator,notes){
       entries.push({area:referenceArea,form,parameter,article,status,source,locator,notes});
     }
-    for(const m of profiles.get(id)?.methods||[]){
+    for(const m of methodsFor(id,date)){
       if(state?.coffeeForm&&m.variants&&!m.variants.includes(state.coffeeForm))continue;
       if(id===dairy&&state?.compVariant){
         const powder=state.compVariant===powderForm.name;
         if(powder!==isIgGSource(m.url))continue;
         if(powder&&['buffalo','mixed'].includes(state.drySpecies))continue;
       }
-      add(m.form,m.parameter,m.code,'Analytical reference',m.url,m.locator,m.note);
+      add(m.form,m.parameter,m.code,m.status||'Analytical reference',[m.url,m.support].filter(Boolean).join(' | '),m.locator,m.note);
     }
     const rule=dryBasis.get(id);
     if(rule&&!(id===dairy&&state?.compVariant&&state.compVariant!==powderForm.name)){
@@ -246,5 +293,5 @@
     return [['Sample reference','Beans examined','Defect','Beans affected','Observed % by count (rounded)','Maximum % by count','Comparison using exact counts','Official source','Commercial quality sampling guidance','Quality sampling sources'],
       ...countResults(state).map(r=>[state.beanSample||'',state.beanTotal||'',r.parameter,r.count,r.percent,r.max,r.status,r.source,beanSampling.note,beanSampling.guide+' | '+beanSampling.standard])];
   }
-  root.PMSVLabGuide=Object.freeze({profiles,rows,controls,dairy,dryBasis,basisFields,basisLabels,basisResult,isIgGSource,isControlSource,referenceArea,referenceEntries,blendTestRows,recognition,recognitionAnalytes,isRecognitionSource,bean,beanSampling,beanFields,countResults,countRows});
+  root.PMSVLabGuide=Object.freeze({profiles,rows,methodsFor,isCocoaMethodSource,cocoaProducts,cocoaMethodRows,codexStatus,consultationStatus,controls,dairy,dryBasis,basisFields,basisLabels,basisResult,isIgGSource,isControlSource,referenceArea,referenceEntries,blendTestRows,recognition,recognitionAnalytes,isRecognitionSource,bean,beanSampling,beanFields,countResults,countRows});
 })(globalThis);

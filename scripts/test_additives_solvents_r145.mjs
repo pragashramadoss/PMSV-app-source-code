@@ -37,7 +37,10 @@ for(const id of ['coffee',blend]){
 }
 for(const date of ['2026-11-26','2026-12-01']){
   const all=plan.openProductRows(null,date).slice(1);
-  assert.equal(all.length,date<'2026-12-01'?243:261);
+  assert.equal(all.length,date<'2026-12-01'?254:272);
+  const cocoaMethods=all.filter(r=>r[3]==='Finished cocoa sample');
+  assert.equal(cocoaMethods.length,11);
+  assert(cocoaMethods.every(r=>r[0]===plan.routeIds.cocoa&&!r[7]&&!r[8]));
   assert.equal(all.filter(r=>r[4]==='Residual CTR article').length,31);
   assert(!all.some(r=>r[0]==='purified-vending-water'&&r[8]==='ppm'));
   assert(!all.some(r=>r[0]===plan.routeIds.enzyme&&r[4]==='Residual CTR article'));

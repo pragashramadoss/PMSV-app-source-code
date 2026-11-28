@@ -901,7 +901,7 @@
       for(const row of root.PMSVImportDocuments.entries(id,state))add(row);
     }
     if(metalEdition(vetDate)&&root.PMSVLabGuide){
-      for(const row of root.PMSVLabGuide.referenceEntries(id,state))add(row);
+      for(const row of root.PMSVLabGuide.referenceEntries(id,state,vetDate))add(row);
     }
     if(metalEdition(vetDate))for(const row of root.PMSVStarchSpecifications?.entries(id)||[])add(row);
     for(const row of root.PMSVSulphites.rows(id,state))add(row);
@@ -1051,6 +1051,13 @@
         add('Pre-packaged artwork',declaration.status,declaration);
       }
       for(const row of root.PMSVLabGuide?.blendTestRows(key)||[])add('Finished blend laboratory sample',row.status,row);
+      if(root.PMSVLabGuide?.cocoaProducts.has(key)){
+        for(const row of root.PMSVLabGuide.referenceEntries(key,undefined,date)){
+          if([root.PMSVLabGuide.codexStatus,root.PMSVLabGuide.consultationStatus].includes(row.status)){
+            add('Finished cocoa sample',row.status,row);
+          }
+        }
+      }
       for(const row of root.PMSVEggResidueReports?.additionalRows(key)||[]){
         add(row.role,row.status,{...row,limit:row.referenceValue,unit:row.referenceUnit});
       }
