@@ -692,11 +692,13 @@
     const d=organic.decision(id,state,state.vetDate);
     const details=row?'<p>'+esc(row.notes)+'</p><p>Indian MRL <b>'+esc(row.base)+(row.starred?'*':'')+' mg/kg</b>. Five per cent is <b>'+esc(row.five)+' mg/kg</b>.</p>'+
       row.source.split(' | ').map(url=>href(url,'Sample source')).join(' ')+
+      (row.method?'<p>Jaivik Bharat reference <b>'+esc(row.method.printed)+' mg/kg</b>, '+esc(row.method.instrument)+'. The table marks recommended LOQ values with an asterisk. '+href(row.method.source,'Commodity and instrument, entry '+row.method.serial)+'</p>':
+        '<p>Record the applicable LOQ from a current method or regulatory reference for this sample and analyte. '+href(organic.labManual,'FSSAI pesticide methods manual')+'</p>'+field('orgRefLoq','Applicable reference LOQ (mg/kg)',true)+field('orgMethodRef','Current method or regulatory reference for that LOQ'))+
       field('orgLot','Sample lot and process record')+field('orgProof','Organic-status evidence for this lot')+field('orgReport','Laboratory report reference')+
-      field('orgLoq','Validated method LOQ (mg/kg)',true)+'<label>Result type<select data-ws-field="orgKind"><option value="">Choose the report type</option>'+
+      field('orgLoq','Validated laboratory LOQ (mg/kg)',true)+'<label>Result type<select data-ws-field="orgKind"><option value="">Choose the report type</option>'+
       '<option value="quantified"'+(state.orgKind==='quantified'?' selected':'')+'>Quantified</option><option value="less"'+(state.orgKind==='less'?' selected':'')+'>Less than</option></select></label>'+
-      field('orgValue','Result or upper bound (mg/kg)',true)+'<label class="ws-check"><input type="checkbox" data-ws-field="orgBasis"'+(state.orgBasis==='yes'?' checked':'')+'> I matched the organic sample, processing scope, residue definition, portion and mg/kg reporting basis.</label>':'';
-    return '<details class="ws-section" data-organic-panel><summary>Organic food insecticide residue check</summary><p>'+esc(organic.rule)+'</p>'+href(organic.source,'FSSAI Organic Foods Regulation 7')+'<label>Assessment date<input type="date" data-organic-date value="'+esc(state.vetDate)+'"></label>'+choices+details+
+      field('orgValue','Result or upper bound (mg/kg)',true)+'<label class="ws-check"><input type="checkbox" data-ws-field="orgBasis"'+(state.orgBasis==='yes'?' checked':'')+'> I verified the organic sample, processing scope, residue definition, portion, applicable LOQ reference and laboratory method on the same mg/kg basis.</label>':'';
+    return '<details class="ws-section" data-organic-panel><summary>Organic food insecticide residue check</summary><p>'+esc(organic.rule)+'</p>'+href(organic.source,'FSSAI Organic Foods Regulation 7')+' · '+href(organic.currentGuide,'Jaivik Bharat compliance guidance')+'<label>Assessment date<input type="date" data-organic-date value="'+esc(state.vetDate)+'"></label>'+choices+details+
       '<p data-organic-outcome role="status">'+esc(organicOutcome(d))+'</p><button type="button" data-organic-export>Download organic residue checks for this product</button></details>';
   }
   function organicOutcome(d){
@@ -747,9 +749,9 @@
         let clear=[];
         if(previous!==state[k]){
           if(k==='orgRow')clear=organic.fields.slice(1);
-          else if(previous&&k==='orgLot')clear=['orgProof','orgReport','orgLoq','orgKind','orgValue','orgBasis'];
+          else if(previous&&k==='orgLot')clear=organic.fields.slice(2);
           else if(previous&&k==='orgReport')clear=['orgLoq','orgKind','orgValue','orgBasis'];
-          else if(['orgProof','vetDate','coffeeForm'].includes(k))clear=['orgBasis'];
+          else if(['orgProof','orgMethodRef','orgRefLoq','vetDate','coffeeForm'].includes(k))clear=['orgBasis'];
         }
         for(const key of clear){
           state[key]='';
