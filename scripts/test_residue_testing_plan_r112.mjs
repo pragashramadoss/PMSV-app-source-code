@@ -12,7 +12,7 @@ for(const [,name] of template.matchAll(/<script src="([a-z0-9-]+)\.js\?/g)){
 const plan=ctx.PMSVTestingPlan;
 const [header,...rows]=plan.exportRows();
 assert.equal(header.length,15);
-assert.equal(rows.length,27816);
+assert.equal(rows.length,27867);
 assert.equal(plan.areas.length,6);
 const residueAreas=plan.areas.slice(4);
 for(const [index,area] of residueAreas.entries()){
@@ -23,6 +23,7 @@ for(const [index,area] of residueAreas.entries()){
 for(const {id} of ctx.PMSV_CATALOGUE){
   const product=plan.exportRows(id).slice(1);
   const areas=new Set(product.map(row=>row[2]));
+  assert.equal(areas.delete(ctx.PMSVOrganicResidues.area),ctx.PMSVOrganicResidues.candidates(id).length>0);
   assert.equal(areas.delete(ctx.PMSVFormulation.area),ctx.PMSVFormulation.productRules.has(id));
   assert.equal(areas.delete(ctx.PMSVMilkLogo.area),ctx.PMSVMilkLogo.products.has(id));
   assert.equal(areas.delete(ctx.PMSVEggResidueReports.area),id===ctx.PMSVEggResidueReports.id);

@@ -118,7 +118,7 @@
     const section=root.PMSV_REVIEW_REGISTER.pesticideReview;
     const group=section.groups.find(g=>g.serial===129);
     const [article,limit,page]=group.rows.find(r=>r[0]==='Coffee (Raw beans)');
-    return {article:'CTR 2.3.1, entry 129',form:id===blend?'Separately sampled incoming raw coffee beans':'Raw coffee beans only',parameter:group.printed,
+    return {orgKey:'raw-coffee-129',article:'CTR 2.3.1, entry 129',form:id===blend?'Separately sampled incoming raw coffee beans':'Raw coffee beans only',parameter:group.printed,
       status:id===blend?'Ingredient sample only':'Confirm raw bean sample',limit,unit:'mg/kg',notes:'Apply to the identified lot of '+article+'. Record the sampling stage and laboratory report. Roasted, extracted and blended samples require a separate residue assessment.',
       source:section.sources.gazette+'#page='+page};
   }

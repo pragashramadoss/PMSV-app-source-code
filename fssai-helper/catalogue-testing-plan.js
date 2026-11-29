@@ -57,7 +57,7 @@
       const [name, value, page, basis] = group.rows.find(r => r[0] === article);
       const deferred = value === '$';
       return {area:'Pesticide residues', article:'CTR 2.3.1 · serial ' + serial, form, parameter:group.printed,
-        limit:deferred ? '' : value, unit:deferred ? '' : 'mg/kg',
+        orgKey:deferred?'':'ingredient-'+serial,limit:deferred ? '' : value, unit:deferred ? '' : 'mg/kg',
         notes:deferred ? 'Report elemental copper. The $ footnote refers to the applicable metal entry in CTR 2.1. Identify that entry and its basis before comparing.'
           : ['The named commodity is ' + name + '.', basis && basis+'.', 'Match the printed residue definition, the sampling stage and the lot. Retain the reported mass basis.'].filter(Boolean).join(' '),
         source:[pesticide.sources.gazette + '#page=' + page, deferred ? footnote : pesticide.sources.scope + '#page=1'].join(' | ')};
@@ -893,6 +893,8 @@
     if(metalEdition(vetDate))for(const row of root.PMSVEggResidueReports?.additionalRows(id,state)||[])add(row);
     if(metalEdition(vetDate))for(const row of root.PMSVCocoaGrades?.planRows(id,state)||[])add(row);
     if(metalEdition(vetDate))for(const row of root.PMSVCacaoResidues?.planRows(id,state)||[])add(row);
+    const organic=root.PMSVOrganicResidues?.planRow(id,vetDate,state);
+    if(organic)add(organic);
     const sampleGuide=metalEdition(vetDate)&&additionalSampleRow(id);
     if(sampleGuide)add(sampleGuide);
     const processing=metalEdition(vetDate)&&processingRow(id);
@@ -1027,7 +1029,10 @@
     if(id===eggExportId&&root.PMSVEggResidueReports)for(const group of root.PMSVEggResidueReports.groups)urls.push(...group.source.split(' | '));
     if(id===routeIds.enzyme)urls.push('https://fcstraining.fssai.gov.in/assets/docs/Compiled%20FPC_FoSCoS.pdf#page=9','https://fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Appendix%20C(2).pdf#page=40');
     if(id==='purified-vending-water')urls.push(decemberGazette+'#page=5');
-    return {finding:entry[0],sources:urls.join(' | ')};
+    const organic=root.PMSVOrganicResidues?.planRow(id,date);
+    if(organic)urls.push(root.PMSVOrganicResidues.source);
+    const finding=entry[0]+(organic?' The organic insecticide rule can be assessed on a separately sampled input with a named Indian MRL. The finished product still needs its own provision.':'');
+    return {finding,sources:urls.join(' | ')};
   }
   function openScope(date=root.PMSVVeterinary.reviewDate){
     return new Map([...incomingSamples.scope].filter(([id])=>!C.firstSource(id,date)));
@@ -1065,6 +1070,8 @@
       for(const row of root.PMSVCacaoResidues?.planRows(key)||[])add(key===root.PMSVCacaoResidues.beans?'Whole bean lot':'Incoming bean lot',row.status,row);
       const dispatch=root.PMSVSamplingQuantities?.decision(key,date);
       if(dispatch)add('Regulatory sample dispatch',dispatch.status,{article:'Laboratory and Sample Analysis 2.3.1'+(dispatch.key?', item '+dispatch.key:''),parameter:'Quantity sent to the Food Analyst',form:dispatch.food,limit:dispatch.quantity,unit:dispatch.unit,notes:dispatch.notes,source:dispatch.source});
+      const organic=root.PMSVOrganicResidues?.planRow(key,date);
+      if(organic)add(organic.form,organic.status,organic);
       const melamine=root.PMSVBroadContaminants.melamineRow(key);
       add('Finished food',melamine.limit?'General melamine provision':'Confirm food-grade article for melamine',melamine);
       const processing=processingRow(key);

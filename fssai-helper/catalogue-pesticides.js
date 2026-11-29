@@ -407,6 +407,7 @@
         const status=r.source==='tea2024'?'Additional notified-laboratory test and tolerance':
           r.source==='tea2023'?'Tea MRL under the April 2023 direction':'Confirm named commodity and reporting basis';
         rows.push({article:r.source==='gazette'?'CTR 2.3.1 · serial '+r.serial:r.source==='tea2024'?'4 March 2024 · points 1–3':'April 2023 tea direction · MRL table',
+          orgKey:r.source==='gazette'&&!held?'gazette-'+matrix+'-'+r.key:'',orgStar:r.limit.endsWith('*'),
           form:matrixName(matrix)+' · '+r.article,parameter:r.drug+(r.subgroup?' · '+r.subgroup:''),
           status:held?'Resolve source before comparison':group?'Conditional group entry · confirm marketed form and process':status,limit:held?'':value,unit:held?'':fieldUnit,
           notes:[held,held&&'Printed entry: '+r.limit+(r.limit==='$'?'':' '+fieldUnit),r.condition,r.reportBasis,basis,
