@@ -805,7 +805,7 @@ window.PMSV_CATALOGUE = [{"id":"purified-vending-water","product":"Drinking Wate
   const id=button.closest('[data-ws-id]')?.dataset.wsId;
   if(id&&window.PMSVResiduePanel.records(id).length)csv(window.PMSVResiduePanel.exportRows(id),'PMSV-Pesticide-Results-'+id+'.csv');
  });
- wsExport.addEventListener('click',()=>{if(ws?.available)csv(ws.registerRows(true,veterinaryDate.value),'PMSV-FSSAI-533-Product-Register'+(veterinaryDate.value===window.PMSVVeterinary.reviewDate?'':'-'+veterinaryDate.value)+'-R173.csv');});
+ wsExport.addEventListener('click',()=>{if(ws?.available)csv(window.PMSVMineralWaterReview.referenceRegisterRows(ws.registerRows(true,veterinaryDate.value),veterinaryDate.value),'PMSV-FSSAI-533-Product-Register'+(veterinaryDate.value===window.PMSVVeterinary.reviewDate?'':'-'+veterinaryDate.value)+'-R173.csv');});
  $('catalogueWorksheetCoverage').textContent='Mineral water is the first completed product reference. 1 of 533 catalogue entries reviewed; 532 remain. Site and batch approvals are recorded separately.';
  $('productSearch').addEventListener('input',filterList);$('productClass').addEventListener('change',filterList);$('productSort').addEventListener('change',filterList);
  $('productList').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(!b)return;selected=b.dataset.id;filterList()});$('downloadCatalogue').addEventListener('click',catalogueCSV);

@@ -15,6 +15,9 @@
     return match?{limit:match[1],unit:match[2]}:{limit:rule,unit:''};
   }
   const planRows = () => data.rows.map(r => ({area:r.group,article:r.basis||data.sources[r.source[0]][0],parameter:r.title,form:'Natural mineral water; apply stated variant or pack condition',status:'Reviewed · '+reviewDate,...quantity(r.rule),notes:[r.detail,r.frequency].filter(Boolean).join(' · '),source:r.source.map(k=>data.sources[k][1]).join(' | ')}));
+  function referenceRegisterRows(rows,date) {
+    return rows.map((row,i) => [...row,i===0?'Catalogue requirements reviewed for the assessment date':isReviewed(row[0],date)?'Yes':'Review pending']);
+  }
   function number(value, positive) {
     if (typeof value !== 'number' && (typeof value !== 'string' || !/^\d+(?:\.\d+)?$|^\.\d+$/.test(value.trim()))) return null;
     const n=Number(value);
@@ -69,5 +72,5 @@
     pane.querySelector('[data-mw-results]').onclick=()=>{const rows=refresh();if(rows.length>1)csv(rows,'PMSV-Mineral-Water-Nutrient-Calculation.csv')};
     refresh();
   }
-  root.PMSVMineralWaterReview=Object.freeze({id:productId,date:reviewDate,isReviewed,planRows,tableRows,markup,attach,calculate});
+  root.PMSVMineralWaterReview=Object.freeze({id:productId,date:reviewDate,isReviewed,planRows,tableRows,referenceRegisterRows,markup,attach,calculate});
 })(globalThis);
