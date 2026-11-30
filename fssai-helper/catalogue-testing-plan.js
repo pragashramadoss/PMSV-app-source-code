@@ -882,7 +882,7 @@
     }
   }
   function entries(id,vetDate=root.PMSVVeterinary.reviewDate,state) {
-    if(root.PMSVMineralWaterReview?.isReviewed(id,vetDate))return root.PMSVMineralWaterReview.planRows();
+    if(root.PMSVWaterReviews?.isReviewed(id,vetDate))return root.PMSVWaterReviews.get(id).planRows();
     if(!Object.hasOwn(E.products,id))return [];
     const result=[],add=row=>result.push(row);
     composition(id,add,state,vetDate);
