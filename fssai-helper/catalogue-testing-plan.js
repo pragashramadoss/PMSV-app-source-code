@@ -882,7 +882,9 @@
     }
   }
   function entries(id,vetDate=root.PMSVVeterinary.reviewDate,state) {
-    if(root.PMSVProductReviews?.isReviewed(id,vetDate))return root.PMSVProductReviews.get(id).planRows();
+    const guide=root.PMSVProductReviews?.get(id);
+    const reviewed=guide?.isReviewed(id,vetDate);
+    if(reviewed && (!state || !guide.liveAreas))return guide.planRows();
     if(!Object.hasOwn(E.products,id))return [];
     const result=[],add=row=>result.push(row);
     composition(id,add,state,vetDate);
@@ -931,6 +933,11 @@
       for(const r of root.PMSVResiduePanel.planRows(id))add({...r,area:areas[4]});
       const veterinary=root.PMSVVeterinary.recordedPlanRow(id,state,vetDate);
       if(veterinary)add({...veterinary,area:areas[5]});
+    }
+    if(reviewed && guide.liveAreas) {
+      const live=result.filter(row=>guide.liveAreas.has(row.area) || row===organic);
+      const replaced=new Set(live.map(row=>row.area));
+      return [...guide.planRows().filter(row=>!replaced.has(row.area)),...live];
     }
     return result;
   }
@@ -1036,7 +1043,7 @@
     return {finding,sources:urls.join(' | ')};
   }
   function openScope(date=root.PMSVVeterinary.reviewDate){
-    return new Map([...incomingSamples.scope].filter(([id])=>!root.PMSVProductReviews?.isReviewed(id,date)&&!C.firstSource(id,date)));
+    return new Map([...incomingSamples.scope].filter(([id])=>!root.PMSVProductReviews?.completed(id,date)&&!C.firstSource(id,date)));
   }
   function openProductRows(id,date=root.PMSVVeterinary.reviewDate){
     const out=[['Catalogue ID','Product','Assessment date','Sample role','Scope of reference','Article or table','Parameter','Reference value','Unit','Sample or declared matrix','Conditions and next action','Official sources']];
