@@ -1161,7 +1161,7 @@
       const anchor=E.standards[e.standard],route=e.routeAnchors?.[0];
       const doc=anchor?.doc||route?.[0]||e.routeDocs[0],page=anchor?.p?.[0]||route?.[1]?.[0];
       const identity=E.documents[doc].url+(page?'#page='+page:'');
-      if(root.PMSVProductReviews?.completed(id,date))return [id,entry.product,date,entry.fssr,identity,status,'Completed product reference','Product standard and horizontal contaminant references reviewed.',root.PMSVProductReviews.get(id).planRows().find(r=>r.parameter==='Arsenic').source,'Check actual source, claim, packaging and batch evidence for a marketed SKU.'];
+      if(root.PMSVProductReviews?.completed(id,date))return [id,entry.product,date,entry.fssr,identity,status,'Completed product reference','Product standard and horizontal contaminant references reviewed.',root.PMSVProductReviews.get(id).planRows().find(r=>r.parameter==='Arsenic' && r.area!=='Laboratory methods and prevention guidance').source,'Check actual source, claim, packaging and batch evidence for a marketed SKU.'];
       const group=V.firstSource(id)||C.firstSource(id,date)||P.firstSource(id)||X.groupSource(id);
       const pending=status==='FIRST_EXACT_SOURCE_PENDING';
       const checked=pending?plan.gapEvidence(id,date):null;
