@@ -1455,6 +1455,20 @@ async function testImportAndSampleForms(page,open){
  await field(metals,'panelKharCurrent').check();await field(metals,'panelKharLot').fill('Replacement lot');
  assert(!await field(metals,'panelKharCurrent').isChecked());
  await open('100-100-royal-jelly');
+ const jellyGuide = page.locator('[data-royal-jelly]');
+ const nutritionPanel = jellyGuide.locator('[data-nutrition-disclosure]');
+ assert.equal(await nutritionPanel.getAttribute('open'), null);
+ await nutritionPanel.locator('summary').click();
+ assert.equal(await nutritionPanel.locator('[data-ar-reference="1"]').innerText(), '11–18');
+ assert.equal(await nutritionPanel.locator('[data-ar-field="report"]').inputValue(), '');
+ await nutritionPanel.locator('[data-ar-field="report"]').fill('Royal jelly Type 1 report');
+ await nutritionPanel.locator('[data-ar-field="serving"]').fill('5');
+ await nutritionPanel.locator('[data-ar-value="1"]').fill('12');
+ assert.equal(await nutritionPanel.locator('[data-ar-serve="1"]').innerText(), '0.6');
+ await nutritionPanel.locator('[data-ar-form]').selectOption('type2');
+ assert.equal(await nutritionPanel.locator('[data-ar-field="report"]').inputValue(), '');
+ assert.equal(await nutritionPanel.locator('[data-ar-reference="5"]').innerText(), '2–8');
+
  const form=page.locator('[data-variant-composition]'),reference=page.locator('.ws-inputs [data-ws-field="reference"]');
  await field(form,'compVariant').selectOption('Type 1');
  const delta=field(form,'criterion').locator('option').filter({hasText:'isotopic'});

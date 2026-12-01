@@ -78,7 +78,7 @@
         continue;
       }
       if(spec.interpretation_status){
-        checks.push({parameter:spec.parameter,status:'Review the source wording',notes:'The Gazette prints 62–68.5% by mass under a maximum heading. Record the measured moisture for manual interpretation.',source:jellyTable});
+        checks.push({parameter:spec.parameter,status:'Review the source wording',notes:'The Gazette prints 62–68.5% by mass under a maximum heading. From 62.0% through 68.5% is within the printed interval. Above 68.5% exceeds its upper endpoint. Below 62.0% is outside the interval while remaining below the stated maximum. Obtain written clarification before releasing a lot below 62.0%.',source:jellyTable});
         continue;
       }
       const signed=spec.unit==='‰';
