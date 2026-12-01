@@ -1464,6 +1464,28 @@ async function testImportAndSampleForms(page,open){
  const exportDate=page.waitForEvent('download');await form.locator('[data-sample-review-export]').click();
  const sample=fs.readFileSync(await (await exportDate).path(),'utf8');
  assert(sample.includes('IgG report 137')&&sample.includes('Scorched particles')&&sample.includes('21_10_2024'));
+ const nutrition=page.locator('[data-colostrum]');
+ const profile=nutrition.locator('[data-ar-form]');
+ const nutritionField=name=>nutrition.locator('[data-ar-field="'+name+'"]');
+ await profile.selectOption('liquidMl');
+ assert.equal(await nutrition.locator('[data-ar-basis-label]').textContent(),'Your value per 100 mL');
+ await nutritionField('report').fill('Colostrum volume reference');
+ await nutritionField('serving').fill('25');
+ await nutritionField('pack').fill('250');
+ await nutrition.locator('[data-ar-value="1"]').fill('8');
+ assert.equal(await nutrition.locator('[data-ar-serve="1"]').textContent(),'2');
+ const nutritionDownload=page.waitForEvent('download');
+ await nutrition.locator('[data-ar-results]').click();
+ const nutritionCsv=fs.readFileSync(await (await nutritionDownload).path(),'utf8');
+ assert(nutritionCsv.includes('Serving mL')&&nutritionCsv.includes('Net pack mL'));
+ await profile.selectOption('powder');
+ assert.equal(await nutrition.locator('[data-ar-basis-label]').textContent(),'Your value per 100 g');
+ assert.equal(await nutrition.locator('[data-ar-reference="2"]').textContent(),'17.5');
+ assert.equal(await nutritionField('report').inputValue(),'');
+ await profile.selectOption('liquidMl');
+ assert.equal(await nutritionField('serving').inputValue(),'25');
+ assert.equal(await nutrition.locator('[data-ar-serve="1"]').textContent(),'2');
+
 }
 async function testIngredientChecks(page,open){
  const leaf='100-100-silver-leaf-chandi-ka-warq';
