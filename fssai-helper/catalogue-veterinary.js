@@ -48,7 +48,7 @@
   const animalGazette='https://fssai.gov.in/docs/food-law/regulations/amendments/food-products-standards/5fedb66ac1b15Gazette_Notification_FPS_Tenth_amendment_31_12_2020.pdf';
   const casingNote='FPSFA 2.5.2(14) identifies dried or wet-salted natural animal casings. CTR 2.3.2(4) includes entries for all edible animal tissues. Document the non-fish source species, tissue, preservation, lot and applicable analytical mass basis of the marketed casing. Brine, stuffing, reconstructed collagen and synthetic casings require separate assessment.';
   const eggNote='FPSFA 2.5.3(3) covers dried hen egg white, yolk and whole egg. Seven clause (4) entries can be reviewed on a separately sampled whole hen egg. No drying or reconstitution factor for transferring these tolerances to the powder was established.';
-  const eggProteinNote='Dried whole egg protein minima differ in the 2020 Gazette. The English table gives 45% and the Hindi table gives 47.1%. The English FSSAI chapter gives 45%. Resolve the applicable text before using a release limit.';
+  const eggProteinNote='Dried whole egg protein minima differ in the 2020 Gazette. The English table gives 45% and the Hindi table gives 47.1%. The English FSSAI chapter gives 45%. Resolve the applicable text before using a release limit. Below 45% is below both minima. From 45% to less than 47.1%, obtain written clarification before deciding. At or above 47.1%, both printed protein minima are met.';
   const casingPortions={small:'Small intestine',large:'Large intestine',oesophagus:'Oesophagus',bladder:'Urinary bladder'};
   const casingProcesses={dried:'Dried',salted:'Wet salted'};
   const casingFields=['vetCasingPortion','vetCasingProcess','vetProcessRef','vetCasingLot','vetReportLot'];

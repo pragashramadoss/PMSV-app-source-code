@@ -1746,6 +1746,23 @@ async function testMilkLogoArtwork(page,open){
 
 async function testEggResidueReports(page,open){
  await open('10-10-2-egg-powder');
+ const guide=page.locator('[data-egg-powder]');
+ const profile=guide.locator('[data-ar-form]');
+ assert.equal(await profile.locator('option').count(),3);
+ for(const [variant,expected] of [['whole','48.17'],['yolk','33.63'],['white','84.08']]){
+  await profile.selectOption(variant);
+  assert.equal(await guide.locator('[data-ar-reference="1"]').textContent(),expected);
+ }
+ await guide.locator('[data-ar-field="report"]').fill('Egg white nutrition report');
+ await guide.locator('[data-ar-field="serving"]').fill('10');
+ await guide.locator('[data-ar-value="1"]').fill('82');
+ assert.equal(await guide.locator('[data-ar-serve="1"]').textContent(),'8.2');
+ await profile.selectOption('whole');
+ assert.equal(await guide.locator('[data-ar-field="report"]').inputValue(),'');
+ const reviewDownload=page.waitForEvent('download');
+ await guide.locator('[data-ar-export]').click();
+ const review=fs.readFileSync(await (await reviewDownload).path(),'utf8');
+ assert(review.includes('≥47.1%')&&review.includes('≥45%')&&review.includes('45.0% ≤ protein <47.1%'));
  const panel=page.locator('[data-egg-residue-panel]'),field=k=>panel.locator('[data-ws-field="'+k+'"]');
  await panel.locator('summary').click();
  for(const [k,v] of Object.entries({eggIntakeLot:'Incoming 169',eggIntakeReport:'Intake report',eggExportHchLot:'Export lot 169',eggExportHchReport:'Export report'}))await field(k).fill(v);
