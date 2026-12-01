@@ -1396,6 +1396,22 @@ async function testSaltAndIngredientRoutes(page,open){
  await page.getByRole('button',{name:'Open Sorbitol worksheet',exact:true}).click();
  await page.locator('[data-ws-id="'+ids.sorbitol+'"] .ws-inputs').waitFor();
  await open(ids.enzyme);assert((await page.locator('[data-ingredient-routes]').innerText()).includes('5 mg/kg'));
+ const enzyme = page.locator('[data-enzyme-preparations]');
+ const worksheet = enzyme.locator('[data-nutrition-disclosure]');
+ assert.equal(await worksheet.getAttribute('open'), null);
+ assert.match(await enzyme.innerText(), /5\(3\)\(c\)\(x\)/);
+ await worksheet.locator('summary').click();
+ const form = worksheet.locator('[data-ar-form]');
+ await form.selectOption('liquid');
+ assert.equal(await worksheet.locator('[data-ar-basis-label]').innerText(), 'Your value per 100 mL');
+ assert.equal(await worksheet.locator('[data-ar-reference="0"]').innerText(), '—');
+ await worksheet.locator('[data-ar-field="report"]').fill('Liquid enzyme nutrition report');
+ await worksheet.locator('[data-ar-field="serving"]').fill('10');
+ await worksheet.locator('[data-ar-value="0"]').fill('30');
+ assert.equal(await worksheet.locator('[data-ar-serve="0"]').innerText(), '3');
+ await form.selectOption('powder');
+ assert.equal(await worksheet.locator('[data-ar-field="report"]').inputValue(), '');
+ assert.equal(await worksheet.locator('[data-ar-basis-label]').innerText(), 'Your value per 100 g');
  await open(ids.cocoa);assert((await page.locator('[data-ingredient-routes]').innerText()).includes('INS 503(i)'));
  const assessment=page.locator('#veterinaryExportDate'),original=await assessment.inputValue();
  for(const date of ['2026-11-29','2026-12-01']){
