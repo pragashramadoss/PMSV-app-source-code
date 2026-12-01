@@ -6,7 +6,7 @@
   const link=k=>'<a rel="noopener" target="_blank" href="'+escape(data.sources[k][1])+'">'+escape(data.sources[k][0])+'</a>';
   const isReviewed=(product,at)=>product===id && (!at||at===date);
   const tableRows=()=>[['Section',...(data.nutritionForms?['Product form']:[]),'Parameter or decision','Requirement','Application or evidence','Minimum frequency','Provision','Official sources'],...data.rows.map(r=>[r.group,...(data.nutritionForms?[r.form]:[]),r.title,r.rule,r.detail,r.frequency,r.basis,r.source.map(k=>data.sources[k][1]).join(' | ')])];
-  const planRows=()=>data.rows.map(r=>({area:r.group,article:r.basis,parameter:r.title,form:r.form,status:'Reviewed · '+date,limit:r.limit||r.rule,unit:r.unit,notes:[r.detail,r.frequency].filter(Boolean).join(' · '),source:r.source.map(k=>data.sources[k][1]).join(' | ')}));
+  const planRows=()=>data.rows.map(r=>({area:r.planArea||r.group,article:r.basis,parameter:r.title,form:r.form,status:'Reviewed · '+date,limit:r.limit||r.rule,unit:r.unit,notes:[r.detail,r.frequency].filter(Boolean).join(' · '),source:r.source.map(k=>data.sources[k][1]).join(' | ')}));
   function amount(raw,positive=false) {
     if(typeof raw!=='number' && (typeof raw!=='string'||! /^(?:\d+(?:\.\d+)?|\.\d+)$/.test(raw.trim())))return null;
     const n=Number(raw);
