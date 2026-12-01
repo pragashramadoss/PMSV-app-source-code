@@ -939,14 +939,14 @@
       const replaced=new Set(live.map(row=>row.area));
       const rows=[...guide.planRows().filter(row=>!replaced.has(row.area)),...live];
       if(guide.evidenceAreas && Object.keys(state).some(key=>key!=='vetDate' && state[key])){
-        // Keep the reviewed powder criteria and any different result for a documented sample.
-        const identity=row=>[row.area,row.parameter].join('|');
-        const baseline=new Map(entries(id,vetDate,undefined,true)
-          .filter(row=>guide.evidenceAreas.has(row.area)).map(row=>[identity(row),row]));
+        // An ingredient and a finished product can have the same analyte but different criteria.
+        const fields=['area','parameter','article','form','status','limit','unit','notes'];
+        const signature=row=>JSON.stringify(fields.map(field=>row[field]??''));
+        const baseline=new Set(entries(id,vetDate,undefined,true)
+          .filter(row=>guide.evidenceAreas.has(row.area)).map(signature));
         for(const row of result){
           if(!guide.evidenceAreas.has(row.area))continue;
-          const previous=baseline.get(identity(row));
-          if(!previous || ['article','form','status','limit','unit','notes'].some(field=>row[field]!==previous[field])){
+          if(!baseline.has(signature(row))){
             rows.push({...row,area:'Recorded sample · '+row.area});
           }
         }
