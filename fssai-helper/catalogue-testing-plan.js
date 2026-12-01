@@ -881,9 +881,9 @@
       add(row);
     }
   }
-  function entries(id,vetDate=root.PMSVVeterinary.reviewDate,state) {
+  function entries(id,vetDate=root.PMSVVeterinary.reviewDate,state,catalogueOnly=false) {
     const guide=root.PMSVProductReviews?.get(id);
-    const reviewed=guide?.isReviewed(id,vetDate);
+    const reviewed=!catalogueOnly && guide?.isReviewed(id,vetDate);
     if(reviewed && (!state || !guide.liveAreas))return guide.planRows();
     if(!Object.hasOwn(E.products,id))return [];
     const result=[],add=row=>result.push(row);
@@ -937,7 +937,21 @@
     if(reviewed && guide.liveAreas) {
       const live=result.filter(row=>guide.liveAreas.has(row.area) || row===organic);
       const replaced=new Set(live.map(row=>row.area));
-      return [...guide.planRows().filter(row=>!replaced.has(row.area)),...live];
+      const rows=[...guide.planRows().filter(row=>!replaced.has(row.area)),...live];
+      if(guide.evidenceAreas && Object.keys(state).some(key=>key!=='vetDate' && state[key])){
+        // Keep the reviewed powder criteria and any different result for a documented sample.
+        const identity=row=>[row.area,row.parameter].join('|');
+        const baseline=new Map(entries(id,vetDate,undefined,true)
+          .filter(row=>guide.evidenceAreas.has(row.area)).map(row=>[identity(row),row]));
+        for(const row of result){
+          if(!guide.evidenceAreas.has(row.area))continue;
+          const previous=baseline.get(identity(row));
+          if(!previous || ['article','form','status','limit','unit','notes'].some(field=>row[field]!==previous[field])){
+            rows.push({...row,area:'Recorded sample · '+row.area});
+          }
+        }
+      }
+      return rows;
     }
     return result;
   }
