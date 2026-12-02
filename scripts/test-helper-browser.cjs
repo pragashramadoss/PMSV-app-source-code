@@ -1249,6 +1249,66 @@ async function testRecipeSamples(page,open){
   assert.equal(csv.includes('"Saffrole","10","ppm"'),date==='2026-11-30');
  }
 }
+async function testCarobPowder(page,open){
+  await open('06-06-2-carob-powder');
+  const guide=page.locator('[data-carob-powder]');
+  assert.match(await guide.locator('h3').innerText(),/carob powder/i);
+  const disclosure=guide.locator('[data-nutrition-disclosure]');
+  if(await disclosure.count()) await disclosure.locator(':scope > summary').click();
+  await guide.locator('[data-ar-field="serving"]').fill('5');
+  await guide.locator('[data-ar-field="report"]').fill('Carob powder analysis');
+  await guide.locator('[data-ar-value="0"]').fill('180');
+  assert.equal(await guide.locator('[data-ar-serve="0"]').innerText(),'9');
+  await guide.locator('[data-ar-field="report"]').fill('');
+  assert.equal(await guide.locator('[data-ar-results]').isDisabled(),true);
+  const getReview=page.waitForEvent('download');
+  await guide.locator('[data-ar-export]').click();
+  const reviewFile=await getReview;
+  const reviewText=fs.readFileSync(await reviewFile.path(),'utf8');
+  assert.match(reviewText,/acid.insoluble matter/i);
+  assert.match(reviewText,/tannin/i);
+  assert.match(reviewText,/https:\/\/[^,"]*fssai\.gov\.in/i);
+
+  const section=page.locator('[data-cp-lot-review]');
+  const lotField=name=>section.locator('[data-cp-'+name+']');
+  const metric=(kind,name)=>section.locator('[data-cp-'+kind+'="'+name+'"]');
+  await lotField('material').selectOption('carob');
+  await lotField('lot').fill('CP17-TEST-A');
+  await lotField('report').fill('Test lab A');
+  await lotField('basis').selectOption('asSold');
+  for(const [name,amount,unit] of [['ash','12','gKg'],['matter','5','percent'],['tannin','1500','mgKg']]){
+    await metric('unit',name).selectOption(unit);
+    await metric('value',name).fill(amount);
+  }
+  assert.equal(await lotField('save').isEnabled(),true);
+  await lotField('save').click();
+  await metric('value','tannin').fill('1501');
+  assert.match(await metric('result','tannin').innerText(),/above|exceed/i);
+  await lotField('lot').fill('CP17-TEST-B');
+  await lotField('report').fill('Test lab B');
+  await lotField('material').selectOption('carob');
+  await lotField('basis').selectOption('asSold');
+  for(const [name,amount,unit] of [['ash','1.3','percent'],['matter','4.9','percent'],['tannin','0.09','percent']]){
+    await metric('unit',name).selectOption(unit);
+    await metric('value',name).fill(amount);
+  }
+  await lotField('save').click();
+  await lotField('cases').selectOption({label:'CP17-TEST-A · Test lab A'});
+  assert.equal(await metric('value','tannin').inputValue(),'1500');
+  assert.equal(await metric('unit','tannin').inputValue(),'mgKg');
+  assert.equal(await lotField('report').inputValue(),'Test lab A');
+  const getLot=page.waitForEvent('download');
+  await lotField('export').click();
+  const lotFile=await getLot;
+  assert.equal(lotFile.suggestedFilename(),'PMSV-Carob-Powder-Lot.csv');
+  const lotCsv=fs.readFileSync(await lotFile.path(),'utf8');
+  assert.match(lotCsv,/CP17-TEST-A/);
+  assert.match(lotCsv,/1500/);
+  assert.match(lotCsv,/acid.insoluble matter/i);
+  await lotField('cases').selectOption({label:'CP17-TEST-B · Test lab B'});
+  assert.equal(await metric('value','tannin').inputValue(),'0.09');
+  assert.match(await metric('result','tannin').innerText(),/below/i);
+ }
 async function testCasingAndEgg(page,open){
  const casing='08-08-4-animal-casings',egg='10-10-2-egg-powder';
  await open(casing);
@@ -2355,6 +2415,7 @@ async function testCatalogueWorksheets(page, exhaustive) {
  await testSpicedFood(page,open);
  await testChildSupplement(page,open);
  await testAyurvedaPlan(page,open);
+ await testCarobPowder(page,open);
  await testCasingAndEgg(page,open);
  await testRecipeSamples(page,open);
  await testFunctionalSpice(page,open);

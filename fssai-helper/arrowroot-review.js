@@ -144,7 +144,16 @@
       root.PMSVCasingInspection.attach(pane,csv);
     }
   };
-  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela],[ksheerapaka.id,ksheerapaka],[appendixAdditives.id,appendixAdditives],[nutraceuticalAdditives.id,nutraceuticalAdditives],[animalCasings.id,animalCasings]]);
+  const carobGuide=createDryReview(root.PMSVCarobPowderData,{"id":"06-06-2-carob-powder","date":"2026-12-02","displayDate":"2 December 2026","name":"Carob Powder","stem":"Carob-Powder","slug":"carob-powder","identity":"Product 17 · FSSAI 2.11.7 · FoSCoS 06.2.1","scope":"Powder made from roasted, husk-free Ceratonia siliqua pods. The standard sets a maximum for total ash and acid-insoluble matter and a range for tannin.","primary":"cpStd","nutrition":"Nutrition for roasted carob powder","intro":"The comparison is USDA generic carob flour. USDA carbohydrate by difference includes dietary fibre. Enter verified figures for the marketed powder and its serving when preparing a required nutrition declaration or claim.","reference":"cpUSDA","column":"USDA carob flour per 100 g"});
+  const carobPowder={
+    ...carobGuide,
+    markup: () => carobGuide.markup()+root.PMSVCarobLot.markup(),
+    attach(pane,csv) {
+      carobGuide.attach(pane,csv);
+      root.PMSVCarobLot.attach(pane,csv);
+    }
+  };
+  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela],[ksheerapaka.id,ksheerapaka],[appendixAdditives.id,appendixAdditives],[nutraceuticalAdditives.id,nutraceuticalAdditives],[animalCasings.id,animalCasings],[carobPowder.id,carobPowder]]);
   const get=id=>guides.get(id)||root.PMSVWaterReviews?.get(id);
   const reviewed=(id,date)=>!!get(id)?.isReviewed(id,date);
   function completed(id,date) {
