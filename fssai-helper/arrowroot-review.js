@@ -153,7 +153,16 @@
       root.PMSVCarobLot.attach(pane,csv);
     }
   };
-  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela],[ksheerapaka.id,ksheerapaka],[appendixAdditives.id,appendixAdditives],[nutraceuticalAdditives.id,nutraceuticalAdditives],[animalCasings.id,animalCasings],[carobPowder.id,carobPowder]]);
+  const catechuGuide=createDryReview(root.PMSVCatechuData,{"id":"04-04-1-catechu-edible","date":"2026-12-02","displayDate":"2 December 2026","name":"Catechu (Edible)","stem":"Edible-Catechu","slug":"edible-catechu","identity":"Product 18 · FSSAI 2.11.2 · FoSCoS 04.1.2.2","scope":"Dried aqueous extract of Acacia catechu heartwood. Ordinary catechu and Bhatti Katha share the identity, drying, residue and total ash requirements. The HCl-insoluble ash limit depends on the manufacturing method.","primary":"ceStd","nutrition":"Nutrition of the marketed catechu","intro":"Select the form sold. Enter verified values per 100 g of the finished edible extract and the actual serving weight. Keep the analytical or formulation basis for any declared values.","reference":"ceNutr","column":"Reference per 100 g"});
+  const edibleCatechu={
+    ...catechuGuide,
+    markup: () => catechuGuide.markup()+root.PMSVCatechuLot.markup(),
+    attach(pane,csv) {
+      catechuGuide.attach(pane,csv);
+      root.PMSVCatechuLot.attach(pane,csv);
+    }
+  };
+  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela],[ksheerapaka.id,ksheerapaka],[appendixAdditives.id,appendixAdditives],[nutraceuticalAdditives.id,nutraceuticalAdditives],[animalCasings.id,animalCasings],[carobPowder.id,carobPowder],[edibleCatechu.id,edibleCatechu]]);
   const get=id=>guides.get(id)||root.PMSVWaterReviews?.get(id);
   const reviewed=(id,date)=>!!get(id)?.isReviewed(id,date);
   function completed(id,date) {

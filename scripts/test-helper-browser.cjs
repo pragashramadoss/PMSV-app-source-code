@@ -1680,6 +1680,36 @@ async function testImportAndSampleForms(page,open){
  assert.equal(await nutrition.locator('[data-ar-serve="1"]').textContent(),'2');
 
 }
+async function testCatechuReview(page,open){
+ await open('04-04-1-catechu-edible');
+ const guide=page.locator('[data-edible-catechu]');
+ assert.match(await guide.locator('h3').innerText(),/catechu/i);
+ await guide.locator('[data-ar-field="report"]').fill('Catechu nutrition test');
+ await guide.locator('[data-ar-field="serving"]').fill('2');
+ await guide.locator('[data-ar-value="0"]').fill('140');
+ assert.equal(await guide.locator('[data-ar-serve="0"]').innerText(),'2.8');
+ const panel=page.locator('[data-ce-lot-review]'),field=k=>panel.locator('[data-ce-'+k+']'),cell=(k,id)=>panel.locator('[data-ce-'+k+'="'+id+'"]');
+ await field('lot').fill('CE18-A');await field('report').fill('Analysis A');await field('variant').selectOption('ordinary');
+ await cell('unit','acid').selectOption('percent');await cell('value','acid').fill('0.51');await cell('method','acid').check();
+ assert.match(await cell('outcome','acid').innerText(),/Above/);await field('save').click();
+ await field('variant').selectOption('bhatti');assert.equal(await cell('value','acid').inputValue(),'');
+ await cell('unit','acid').selectOption('gKg');await cell('value','acid').fill('15');await cell('method','acid').check();
+ assert.match(await cell('outcome','acid').innerText(),/evidence of the bhatti method/i);
+ await field('variantRef').fill('Bhatti process record A');assert.match(await cell('outcome','acid').innerText(),/At or below/);
+ await field('mark').selectOption('absent');await field('colour').selectOption('expected');
+ assert.match(await field('observations').innerText(),/missing or inconspicuous/i);
+ await field('save').click();
+ await field('cases').selectOption({label:'CE18-A · Analysis A · Ordinary edible catechu'});
+ assert.equal(await cell('value','acid').inputValue(),'0.51');
+ await field('cases').selectOption({label:'CE18-A · Analysis A · Bhatti Katha'});
+ assert.equal(await cell('value','acid').inputValue(),'15');
+ const waiting=page.waitForEvent('download');await field('export').click();
+ const file=await waiting;assert.equal(file.suggestedFilename(),'PMSV-Edible-Catechu-Lot.csv');
+ const saved=fs.readFileSync(await file.path(),'utf8');
+ assert.match(saved,/Bhatti process record A/);assert.match(saved,/Dark green, then purple/);assert.match(saved,/1\.5/);
+ await cell('value','acid').fill('15.01');assert.equal(await cell('method','acid').isChecked(),false);
+ await cell('method','acid').check();assert.match(await cell('outcome','acid').innerText(),/Above/);
+}
 async function testIngredientChecks(page,open){
  const leaf='100-100-silver-leaf-chandi-ka-warq';
  await open(leaf);
@@ -2423,6 +2453,7 @@ async function testCatalogueWorksheets(page, exhaustive) {
  await testDextrinLead(page,open);
  await testSweetenerSamples(page,open);
  await testPowderStandards(page,open);
+ await testCatechuReview(page,open);
  await testIngredientChecks(page,open);
  await testImportAndSampleForms(page,open);
  await testSaltAndIngredientRoutes(page,open);
