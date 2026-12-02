@@ -1298,6 +1298,24 @@ async function testAdditiveMetalPlan(page,open){
  assert.equal(await field('panelAdditiveLot').inputValue(),'');assert(!(await status.innerText()).includes('Named finished article'));
 }
 async function testAyurvedaPlan(page,open){
+ const narikelaId='102-102-1-14-3-narikela-ksheerika-milky-coconut-delight';
+ await open(narikelaId);
+ const batch=page.locator('[data-narikela-yield]');
+ const weight=key=>batch.locator('[data-nk-weight="'+key+'"]');
+ assert.equal(await batch.locator('[data-nk-value="1"]').innerText(),'—');
+ await weight('milk').fill('100');
+ await weight('coconut').fill('50');
+ await weight('yield').fill('100');
+ assert.equal(await batch.locator('[data-nk-value="1"]').innerText(),'5.18');
+ assert.equal(await batch.locator('[data-nk-value="3"]').innerText(),'25.17');
+ await weight('yield').fill('151');
+ assert.equal(await batch.locator('[data-nk-value="1"]').innerText(),'—');
+ assert.match(await batch.locator('[data-nk-status]').innerText(),/exceeds/);
+ const assessment=page.locator('#veterinaryExportDate'), previousDate=await assessment.inputValue();
+ if(previousDate!=='2026-12-02')await batch.locator('[data-nk-date]').click();
+ assert.equal(await assessment.inputValue(),'2026-12-02');
+ await assessment.fill(previousDate);
+
  const id='102-102-1-14-2-ksheerasara-sweetened-condensed-milk';
  await open(id);
  const box=page.locator('[data-testing-plan]');await box.locator(':scope > summary').click();
