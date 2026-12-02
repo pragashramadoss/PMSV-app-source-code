@@ -1283,6 +1283,22 @@ async function testFunctionalSpice(page,open){
  assert(!(await status.innerText()).includes('30 µg/kg'));
 }
 async function testAdditiveMetalPlan(page,open){
+ const nutraId='99-99-1-additives-va-vf-of-nutraceutical-regulations-excluding-those-already-standardised';
+ await open(nutraId);
+ const lookup=page.locator('[data-ns-lookup]');
+ const use=field=>lookup.locator('[data-ns-'+field+']');
+ await use('category').selectOption('slimming');await use('entry').selectOption('24');
+ await use('amount').fill('321');await use('confirm').check();
+ assert.match(await use('status').innerText(),/Above/);
+ await use('category').selectOption('format');await use('entry').selectOption('34');
+ assert.equal(await use('amount').inputValue(),'');assert.match(await use('unit').innerText(),/mg\/capsule/);
+ await use('amount').fill('200');await use('confirm').check();
+ assert.match(await use('status').innerText(),/At or below/);
+ await use('amount').fill('201');assert.equal(await use('confirm').isChecked(),false);
+ await use('confirm').check();assert.match(await use('status').innerText(),/Above/);
+ const assessmentDownload=page.waitForEvent('download');await use('export').click();
+ const assessmentFile=await assessmentDownload;
+ assert.match(fs.readFileSync(await assessmentFile.path(),'utf8'),/mg\/capsule/);
  const id='99-99-1-additives-permitted-under-appendix-a-of-fss-fps-and-fa-regulations-2011-and-other-';
  await open(id);
  const dose=page.locator('[data-ad-dose]');
