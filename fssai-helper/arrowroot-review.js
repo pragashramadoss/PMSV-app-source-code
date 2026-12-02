@@ -108,7 +108,16 @@
       root.PMSVNarikelaYield.attach(pane);
     }
   };
-  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela]]);
+  const drinkReview=createDryReview(root.PMSVKsheerapakaReviewData,{"id":"102-102-1-14-7-ksheerapaka-mystic-milk-quartet","date":"2026-12-02","displayDate":"2 December 2026","name":"Ksheerapaka (Mystic Milk Quartet)","stem":"Ksheerapaka","slug":"ksheerapaka","identity":"Product 13 · FoSCoS 102.1 · Category A recipe 14.7","scope":"A buffalo-milk drink prepared with strained aromatic-flower infusion and sugar. The official recipe records a precaution for people with diabetes.","primary":"kpRecipe","nutrition":"Finished-drink nutrition per 100 mL","intro":"Enter verified values for the retail declaration. The recipe gives no fixed sugar quantity or final volume. The separate estimator uses the actual batch. Total sugars include the sugars naturally present in milk.","reference":"mcLab","column":"Published finished-drink value"});
+  const ksheerapaka={
+    ...drinkReview,
+    markup: () => drinkReview.markup()+root.PMSVKsheerapakaBatch.markup(),
+    attach(pane,csv) {
+      drinkReview.attach(pane,csv);
+      root.PMSVKsheerapakaBatch.attach(pane);
+    }
+  };
+  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela],[ksheerapaka.id,ksheerapaka]]);
   const get=id=>guides.get(id)||root.PMSVWaterReviews?.get(id);
   const reviewed=(id,date)=>!!get(id)?.isReviewed(id,date);
   function completed(id,date) {

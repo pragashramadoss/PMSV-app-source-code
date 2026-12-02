@@ -1298,6 +1298,17 @@ async function testAdditiveMetalPlan(page,open){
  assert.equal(await field('panelAdditiveLot').inputValue(),'');assert(!(await status.innerText()).includes('Named finished article'));
 }
 async function testAyurvedaPlan(page,open){
+ await open('102-102-1-14-7-ksheerapaka-mystic-milk-quartet');
+ const drink=page.locator('[data-kp-batch]');
+ const drinkField=key=>drink.locator('[data-kp-input="'+key+'"]');
+ assert.equal(await drink.locator('[data-kp-output="0"]').innerText(),'—');
+ await drinkField('milk').fill('200');await drinkField('sugar').fill('20');await drinkField('volume').fill('200');
+ assert.equal(await drink.locator('[data-kp-output="1"]').innerText(),'3.68');
+ assert.equal(await drink.locator('[data-kp-output="3"]').innerText(),'10');
+ assert.equal(await drink.locator('[data-kp-output="0"]').innerText(),'147.5');
+ await drinkField('volume').fill('0');assert.equal(await drink.locator('[data-kp-output="3"]').innerText(),'—');
+ assert.match(await page.locator('[data-ksheerapaka] [data-ar-basis-label]').innerText(),/100 mL/);
+
  const narikelaId='102-102-1-14-3-narikela-ksheerika-milky-coconut-delight';
  await open(narikelaId);
  const batch=page.locator('[data-narikela-yield]');
