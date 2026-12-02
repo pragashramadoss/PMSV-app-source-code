@@ -1285,6 +1285,21 @@ async function testFunctionalSpice(page,open){
 async function testAdditiveMetalPlan(page,open){
  const id='99-99-1-additives-permitted-under-appendix-a-of-fss-fps-and-fa-regulations-2011-and-other-';
  await open(id);
+ const dose=page.locator('[data-ad-dose]');
+ const doseField=k=>dose.locator('[data-ad-use="'+k+'"]');
+ await doseField('route').selectOption('chocolate');
+ await doseField('amount').fill('8');await doseField('strength').fill('50');await doseField('mass').fill('10');await doseField('other').fill('1');
+ assert.equal(await dose.locator('[data-ad-result]').innerText(),'500 mg/kg');
+ await dose.locator('[data-ad-confirm]').check();
+ assert.match(await dose.locator('[data-ad-status]').innerText(),/Within/);
+ await doseField('other').fill('1.1');
+ assert.equal(await dose.locator('[data-ad-confirm]').isChecked(),false);
+ await dose.locator('[data-ad-confirm]').check();
+ assert.match(await dose.locator('[data-ad-status]').innerText(),/Above/);
+ const doseExport=page.waitForEvent('download');await dose.locator('[data-ad-use-csv]').click();
+ const doseFile=await doseExport;
+ assert.match(fs.readFileSync(await doseFile.path(),'utf8'),/Above the selected numerical maximum/);
+ await doseField('route').selectOption('emulsifier');assert.equal(await doseField('amount').inputValue(),'');
  const dl=page.waitForEvent('download');await page.locator('[data-additive-metal-export]').click();
  const file=await dl;assert.equal(file.suggestedFilename(),'PMSV-FSSAI-'+id+'-Additive-Metals-R173.csv');
  const csv=fs.readFileSync(await file.path(),'utf8');assert(csv.includes('PGPR')&&csv.includes('Dry matter')&&!csv.includes('Acetylated distarch'));

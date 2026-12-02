@@ -117,7 +117,16 @@
       root.PMSVKsheerapakaBatch.attach(pane);
     }
   };
-  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela],[ksheerapaka.id,ksheerapaka]]);
+  const additiveReview=createDryReview(root.PMSVAppendixAdditiveData,{"id":"99-99-1-additives-permitted-under-appendix-a-of-fss-fps-and-fa-regulations-2011-and-other-","date":"2026-12-02","displayDate":"2 December 2026","name":"Permitted food additives under Appendix A and other food standards","stem":"Appendix-A-Additives","slug":"appendix-additives","identity":"Product 14 · FoSCoS 99.1","scope":"For the residual listing of permitted additives. Check the supplied identity against the separate standardized and nutraceutical entries. Select the actual receiving food to assess its permitted use, maximum level or GMP condition.","primary":"adClass","nutrition":"Nutrition when the additive is sold as such","intro":"A nutrition panel is generally exempt for food additives sold as such. If a nutrition or health claim is made, declare verified nutrition for the actual solid or liquid preparation. Evaluate the finished food separately.","reference":"adNutr","column":"Generic nutrient value","worksheetDisclosure":"Open the nutrition worksheet for a claim or voluntary declaration"});
+  const appendixAdditives={
+    ...additiveReview,
+    markup: () => additiveReview.markup()+root.PMSVAdditiveUse.markup(),
+    attach(pane,csv) {
+      additiveReview.attach(pane,csv);
+      root.PMSVAdditiveUse.attach(pane,csv);
+    }
+  };
+  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela],[ksheerapaka.id,ksheerapaka],[appendixAdditives.id,appendixAdditives]]);
   const get=id=>guides.get(id)||root.PMSVWaterReviews?.get(id);
   const reviewed=(id,date)=>!!get(id)?.isReviewed(id,date);
   function completed(id,date) {
