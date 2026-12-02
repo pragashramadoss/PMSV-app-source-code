@@ -135,7 +135,16 @@
       root.PMSVNutraceuticalUse.attach(pane,csv);
     }
   };
-  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela],[ksheerapaka.id,ksheerapaka],[appendixAdditives.id,appendixAdditives],[nutraceuticalAdditives.id,nutraceuticalAdditives]]);
+  const casingGuide=createDryReview(root.PMSVAnimalCasingData,{"id":"08-08-4-animal-casings","date":"2026-12-02","displayDate":"2 December 2026","name":"Animal Casings","stem":"Animal-Casings","slug":"animal-casings","identity":"Product 16 · FSSAI 2.5.2(14) · FoSCoS 08.4","scope":"Natural casings from small intestine, large intestine, oesophagus or urinary bladder of slaughtered food animals. The applicable calibre measurement is diameter for wet-salted casings and half-circumference for dried casings.","primary":"acStd","nutrition":"Nutrition for the marketed casing","intro":"Select the preserved form. Use verified values for the edible casing on the declared basis, including retained salt. Keep the product or laboratory reference and serving weight with the calculation.","reference":"acNutr","column":"Reference per 100 g"});
+  const animalCasings={
+    ...casingGuide,
+    markup: () => casingGuide.markup()+root.PMSVCasingInspection.markup(),
+    attach(pane,csv) {
+      casingGuide.attach(pane,csv);
+      root.PMSVCasingInspection.attach(pane,csv);
+    }
+  };
+  const guides=new Map([[arrowroot.id,arrowroot],[cocoa.id,cocoa],[massCake.id,massCake],[coconutMilkPowder.id,coconutMilkPowder],[coffeeChicory.id,coffeeChicory],[colostrum.id,colostrum],[eggPowder.id,eggPowder],[enzymePrep.id,enzymePrep],[royalJelly.id,royalJelly],[narikela.id,narikela],[ksheerapaka.id,ksheerapaka],[appendixAdditives.id,appendixAdditives],[nutraceuticalAdditives.id,nutraceuticalAdditives],[animalCasings.id,animalCasings]]);
   const get=id=>guides.get(id)||root.PMSVWaterReviews?.get(id);
   const reviewed=(id,date)=>!!get(id)?.isReviewed(id,date);
   function completed(id,date) {

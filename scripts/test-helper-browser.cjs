@@ -1251,7 +1251,50 @@ async function testRecipeSamples(page,open){
 }
 async function testCasingAndEgg(page,open){
  const casing='08-08-4-animal-casings',egg='10-10-2-egg-powder';
- await open(casing);await page.locator('.vet-scope>summary').click();await page.locator('[data-vet-assessment]>summary').click();
+ await open(casing);
+ {
+  const guide=page.locator('[data-animal-casings]');
+  assert.match(await guide.locator('h3').innerText(),/animal casings/i);
+  const nutrition=guide.locator('[data-nutrition-disclosure]');
+  if (await nutrition.count()) await nutrition.locator(':scope > summary').click();
+  await guide.locator('[data-ar-field="serving"]').fill('5');
+  await guide.locator('[data-ar-value="0"]').fill('160');
+  await guide.locator('[data-ar-field="report"]').fill('Test casing nutrition report');
+  assert.equal(await guide.locator('[data-ar-serve="0"]').innerText(),'8');
+  await guide.locator('[data-ar-field="report"]').fill('');
+  assert.equal(await guide.locator('[data-ar-results]').isDisabled(),true);
+
+  const reviewDownload=page.waitForEvent('download');
+  await guide.locator('[data-ar-export]').click();
+  const reviewFile=await reviewDownload;
+  assert.match(reviewFile.suggestedFilename(),/Animal-Casings-Requirements-2026-12-02\.csv$/i);
+  const requirements=fs.readFileSync(await reviewFile.path(),'utf8');
+  assert.match(requirements,/half.{1,4}circumference/i);
+  assert.match(requirements,/diameter/i);
+
+  const inspection=page.locator('[data-casing-inspection]');
+  const field=name=>inspection.locator('[data-ci-'+name+']');
+  await field('organ').selectOption('small');
+  await field('form').selectOption('salted');
+  assert.match(await field('method').innerText(),/diameter/i);
+  await field('species').fill('Sheep');
+  await field('lot').fill('Casing lot 16');
+  await field('calibre').fill('22.5');
+  await field('inspection').selectOption('clear');
+  assert.equal(await field('export').isEnabled(),true);
+  await field('inspection').selectOption('defect');
+  assert.equal(await field('export').isDisabled(),true);
+  await field('defect').first().check();
+  const lotDownload=page.waitForEvent('download');
+  await field('export').click();
+  const lotRecord=fs.readFileSync(await (await lotDownload).path(),'utf8');
+  assert.match(lotRecord,/Casing lot 16/);assert.match(lotRecord,/22\.5/);
+  await field('form').selectOption('dried');
+  assert.match(await field('method').innerText(),/half.{1,4}circumference/i);
+  assert.equal(await field('calibre').inputValue(),'');
+  assert.equal(await field('export').isDisabled(),true);
+ }
+ await page.locator('.vet-scope>summary').click();await page.locator('[data-vet-assessment]>summary').click();
  const f=k=>page.locator('.vet-scope [data-ws-field="'+k+'"]'),out=page.locator('[data-vet-comparison]');
  await f('vetMatrix').selectOption('casing');await f('vetRow').selectOption('vet-1-0');await f('vetCasingPortion').selectOption('small');
  await f('vetCasingProcess').selectOption('salted');await f('vetSource').fill('Sheep natural casing spec');
