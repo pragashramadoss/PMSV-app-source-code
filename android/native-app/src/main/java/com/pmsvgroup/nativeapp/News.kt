@@ -81,6 +81,9 @@ object DigestCodec {
         return Digest(dailyId(date), o.optString("title", "PMSV updates"), o.getString("body"), date)
     }
 
+    fun currentDay(items: List<NewsItem>, today: String = DigestCodec.today()): Digest? =
+        latestAvailable(items.filter { it.published == today }, today)?.takeIf { it.date == today }
+
     // A manual preview can show the latest available day, including yesterday.
     // Keep its real publication date; automatic daily alerts still require today.
     fun latestAvailable(items: List<NewsItem>, today: String = DigestCodec.today()): Digest? {

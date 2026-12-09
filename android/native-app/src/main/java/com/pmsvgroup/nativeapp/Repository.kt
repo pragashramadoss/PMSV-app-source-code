@@ -33,8 +33,12 @@ class PmsvRepository(context: Context) {
     fun saved(): List<NewsItem> = runCatching { NewsCodec.parse(preferences.getString("saved", "{\"news\":[]}")!!) }.getOrDefault(emptyList())
     fun save(items: List<NewsItem>) { preferences.edit().putString("saved", NewsCodec.encode(items)).apply() }
     fun digest(): Digest? {
-        val o = JSONObject(get("push/latest"))
-        return DigestCodec.parse(o)
+        // The compact endpoint is preferred. If it is stale, empty, or unavailable,
+        // try the live feed; never turn cached/yesterday's headlines into today's alert.
+        val today = DigestCodec.today()
+        val compact = runCatching { DigestCodec.parse(JSONObject(get("push/latest")), today) }.getOrNull()
+        if (compact != null) return compact
+        return DigestCodec.currentDay(NewsCodec.parse(get("news")), today)
     }
     fun latestNews(): NewsSnapshot = try {
         NewsSnapshot(refresh())
@@ -46,6 +50,8 @@ class PmsvRepository(context: Context) {
         connection.connectTimeout = 12000
         connection.readTimeout = 15000
         connection.instanceFollowRedirects = false
+        connection.useCaches = false
+        connection.setRequestProperty("Cache-Control", "no-cache")
         connection.setRequestProperty("Accept", "application/json")
         connection.setRequestProperty("User-Agent", "PMSV-Native/2.0 Android")
         try {

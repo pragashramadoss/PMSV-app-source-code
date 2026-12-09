@@ -160,6 +160,46 @@ class NotificationNavigationTest {
         }
     }
 
+    @Test fun failedAndEmptyDigestCanRecoverWithoutDoublePosting() {
+        val context = compose.activity
+        if (Build.VERSION.SDK_INT >= 33) InstrumentationRegistry.getInstrumentation().uiAutomation
+            .grantRuntimePermission(context.packageName, Manifest.permission.POST_NOTIFICATIONS)
+        val prefs = Alerts.prefs(context)
+        val snapshot = prefs.all.toMap()
+        val manager = context.getSystemService(NotificationManager::class.java)
+        val today = DigestCodec.today()
+        val due = DailyNotificationPolicy.readyAt(System.currentTimeMillis())
+        val gap = TimeUnit.HOURS.toMillis(2)
+        val digest = Digest(DigestCodec.dailyId(today), "Daily news", "1. A real headline", today)
+        try {
+            prefs.edit().clear().putBoolean("enabled", true).commit()
+            val failure = Alerts.runDaily(context, due) { throw java.io.IOException("offline") }
+            assertEquals(androidx.work.ListenableWorker.Result.retry(), failure)
+            assertEquals("", Alerts.last(context))
+            val empty = Alerts.runDaily(context, due + gap) { null }
+            assertEquals(androidx.work.ListenableWorker.Result.retry(), empty)
+            assertEquals("", Alerts.last(context))
+            val delivered = Alerts.runDaily(context, due + gap * 2) { digest }
+            assertEquals(androidx.work.ListenableWorker.Result.success(), delivered)
+            assertEquals(digest.id, Alerts.last(context))
+            val duplicate = Alerts.runDaily(context, due + gap * 3) { error("Already delivered; must not fetch") }
+            assertEquals(androidx.work.ListenableWorker.Result.success(), duplicate)
+            assertTrue(manager.activeNotifications.any { it.id == 100 })
+        } finally {
+            val edit = prefs.edit().clear()
+            snapshot.forEach { (key, value) ->
+                when (value) {
+                    is String -> edit.putString(key, value)
+                    is Boolean -> edit.putBoolean(key, value)
+                    is Long -> edit.putLong(key, value)
+                    is Int -> edit.putInt(key, value)
+                }
+            }
+            edit.commit()
+            manager.cancel(100)
+        }
+    }
+
     private fun captureNotification() {
         val instrumentation = InstrumentationRegistry.getInstrumentation()
         val automation = instrumentation.uiAutomation

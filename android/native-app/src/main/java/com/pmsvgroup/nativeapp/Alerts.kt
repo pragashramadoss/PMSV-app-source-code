@@ -117,7 +117,7 @@ object Alerts {
             .setLargeIcon(BitmapFactory.decodeResource(context.resources, R.drawable.pmsv_logo))
             .setColor(Color.rgb(49, 85, 217))
             .setContentTitle(title).setContentText(body).setStyle(NotificationCompat.BigTextStyle().bigText(body))
-            .setContentIntent(pending).setOnlyAlertOnce(id == DAILY_ID).setAutoCancel(true).build()
+            .setContentIntent(pending).setAutoCancel(true).build()
         return try {
             NotificationManagerCompat.from(context).notify(id, notification)
             true
@@ -134,11 +134,19 @@ object Alerts {
 
     // Serialize daily attempts and delivery; no separate foreground catch-up worker.
     // Network attempts are counted independently, never treated as delivery.
-    @Synchronized
-    internal fun runDaily(context: Context, load: () -> Digest? = { PmsvRepository(context).digest() }): ListenableWorker.Result {
+    private val running = java.util.concurrent.atomic.AtomicBoolean(false)
+    internal fun runDaily(
+        context: Context,
+        now: Long = System.currentTimeMillis(),
+        load: () -> Digest? = { PmsvRepository(context).digest() }
+    ): ListenableWorker.Result {
+        if (!running.compareAndSet(false, true)) return ListenableWorker.Result.retry()
+        return try { runCycle(context, now, load) } finally { running.set(false) }
+    }
+
+    private fun runCycle(context: Context, now: Long, load: () -> Digest?): ListenableWorker.Result {
         if (!enabled(context) || !allowed(context)) return ListenableWorker.Result.success()
         val saved = prefs(context)
-        val now = System.currentTimeMillis()
         val today = DailyNotificationPolicy.day(now)
         val day = saved.getString("v3AttemptDay", null)
         val attempts = if (day == today) saved.getInt("v3Attempts", 0) else 0

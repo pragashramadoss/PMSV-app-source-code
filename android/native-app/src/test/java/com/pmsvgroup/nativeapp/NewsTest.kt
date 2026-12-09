@@ -46,6 +46,11 @@ class NewsTest {
         json.put("count", 0)
         assertNull(DigestCodec.parse(json, "2026-11-15"))
     }
+    @Test fun fallbackDigestOnlyUsesCurrentDayHeadlines() {
+        assertNull(DigestCodec.currentDay(listOf(news, milk), "2026-11-15"))
+        assertEquals("pmsv-news-2026-11-14", DigestCodec.currentDay(listOf(news, milk), "2026-11-14")!!.id)
+        assertNull(DigestCodec.currentDay(listOf(news.copy(tab = "blogs")), "2026-11-14"))
+    }
     @Test fun manualNewsPreviewUsesActualLatestDateWhenTodayIsEmpty() {
         val digest = DigestCodec.latestAvailable(listOf(milk, news), "2026-11-15")!!
         assertEquals("2026-11-14", digest.date)
