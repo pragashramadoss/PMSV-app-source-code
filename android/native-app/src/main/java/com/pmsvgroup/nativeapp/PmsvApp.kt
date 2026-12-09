@@ -515,11 +515,26 @@ private fun storyLabel(item: NewsItem): String = when (item.tab) {
 }
 @Composable private fun NotificationControls(enabled: Boolean, allowed: Boolean, toggle: (Boolean) -> Unit, test: suspend () -> NewsAlertResult, settings: () -> Unit, message: String, setMessage: (String) -> Unit) {
     val scope = rememberCoroutineScope()
+    val context = androidx.compose.ui.platform.LocalContext.current
+    var diagnostic by remember(enabled, allowed) { mutableStateOf(Alerts.status(context)) }
+    DisposableEffect(context, enabled, allowed) {
+        val preferences = Alerts.prefs(context)
+        val listener = android.content.SharedPreferences.OnSharedPreferenceChangeListener { _, _ ->
+            diagnostic = Alerts.status(context)
+        }
+        preferences.registerOnSharedPreferenceChangeListener(listener)
+        onDispose { preferences.unregisterOnSharedPreferenceChangeListener(listener) }
+    }
     var sending by remember { mutableStateOf(false) }
     Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
         Text("Daily update alerts", fontWeight = FontWeight.Bold)
-        Text(if (enabled && allowed) "Enabled on this device" else "Alerts are off", color = Muted, style = MaterialTheme.typography.bodyMedium)
-        Button(onClick = { toggle(!(enabled && allowed)) }, modifier = Modifier.fillMaxWidth(), shape = ButtonShape) { Text(if (enabled && allowed) "Turn off notifications" else "Allow notifications") }
+        Text(when {
+            enabled && allowed -> "Enabled on this device"
+            enabled -> "Enabled in PMSV; blocked by Android"
+            else -> "Alerts are off"
+        }, color = Muted, style = MaterialTheme.typography.bodyMedium)
+        Text(diagnostic, style = MaterialTheme.typography.bodySmall, color = Muted)
+        Button(onClick = { toggle(!enabled) }, modifier = Modifier.fillMaxWidth(), shape = ButtonShape) { Text(if (enabled) "Turn off notifications" else "Allow notifications") }
         OutlinedButton(onClick = {
             sending = true
             setMessage("")
@@ -535,7 +550,7 @@ private fun storyLabel(item: NewsItem): String = when (item.tab) {
         Text("Sends the latest available headlines with their publication date.", color = Muted, style = MaterialTheme.typography.bodySmall)
         if (message.isNotBlank()) Text(message, style = MaterialTheme.typography.bodyMedium)
         TextButton(onClick = settings) { Text("Android notification settings") }
-        Text("The app checks for new headlines once per day when online and sends at most one automatic daily alert. Android may delay background checks.", color = Muted, style = MaterialTheme.typography.bodySmall)
+        Text("One daily digest after 2 PM IST when online. Only failed or empty checks can retry (up to two recovery attempts). Android may delay background work.", color = Muted, style = MaterialTheme.typography.bodySmall)
     }
 }
 @Composable private fun WhiteCard(content: @Composable ColumnScope.() -> Unit) {

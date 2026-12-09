@@ -70,20 +70,6 @@ fun displayDate(value: String): String = runCatching {
 
 data class Digest(val id: String, val title: String, val body: String, val date: String = "")
 
-// This pure policy can be tested without Android WorkManager. Legacy check
-// timestamps are interpreted in India time during the first upgraded launch.
-internal object DailyCheckPolicy {
-    fun alreadyChecked(lastDay: String?, legacyCheckMillis: Long, today: String): Boolean {
-        if (lastDay != null) return lastDay == today
-        if (legacyCheckMillis <= 0L) return false
-        return runCatching {
-            java.time.Instant.ofEpochMilli(legacyCheckMillis)
-                .atZone(java.time.ZoneId.of("Asia/Kolkata"))
-                .toLocalDate().toString() == today
-        }.getOrDefault(false)
-    }
-}
-
 object DigestCodec {
     fun today(): String = LocalDate.now(java.time.ZoneId.of("Asia/Kolkata")).toString()
     fun dailyId(date: String) = "pmsv-news-$date"
@@ -94,6 +80,9 @@ object DigestCodec {
         // The website reuses its tag; date is essential to avoid suppressing tomorrow's alert.
         return Digest(dailyId(date), o.optString("title", "PMSV updates"), o.getString("body"), date)
     }
+
+    fun currentDay(items: List<NewsItem>, today: String = DigestCodec.today()): Digest? =
+        latestAvailable(items.filter { it.published == today }, today)?.takeIf { it.date == today }
 
     // A manual preview can show the latest available day, including yesterday.
     // Keep its real publication date; automatic daily alerts still require today.
