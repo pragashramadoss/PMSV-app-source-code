@@ -24,7 +24,8 @@ class MainActivity : ComponentActivity() {
     private var navigation by mutableStateOf(Pair("home", 0L))
     private val permission = registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         alertAllowed = granted && Alerts.allowed(this)
-        if (alertAllowed) { Alerts.setEnabled(this, true); alertEnabled = true }
+        alertEnabled = Alerts.enabled(this)
+        Alerts.reconcile(this)
     }
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -46,12 +47,15 @@ class MainActivity : ComponentActivity() {
                     alertsEnabled = alertEnabled, alertsAllowed = alertAllowed,
                     toggleAlerts = { value ->
                         if (!value) { Alerts.setEnabled(this, false); alertEnabled = false }
-                        else if (Alerts.allowed(this)) { Alerts.setEnabled(this, true); alertEnabled = true }
-                        else if (Build.VERSION.SDK_INT >= 33 && ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED)
-                            permission.launch(Manifest.permission.POST_NOTIFICATIONS)
                         else {
                             Alerts.setEnabled(this, true)
-                            openSettings()
+                            alertEnabled = true
+                            alertAllowed = Alerts.allowed(this)
+                            if (!alertAllowed) {
+                                if (Build.VERSION.SDK_INT >= 33 && ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED)
+                                    permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                                else openSettings()
+                            }
                         }
                     },
                     testAlert = { Alerts.previewLatest(this) },
