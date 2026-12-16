@@ -1,0 +1,195 @@
+const fs=require('fs'),assert=require('assert'),vm=require('vm'),zlib=require('zlib')
+const html=zlib.gunzipSync(fs.readFileSync('PMSV-FSSAI-Product-Helper-R352.html.gz')).toString()
+const code=Array.from(html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi),m=>m[1]);code.forEach(s=>new vm.Script(s))
+const panel=code.find(x=>x.includes('function auditNutrition(')),calc=new Function(panel.slice(panel.indexOf('function auditNutrition'),panel.indexOf('const rows='))+';return auditNutrition')()
+const rows=JSON.parse(panel.split('const rows=')[1].split(',root=document')[0]),modes=rows.map(x=>x[5]),scripts=code
+assert.equal(rows.length,150);assert.equal(new Set(rows.map(x=>x[13])).size,147)
+let c=vm.createContext({console,TextEncoder,URL,Intl,structuredClone,setTimeout,clearTimeout});c.window=c
+const start=code.findIndex(x=>x.includes('Source review snapshot 30 Oct')),end=code.findIndex(x=>x.includes('root.PMSVCatalogueWorksheets =')||x.includes('root.PMSVCatalogueWorksheets='))
+assert(start>0 && end>start)
+for(let i=start;i<=end;i++)if(i!==start+1)vm.runInContext(code[i],c)
+let v=rows.map(row=>{let id=row[13],g=c.PMSVProductReviews.get(id)||c.PMSVWaterReviews.get(id);assert.equal(c.PMSVTestingPlan.entries(id,'2026-12-15').length,row[9]);if(row[0]===27)assert(g.markup().includes('<h3>Scheduled nutraceutical ingredients'));return {probe:g?[[20,25,50],[0,25,50],['',25,50],[-1,25,50],[20,0,50]].map(x=>g.calculate(...x)):null}})
+const sample={mcBasis:true,mcForm:"mass",cbCarb:true,cbEdible:true,unit:'g',serving:25,pack:100,kcal:255,protein:10,carb:25,fat:10,sugar:15,added:5,sat:2,trans:0,animal:true,chol:20,sodium:80,fibre:4,polyols:2,erythritol:5,organic:2,ethanol:1,mufa:3,pufa:4,omega3:1,omega6:2};
+const results=modes.map((m,i)=>{
+ let f=x=>calc(m,{...sample,...x}),a=f({voluntary:true});
+ if(m==='Alcohol'){assert(!Object.keys(a.rda).length);assert(f({claim:true}).issues.length);assert(f({showEnergy:true,kcal:null}).missing.length)}
+ else{
+ assert.equal(a.energy,255);assert.equal(a.servings,4);assert.equal(a.rda.sodium,1);assert.equal(a.rda.added,2.5);assert.equal(a.rda.trans,0);assert(Math.abs(a.rda.fat-250/67)<0.00001);assert.equal(a.rda.kcal,3.1875);assert.equal(a.rda.sat,50/22)
+ let check=x=>f({voluntary:true,...x})
+ for(let x of [{added:17},{sugar:29},{sat:11},{serving:0},{pack:10},{kcal:278}])assert(check(x).issues.length>a.issues.length)
+ for(let k of ['sodium','trans','added','protein','chol','fibre','erythritol'])assert(check({[k]:null}).missing.includes(k))
+ assert(!check({fat:.5,chol:null}).missing.includes('chol'))
+ assert(!check({fat:.6,density:1.3,unit:'ml',chol:null}).missing.includes('chol'))
+ if(m.startsWith('Exempt')){assert(f({}).panel.startsWith('Exemption'));assert.equal(f({claim:true}).panel,'Panel')}
+ if(m==='Fat')assert(check({omega3:null}).missing.includes('omega3'))
+ }
+ let p=v[i].probe;if(p){assert(p.slice(2).every(x=>x===null));assert.equal(p[0].percent,i<2?1:10);assert.equal(p[1].percent,0)}
+ return {n:i+1,m,common:true,old:p?'Serving arithmetic':'Separate panel'}
+})
+for(let code of scripts.filter(x=>/const b=document.getElementById\('nut\d+rev'/.test(x))){
+ let i=Number(code.match(/nut(\d+)rev/)[1]),values=[25,100,255,10,25,15,5,10,2,0,20,80,4,2,5,2,1],rows=values.slice(2).map(()=>({cells:[{},{},{},{}]})),status={},b={querySelectorAll:k=>k==='input'?values.map(valueAsNumber=>({valueAsNumber})):rows,querySelector:()=>status}
+ new Function('document',code)({getElementById:()=>b});b.oninput()
+ assert.equal(rows[9].cells[3].textContent,1);assert.equal(rows[4].cells[3].textContent,2.5);assert(status.textContent.includes('255'));values[6]=17;b.oninput();assert(status.textContent.includes('sugar'));values[11]=NaN;b.oninput();assert.equal(rows[9].cells[3].textContent,'—');results[i-1].old+=' + panel arithmetic'
+}
+console.log(results.length,results.filter(r=>r.old.includes('+')).length)
+const a=[panel]
+const nodes={},el=()=>({querySelectorAll(){return []},value:'',children:[],append(e){this.children.push(e);this.lastChild=e},replaceChildren(){this.children=[];this.value=''},add(e){if(!this.value)this.value=e.value;this.append(e)},setAttribute(k,v){this[k]=v}});
+const root={querySelector(k){return nodes[k]??=el()}},form=root.querySelector('#qaForm');form.elements=[];form.reset=()=>{};
+vm.runInNewContext(a[0],{document:{getElementById:()=>root,createElement:el},Option:function(t,v){this.value=v},setTimeout});
+const pick=nodes['#qaPick'];assert.equal(pick.children.length,150);
+for(let i=1;i<=150;i++){pick.value=i;pick.onchange();assert(nodes['#qaInfo'].children[0].textContent.includes(i<=13?'Full audit completed':'Open'));assert(nodes['#qaInfo'].lastChild.href.startsWith('https://'))}
+nodes['#qaStatus'].value='Open';nodes['#qaStatus'].onchange();assert.equal(pick.children.length,137);nodes['#qaFind'].value='27';nodes['#qaFind'].oninput();assert(nodes['#qaInfo'].children[0].textContent.includes('Scheduled'));console.log('150 selections and status filters OK')
+const starch=x=>calc("Arrowroot",{...x,unit:x.unit||'g'});
+assert.equal(starch({arPlain:true}).panel,'Panel')
+assert.equal(starch({arBasis:true}).panel,'Panel')
+assert(starch({arBasis:true,arPlain:true}).panel.includes('omission'))
+assert.equal(starch({arBasis:true,arPlain:true,claim:true}).panel,'Panel')
+assert.equal(starch({arBasis:true,arPlain:true,oil:true}).panel,'Panel')
+const dry=starch({serving:20,pack:200,protein:0.3,carb:84.75,fat:.1,fibre:3.4,polyols:0,erythritol:0,organic:0,ethanol:0,sodium:2,kcal:357})
+assert(Math.abs(dry.energy-347.9)<1e-7);assert(dry.issues.some(t=>t.includes('Reconcile energy')))
+assert(dry.missing.includes('added')&&dry.missing.includes('sugar'));assert.equal(dry.servings,10);assert.equal(dry.portions.sodium,.4);assert.equal(dry.rda.sodium,.02)
+const plan=c.PMSVTestingPlan.entries(rows[2][13],'2026-12-15');assert.equal(plan.length,86);assert(plan[58].source.includes('FAQ_Labelling'));assert(plan[58].source.includes('Version_IX'));assert(plan[67].limit.includes('250 g'))
+assert(c.PMSVProductReviews.get(rows[2][13]).markup().includes('FAQ 30'))
+console.log('Arrowroot checks OK')
+const cocoa=(x)=>calc('Cocoa beans',{...sample,...x})
+assert.equal(cocoa({cbEdible:false}).energy,null)
+assert.equal(cocoa({unit:'ml'}).energy,null)
+assert.equal(cocoa({cbTrade:true}).panel,'Pack or documents')
+assert(cocoa({cbPlain:true,cbBasis:true}).panel.includes('omission'))
+assert.equal(cocoa({cbPlain:true,cbBasis:true,claim:true}).panel,'Panel')
+assert.equal(cocoa({cbCarb:false,carb:38.25,fibre:15.31}).energy,null)
+assert(cocoa({sodium:null}).missing.includes('sodium'))
+const grade=new Function(panel.slice(panel.indexOf('function beanQuality'),panel.indexOf("const names=['Moisture"))+';return beanQuality')()
+assert(grade([8,100,4,8,2,4]).every(x=>x.startsWith('Within')))
+assert(grade([8.01,100,5,9,3,5]).every(x=>x.startsWith('Review')))
+assert(grade([NaN,0,0,0,0,0]).every(x=>x.startsWith('Pending')))
+assert(grade([8,100,1.1,-1,101,NaN]).slice(1).every(x=>x.startsWith('Pending')))
+const beans=c.PMSVTestingPlan.entries(rows[3][13],'2026-12-15')
+assert.equal(beans.length,98);assert(beans[72].source.includes('Version_IX'));assert(beans[78].notes.includes('NOT FOR RETAIL SALE'))
+assert(!beans[81].notes.includes('today'))
+assert.equal(rows[3][10],13);assert.equal(rows[3][4],'Full audit completed')
+console.log('Cocoa beans checks OK')
+const qa=new Function(panel.slice(panel.indexOf('function massQuality'),panel.indexOf('const mcNames'))+';return massQuality')()
+for(const form of ['mass','cake']){
+ let values=[10,5,form==='mass'?1.75:4.5,60,1,12,7]
+ assert(qa(form,values).every(x=>x.startsWith('Within')||x==='Not applicable'))
+ assert(qa(form,values.map(x=>x+0.01)).every(x=>x.startsWith('Review')||x==='Not applicable'))
+ assert(qa(form,values.map(x=>NaN)).every(x=>x.startsWith('Pending')||x==='Not applicable'))
+}
+assert(qa('mass',[0,0,0,46.99])[3].startsWith('Review'));assert(qa('mass',[0,0,0,47])[3].startsWith('Within'));assert.equal(qa('cake',[0,0,0,47])[3],'Not applicable')
+const cocoa5=x=>calc('Cocoa mass and cake',{...sample,protein:14,carb:14,sugar:.2,added:null,fat:52,sat:32,trans:null,animal:false,sodium:null,fibre:16,organic:0,ethanol:0,polyols:0,erythritol:0,kcal:612,...x})
+let a5=cocoa5({});assert.equal(a5.energy,612);assert.equal(a5.portions.kcal,153);for(let k of ['sodium','trans','added'])assert(a5.missing.includes(k))
+assert.equal(cocoa5({mcForm:''}).energy,null);assert.equal(cocoa5({mcBasis:false}).energy,null)
+assert.equal(cocoa5({mcForm:'cake',fat:null}).energy,null)
+assert.equal(cocoa5({mcTrade:true}).panel,'Pack or documents')
+for(let [k,p] of [['mc473','HOLD'],['mcXS','XS141'],['mcRecipe','Identity conflict']])assert(cocoa5({[k]:true}).issues.some(t=>t.includes(p)))
+const p5=c.PMSVTestingPlan.entries(rows[4][13],'2026-12-15');assert.equal(p5.length,119);assert(p5[110].notes.includes('NOT FOR RETAIL SALE'));assert(p5[113].source.includes('Version_IX'));assert.equal(rows[4][10],29)
+console.log('Mass, cake, nutrition and restrictions OK')
+
+const cp6=x=>calc('Coconut powder',{...sample,cpVerified:true,cpMoist:2.5,cpFFA:.2,cpDensity:.3,fat:58.5,...x})
+assert.equal(cp6({}).dryFat,60)
+for(const x of [{},{cpDensity:.45}])assert(!cp6(x).issues.some(t=>t.includes('HOLD')))
+for(const x of [{fat:58.49},{cpDensity:.46},{cpDensity:.29},{cpMoist:2.51},{cpFFA:.201},{cpMilk:true,cpVegan:true},{cpAdded:true},{cpMoist:100}])assert(cp6(x).issues.some(t=>t.includes('HOLD')))
+assert(cp6({cpMilk:true}).issues.some(t=>t.includes('Contains Milk')))
+assert(!cp6({}).issues.some(t=>t.includes('Contains Milk')))
+assert.equal(cp6({unit:'ml'}).dryFat,undefined)
+for(const [protein,carb,fat,fibre,kcal,expected] of [[6,26,65,.6,706,714.2],[7.1,23.9,62,.5,682,683]])assert.equal(cp6({protein,carb,fat,fibre,kcal,polyols:0,erythritol:0,organic:0,ethanol:0}).energy,expected)
+console.log('Coconut checks passed')
+const coffee7=x=>calc('Coffee blend',{...sample,cfCoffee:51,cfChicory:49,cfAsh:7.5,cfAcid:.6,cfExtract:50,cfHot:30,cfCold:180,cfTemp:16,...x})
+for(let [cfForm,cfCaf,cfMoist] of [['ground',.6,5],['instant',1.4,4],['dg',.1,5],['di',.3,4]]){
+ let run=x=>coffee7({cfForm,cfCaf,cfMoist,...x}),bad=x=>run(x).issues.some(t=>t.includes('HOLD'))
+ assert(!bad({}));assert(!run({}).missing.length);assert(run({}).panel.startsWith('Exemption'));assert.equal(run({claim:true}).panel,'Panel')
+ for(let x of [{cfCoffee:50,cfChicory:50},{cfCoffee:52},{cfCaf:cfCaf+(cfForm.startsWith('d')?.01:-.01)},{cfMoist:cfMoist+.1},{cfExtra:true},{cfAcid:.61},...(cfMoist===4?[{cfHot:31},{cfCold:181},{cfTemp:13},{cfAsh:10.1}]:[{cfExtract:51},{cfAsh:7.6}])])assert(bad(x))
+}
+for(let [carb,k] of [[60.9,331.6],[76.3,393.2]]){const t={cfForm:'instant',voluntary:true,protein:14.3,carb,fibre:15.4,fat:0,organic:0,ethanol:0,polyols:0,erythritol:0,kcal:362};assert(Math.abs(coffee7(t).energy-k)<.001);assert.equal(coffee7({...t,cfInclusive:true}).energy,null)}
+console.log('Four coffee forms passed')
+const co8=x=>calc('Colostrum',{...sample,coForm:'liquid',coSource:'Cow',coMoist:80,coIg:1.8,coLf:.2,protein:7,fat:4,carb:4,sugar:4,added:0,sat:2,trans:0,mufa:0,pufa:0,omega3:0,omega6:0,fibre:0,organic:0,ethanol:0,polyols:0,erythritol:0,kcal:80,...x})
+const pow8=x=>co8({coForm:'powder',coMoist:4,coIg:8.5,coLf:1.2,protein:40,fat:17.5,coAsh:8.64,coScorch:15,...x})
+const held8=r=>r.issues.some(t=>t.includes('HOLD'))
+for(let run of [co8,pow8]){assert(!held8(run({})));assert(!run({}).missing.length);assert(held8(run({coAdd:true})));assert(run({animal:false,chol:null}).missing.includes('chol'))}
+for(let x of [{coMoist:80.01},{coIg:1.79},{coLf:.19},{protein:6.99},{fat:3.99},{unit:'ml',density:null}])assert(held8(co8(x)))
+for(let x of [{coMoist:4.01},{coIg:8.49},{coLf:1.19},{protein:39.99},{fat:17.49},{coAsh:8.65},{coScorch:15.1},{unit:'ml'}])assert(held8(pow8(x)))
+assert(!held8(co8({unit:'ml',density:1.05,protein:7.35,fat:4.2})))
+assert(Math.abs(pow8({}).dryAsh-9)<1e-8);assert.equal(pow8({coDry:true,coAsh:9}).dryAsh,9)
+assert.equal(co8({coN:1}).nProtein,6.38)
+assert(co8({coRaw:true}).panel.startsWith('Exemption'));assert.equal(co8({coRaw:true,claim:true}).panel,'Panel')
+assert.equal(pow8({protein:50.5,carb:17.5,fat:22}).energy,470)
+assert.equal(co8({}).energy,80);assert.equal(co8({}).portions.kcal,20)
+console.log('Colostrum checks passed')
+const ep9=x=>calc('Egg powder',{...sample,epForm:'whole',epWater:2,epSolids:98,epPH:4.2,epLipid:41.2,epSource:true,epLabel:true,protein:47.1,fat:41.2,carb:2,sugar:0,added:0,sat:0,trans:0,mufa:0,pufa:0,omega3:0,omega6:0,fibre:0,organic:0,ethanol:0,polyols:0,erythritol:0,...x})
+const hold9=x=>ep9(x).issues.some(t=>t.includes('HOLD'))
+const yolk9={epForm:'yolk',protein:33.1,epLipid:61.6,fat:61.6,epPH:3.9},white9={epForm:'white',protein:84,fat:.32,epLipid:null,epPH:null}
+for(let t of [{},yolk9,white9]){assert(!hold9(t));assert(!ep9(t).missing.length);assert(hold9({...t,epWater:2.01,epSolids:97.99}));assert(hold9({...t,epSolids:91.49}))}
+for(let t of [{protein:44.99},{protein:45},{protein:47.099},{epPH:4.19},{epLipid:41.19},{...yolk9,protein:33.09},{...yolk9,epLipid:61.59},{...yolk9,epPH:3.89},{unit:'ml'},{epResidue:true},{epAdd:true}])assert(hold9(t))
+assert(ep9({protein:45}).issues.some(t=>t.includes('Hindi')))
+assert(ep9({animal:false,chol:null}).missing.includes('chol'))
+assert(!ep9({...white9,chol:null}).missing.includes('chol'))
+for(const [protein,carb,fat,energy] of [[48.17,2.38,43.95,597.75],[33.63,.66,59.13,669.33],[84.08,4.51,.32,357.24]])assert(Math.abs(ep9({protein,carb,fat}).energy-energy)<1e-6)
+console.log('Egg powder checks passed')
+const ez10=x=>calc('Enzyme preparation',{...sample,ezRoute:'enzyme',ezForm:'solid',ezPermission:true,ezAllergen:true,...x})
+const flour10=x=>ez10({ezRoute:'additive',ezFlour:'specific',ezMg:1000,ezKg:10,...x})
+assert.equal(rows[9][4],'Full audit completed');assert.equal(rows.filter(t=>t[4]==='Full audit completed').length,13)
+assert(!html.includes('Carbohydrase from malted barley')&&!html.includes('Carbohydrase from A. niger'))
+for(let ezRoute of ['enzyme','additive','aid']){
+ assert(ez10({ezRoute}).panel.startsWith('Exemption'))
+ assert.equal(ez10({ezRoute,claim:true}).energy,255)
+ assert(ez10({ezRoute,claim:true,sodium:null}).missing.includes('sodium'))
+ assert(ez10({ezRoute,oil:true,sat:null,trans:null}).missing.includes('trans'))
+}
+for(let ezRoute of ['food','direct',''])assert(!ez10({ezRoute}).panel.startsWith('Exemption'))
+assert.equal(ez10({ezForm:'liquid',unit:'ml',claim:true,density:1.2}).portions.kcal,63.75)
+assert.equal(ez10({unit:'ml',claim:true}).energy,null)
+assert.equal(ez10({claim:true,ezActivity:true}).energy,null)
+assert.equal(flour10({}).flourRate,100)
+assert(!flour10({}).issues.some(t=>t.includes('HOLD')))
+for(let t of [{ezMg:1000.01},{ezFlour:'excluded'},{ezPermission:false}])assert(flour10(t).issues.some(v=>v.includes('HOLD')))
+assert(flour10({ezKg:0}).missing.length)
+assert(ez10({ezAllergen:false}).missing.length)
+console.log('Enzyme route, nutrition and flour limits passed')
+const rj11=x=>calc('Royal jelly',{...sample,rjForm:'one',rjRaw:true,rjFeed:true,rjMark:true,rjWater:64,rjHda:1.4,rjTotal:12,rjF:5,rjG:4,rjAcid:30,rjIso:-20,rjS:2,rjM:1,rjT:.5,rjE:.5,protein:13,fat:5,carb:13,sugar:12,added:0,sat:1,trans:0,chol:1,fibre:0,organic:0,ethanol:0,polyols:0,erythritol:0,mufa:0,pufa:0,omega3:0,omega6:0,kcal:149,...x})
+const rh11=x=>rj11(x).issues.some(t=>t.includes('HOLD'))
+for(let x of [{},{rjWater:62},{rjWater:68.5},{rjIso:-29},{rjAcid:53},{rjForm:'two',rjIso:-14,rjS:4,rjE:1,rjT:1,rjM:2}]){assert(!rh11(x));assert(!rj11(x).missing.length)}
+for(let x of [{rjForm:'other'},{rjWater:61.99},{rjWater:68.51},{rjAdded:true},{added:1},{rjHda:1.39},{rjS:3.01},{rjT:.51},{rjM:1.51},{rjE:.51},{rjIso:-19.99},{rjForm:'two',rjIso:-13.99},{rjIso:-29.01},{rjAcid:53.1},{protein:10.99},{fat:1.99},{rjF:1.99},{rjG:9.01},{rjTotal:6.99},{sugar:11}])assert(rh11(x))
+assert(rj11({}).panel.startsWith('Exemption'));assert(!rj11({rjForm:'other'}).panel.startsWith('Exemption'))
+assert.equal(rj11({claim:true}).energy,149);assert.equal(rj11({claim:true}).portions.kcal,37.25)
+assert(rj11({claim:true,chol:null}).missing.includes('chol'))
+assert(rj11({rjIso:NaN}).missing.length)
+console.log('Royal jelly checks passed')
+const nk12=x=>calc('Narikela',{...sample,added:0,nkRecipe:true,nkAge:25,nkMilk:true,nkLabel:true,nkMilkG:1000,nkKernel:200,nkYield:500,...x})
+const nh12=x=>nk12(x).issues.some(t=>t.includes('HOLD'))
+assert(!nh12({}));assert(!nk12({}).missing.length)
+for(let x of [{nkAge:24},{nkExtra:true},{nkDisease:true},{nkFort:true},{added:1},{nkYield:1200},{nkYield:260},{unit:'ml'},{animal:false}])assert(nh12(x))
+assert(nk12({nkMilk:false}).missing.length);assert(nk12({nkYield:0}).missing.length)
+assert.equal(nk12({nkExtra:true}).recipeKcal,undefined)
+const legacy12=new Function(html.split('globalThis.PMSVNarikelaYield = ')[1].split('/* FSSAI Category A')[0].replace('(() => {','return (() => {'))()
+const out12=legacy12.calculate(1000,200,500)
+assert(Math.abs(out12[4]-4.168)<1e-8)
+assert(Math.abs(nk12({}).recipeKcal-out12[6])<1e-8)
+assert(Math.abs(out12[6]-(4*(out12[1]+out12[2])+9*out12[3]+2*out12[4]))<1e-8)
+assert.equal(legacy12.calculate(1000,200,260),null);assert.equal(legacy12.calculate(1000,200,1200),null)
+assert.equal(nk12({}).portions.kcal,63.75)
+console.log('Narikela recipe and both yield calculators passed',out12)
+for(const rjForm of ['one','two']){
+ assert(rj11({rjForm}).panel.startsWith('Exemption'))
+ for(const changed of [{added:.01},{oil:true},{rjAdded:true}]){
+ const v=rj11({rjForm,...changed,sodium:null})
+ assert(!v.panel.startsWith('Exemption'));assert(v.issues.some(i=>i.includes('HOLD')));assert(v.missing.includes('sodium'))
+ }
+}
+console.log('Royal jelly recheck passed')
+const kp13=x=>calc('Ksheerapaka',{...sample,kpRecipe:true,kpAge:25,kpPrecaution:true,kpMilk:true,kpLabel:true,kpMass:1000,kpWater:1000,kpSugar:50,kpYield:1000,unit:'ml',density:1.05,...x})
+const kh13=x=>kp13(x).issues.some(v=>v.includes('HOLD'))
+assert.equal(rows[12][4],'Full audit completed')
+assert(!kh13({}));assert(!kp13({}).missing.length)
+for(let x of [{kpAge:24},{kpWater:990},{kpSugar:0},{kpYield:100},{kpYield:2100},{kpExtra:true},{kpDisease:true},{kpFort:true},{kpPrecaution:false},{kpCan:true,kpTin:150.01},{kpTin:250.1}])assert(kh13(x))
+assert(!kh13({kpCan:true,kpTin:150}));assert(!kh13({kpTin:250}))
+assert(kp13({density:null}).missing.length);assert(kp13({kpMilk:false}).missing.length)
+assert.equal(kp13({}).kpAdded,5);assert(Math.abs(kp13({}).kpKcal-127.5)<.00001)
+assert(kp13({added:0}).issues.some(t=>t.includes('Reconcile added')))
+assert(kp13({serving:200,pack:400}).issues.some(t=>t.includes('10.00 g')))
+assert(kp13({unit:'g',serving:210,pack:420}).issues.some(t=>t.includes('10.00 g')))
+const kpSrc=html.split('globalThis.PMSVKsheerapakaBatch = ')[1].split('})();')[0]+'})();'
+const kpLegacy=new Function('return '+kpSrc)()
+assert.equal(kpLegacy.calculate(1000,0,1000),null)
+assert.equal(kpLegacy.calculate(1000,50,1000)[0],kp13({}).kpKcal)
+console.log('Ksheerapaka checks passed')
