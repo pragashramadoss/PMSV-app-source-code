@@ -1,21 +1,21 @@
 # PMSV FSSAI Product Helper
-R393 · 17 December 2026
+R394 · 17 December 2026
 
-Download index.html and open it in a current browser supporting gzip DecompressionStream. To edit the self-contained source extract PMSV-FSSAI-Product-Helper-R393.html.gz. The previous R340 workbook covers 126–150 and predates this audit.
+Download index.html and open it in a current browser supporting gzip DecompressionStream. To edit the self-contained source extract PMSV-FSSAI-Product-Helper-R394.html.gz. The previous R340 workbook covers 126–150 and predates this audit.
 
 ## Audit of the helper
 The first 150 checkpoints cover 147 distinct IDs. Repeated checkpoints 113, 122 and 135 correspond to 18, 19 and 7. Product 27 is scheduled nutraceutical ingredients. The earlier display heading was wrong.
 
-Checkpoints 1–54 have a completed catalogue audit. Scope covers plain natural mineral water, packaged drinking water, native arrowroot starch , whole fermented dried cocoa beans, plain cocoa mass , plain press cake , coconut milk powder , coffee-chicory mixtures , colostrum , egg powder , enzyme preparations , raw royal jelly , Narikela Ksheerika , Ksheerapaka , Appendix A additive scope , nutraceutical additives , animal casings , carob powder , edible catechu , chia seeds and soluble dextrin, Dried glucose syrup, Vending water, Cocoa sugar mixes, Edible lactose, Child supplement, Frozen fruits, Scheduled ingredients, Misri, Functional premix, Pickled eggs, Polyols, Sajji Khar, Salt substitutes, Seedless tamarind, Silver leaf, Trehalose, Water chestnut flour, Lajadi Kashaya, Krishara, Golaka Dugdha, Ksheerasara, Yava Ksheera, Dugdha Kupika, Sugandhit Ksheera, Kulmasha, Ace-K, Ammonium bicarbonate, Fumaric acid, Tartaric acid, Trisodium citrate, Ajowan, RTD, Almond kernels, Dairy analogue. Added ingredients and claims require reassessment. This is a review of regulatory logic and nutrition applicability, not a certificate, lab report, or approval for an actual SKU or lot.
+Checkpoints 1–55 have a completed catalogue audit. Scope covers plain natural mineral water, packaged drinking water, native arrowroot starch , whole fermented dried cocoa beans, plain cocoa mass , plain press cake , coconut milk powder , coffee-chicory mixtures , colostrum , egg powder , enzyme preparations , raw royal jelly , Narikela Ksheerika , Ksheerapaka , Appendix A additive scope , nutraceutical additives , animal casings , carob powder , edible catechu , chia seeds and soluble dextrin, Dried glucose syrup, Vending water, Cocoa sugar mixes, Edible lactose, Child supplement, Frozen fruits, Scheduled ingredients, Misri, Functional premix, Pickled eggs, Polyols, Sajji Khar, Salt substitutes, Seedless tamarind, Silver leaf, Trehalose, Water chestnut flour, Lajadi Kashaya, Krishara, Golaka Dugdha, Ksheerasara, Yava Ksheera, Dugdha Kupika, Sugandhit Ksheera, Kulmasha, Ace-K, Ammonium bicarbonate, Fumaric acid, Tartaric acid, Trisodium citrate, Ajowan, RTD, Almond kernels, Dairy analogue, Cream analogue. Added ingredients and claims require reassessment. This is a review of regulatory logic and nutrition applicability, not a certificate, lab report, or approval for an actual SKU or lot.
 
-- PMSV-R393-Audit-1-150.csv records each status, nutrition route, source and next verification. Mention flags identify keywords in plan rows and panel text. They do not establish correctness.
-- PMSV-R393-Limit-Checks.csv compares 3442 limits and conditions, including repeated checkpoints. For natural mineral water the stricter horizontal arsenic limit applies. The packaged water ranges include the February 2026 changes.
-- PMSV-R393-Trace.csv is a review queue. It samples existing rule text beginning with numbers or comparator symbols. An automatic candidate means at least one parameter word and all extracted numbers co-occur near a source line. Page hits do not verify food scope, inequality, units, dates or legal interpretation. A missing match can mean a different source edition, incomplete retrieval or extraction format. The separate comparison register controls over these hints.
+- PMSV-R394-Audit-1-150.csv records each status, nutrition route, source and next verification. Mention flags identify keywords in plan rows and panel text. They do not establish correctness.
+- PMSV-R394-Limit-Checks.csv compares 3521 limits and conditions, including repeated checkpoints. For natural mineral water the stricter horizontal arsenic limit applies. The packaged water ranges include the February 2026 changes.
+- PMSV-R394-Trace.csv is a review queue. It samples existing rule text beginning with numbers or comparator symbols. An automatic candidate means at least one parameter word and all extracted numbers co-occur near a source line. Page hits do not verify food scope, inequality, units, dates or legal interpretation. A missing match can mean a different source edition, incomplete retrieval or extraction format. The separate comparison register controls over these hints.
 - The new calculator was tested using synthetic values for all 150 routes. Blank values are not zero. Earlier calculators were tested separately where identified. No claim or exemption is automatically approved. Source evidence and open items take precedence over historical progress labels.
 
-To run the calculator regressions from this folder, use Node.js with test393.cjs. No external modules required.
+To run the calculator regressions from this folder, use Node.js with test394.cjs. No external modules required.
 
-## Arrowroot • 16 December 2026
+## Arrowroot • 17 December 2026
 
 The product standard at 2.4.14(1) identifies separated, purified rhizome starch. Neither the adjacent sago table nor the raw crop specification is a finished arrowroot standard. The new 28 comparisons cover seven conditional IS 1006:1984 checks, six additive rows, eight contaminant checks, six raw crop checks and the regulatory dispatch quantity. The latter is not an analytical portion. The Arrowroot CSV lists the scope and remaining evidence for all 86 entries. Source references are specific to each row and should be rechecked at the date of use.
 
@@ -27,7 +27,7 @@ PMSV-R343-Cocoa-Beans-Audit.csv covers all 98 catalogue rows. Five quality limit
 
 Select 4 in the audit register. The quality screen takes moisture as a percent and four defect groups as integer counts. Enter the combined count for germinated or flat beans, counting overlap once. Check physical purity and live insects separately. Nutrition uses edible-portion values, not the wet or dry mass of a discarded shell. Verify the retail exemption or non-retail documentation as applicable.
 
-PMSV-R393-Gaps.csv records the changes. Run node test393.cjs from this folder for the calculation and selection tests. These use synthetic inputs and DOM stubs, not an end-to-end browser test.
+PMSV-R394-Gaps.csv records the changes. Run node test394.cjs from this folder for the calculation and selection tests. These use synthetic inputs and DOM stubs, not an end-to-end browser test.
 
 ## Cocoa mass, chocolate liquor and press cake • 16 December 2026
 
@@ -35,7 +35,7 @@ PMSV-R344-Cocoa-Mass-Cake-Audit.csv contains 119 scope decisions. The 29 compari
 
 Choose checkpoint 5 and select a form before entering data. The nutrition calculator requires confirmation of the analytical basis. Switching forms clears the audit inputs. The 612 kcal example belongs to one supplier specification and does not populate product values. A press cake grade is not a full nutrition panel. Report data on the applicable analytical basis, particularly for shell, alkalinity, ash and crude fibre.
 
-Run node test393.cjs with the compressed R393 source in this directory. Tests cover calculation modules and selection logic using synthetic data and DOM stubs. No production deployment or actual batch verification is implied.
+Run node test394.cjs with the compressed R394 source in this directory. Tests cover calculation modules and selection logic using synthetic data and DOM stubs. No production deployment or actual batch verification is implied.
 
 
 ## R345 • Coconut milk powder
@@ -192,3 +192,6 @@ R386 also corrects Kulmasha trace notes for repeated test names. Use this trace 
 
 ## R393 • Dairy analogue
 54 catalogue audits completed, 96 open. PMSV-R393-Dairy-analogue-Audit.csv covers 74 entries. Separated replacement declarations, process forms, milk ingredient M1, fat basis and 18 conditional additive limits. Retail panel, claims, industrial trans and optional prepared-energy comparison. Review actual evidence before release.
+
+## R394 • Cream analogue
+55 catalogue audits completed, 95 open. PMSV-R394-Cream-analogue-Audit.csv covers 79 entries. Removed the casein-only criterion from cream powder and added five-unit, sterility, nutrition and 13 additive checks. Verify serving, claims, prepared powder basis, industrial trans and ingredient M1. Review actual evidence before release.
