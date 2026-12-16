@@ -1,19 +1,19 @@
 # PMSV FSSAI Product Helper
-R380 · 16 December 2026
+R381 · 16 December 2026
 
-Download index.html and open it in a current browser supporting gzip DecompressionStream. To edit the self-contained source extract PMSV-FSSAI-Product-Helper-R380.html.gz. The previous R340 workbook covers 126–150 and predates this audit.
+Download index.html and open it in a current browser supporting gzip DecompressionStream. To edit the self-contained source extract PMSV-FSSAI-Product-Helper-R381.html.gz. The previous R340 workbook covers 126–150 and predates this audit.
 
 ## Audit of the helper
 The first 150 checkpoints cover 147 distinct IDs. Repeated checkpoints 113, 122 and 135 correspond to 18, 19 and 7. Product 27 is scheduled nutraceutical ingredients. The earlier display heading was wrong.
 
-Checkpoints 1–41 have a completed catalogue audit. Scope covers plain natural mineral water, packaged drinking water, native arrowroot starch , whole fermented dried cocoa beans, plain cocoa mass , plain press cake , coconut milk powder , coffee-chicory mixtures , colostrum , egg powder , enzyme preparations , raw royal jelly , Narikela Ksheerika , Ksheerapaka , Appendix A additive scope , nutraceutical additives , animal casings , carob powder , edible catechu , chia seeds and soluble dextrin, Dried glucose syrup, Vending water, Cocoa sugar mixes, Edible lactose, Child supplement, Frozen fruits, Scheduled ingredients, Misri, Functional premix, Pickled eggs, Polyols, Sajji Khar, Salt substitutes, Seedless tamarind, Silver leaf, Trehalose, Water chestnut flour, Lajadi Kashaya, Krishara, Golaka Dugdha, Ksheerasara. Added ingredients and claims require reassessment. This is a review of regulatory logic and nutrition applicability, not a certificate, lab report, or approval for an actual SKU or lot.
+Checkpoints 1–42 have a completed catalogue audit. Scope covers plain natural mineral water, packaged drinking water, native arrowroot starch , whole fermented dried cocoa beans, plain cocoa mass , plain press cake , coconut milk powder , coffee-chicory mixtures , colostrum , egg powder , enzyme preparations , raw royal jelly , Narikela Ksheerika , Ksheerapaka , Appendix A additive scope , nutraceutical additives , animal casings , carob powder , edible catechu , chia seeds and soluble dextrin, Dried glucose syrup, Vending water, Cocoa sugar mixes, Edible lactose, Child supplement, Frozen fruits, Scheduled ingredients, Misri, Functional premix, Pickled eggs, Polyols, Sajji Khar, Salt substitutes, Seedless tamarind, Silver leaf, Trehalose, Water chestnut flour, Lajadi Kashaya, Krishara, Golaka Dugdha, Ksheerasara, Yava Ksheera. Added ingredients and claims require reassessment. This is a review of regulatory logic and nutrition applicability, not a certificate, lab report, or approval for an actual SKU or lot.
 
-- PMSV-R380-Audit-1-150.csv records each status, nutrition route, source and next verification. Mention flags identify keywords in plan rows and panel text. They do not establish correctness.
-- PMSV-R380-Limit-Checks.csv compares 1910 limits and conditions, including repeated checkpoints. For natural mineral water the stricter horizontal arsenic limit applies. The packaged water ranges include the February 2026 changes.
-- PMSV-R380-Trace.csv is a review queue. It samples existing rule text beginning with numbers or comparator symbols. An automatic candidate means at least one parameter word and all extracted numbers co-occur near a source line. Page hits do not verify food scope, inequality, units, dates or legal interpretation. A missing match can mean a different source edition, incomplete retrieval or extraction format. The separate comparison register controls over these hints.
+- PMSV-R381-Audit-1-150.csv records each status, nutrition route, source and next verification. Mention flags identify keywords in plan rows and panel text. They do not establish correctness.
+- PMSV-R381-Limit-Checks.csv compares 2071 limits and conditions, including repeated checkpoints. For natural mineral water the stricter horizontal arsenic limit applies. The packaged water ranges include the February 2026 changes.
+- PMSV-R381-Trace.csv is a review queue. It samples existing rule text beginning with numbers or comparator symbols. An automatic candidate means at least one parameter word and all extracted numbers co-occur near a source line. Page hits do not verify food scope, inequality, units, dates or legal interpretation. A missing match can mean a different source edition, incomplete retrieval or extraction format. The separate comparison register controls over these hints.
 - The new calculator was tested using synthetic values for all 150 routes. Blank values are not zero. Earlier calculators were tested separately where identified. No claim or exemption is automatically approved. Source evidence and open items take precedence over historical progress labels.
 
-To run the calculator regressions from this folder, use Node.js with test380.cjs. No external modules required.
+To run the calculator regressions from this folder, use Node.js with test381.cjs. No external modules required.
 
 ## Arrowroot • 16 December 2026
 
@@ -27,7 +27,7 @@ PMSV-R343-Cocoa-Beans-Audit.csv covers all 98 catalogue rows. Five quality limit
 
 Select 4 in the audit register. The quality screen takes moisture as a percent and four defect groups as integer counts. Enter the combined count for germinated or flat beans, counting overlap once. Check physical purity and live insects separately. Nutrition uses edible-portion values, not the wet or dry mass of a discarded shell. Verify the retail exemption or non-retail documentation as applicable.
 
-PMSV-R380-Gaps.csv records the changes. Run node test380.cjs from this folder for the calculation and selection tests. These use synthetic inputs and DOM stubs, not an end-to-end browser test.
+PMSV-R381-Gaps.csv records the changes. Run node test381.cjs from this folder for the calculation and selection tests. These use synthetic inputs and DOM stubs, not an end-to-end browser test.
 
 ## Cocoa mass, chocolate liquor and press cake • 16 December 2026
 
@@ -35,7 +35,7 @@ PMSV-R344-Cocoa-Mass-Cake-Audit.csv contains 119 scope decisions. The 29 compari
 
 Choose checkpoint 5 and select a form before entering data. The nutrition calculator requires confirmation of the analytical basis. Switching forms clears the audit inputs. The 612 kcal example belongs to one supplier specification and does not populate product values. A press cake grade is not a full nutrition panel. Report data on the applicable analytical basis, particularly for shell, alkalinity, ash and crude fibre.
 
-Run node test380.cjs with the compressed R380 source in this directory. Tests cover calculation modules and selection logic using synthetic data and DOM stubs. No production deployment or actual batch verification is implied.
+Run node test381.cjs with the compressed R381 source in this directory. Tests cover calculation modules and selection logic using synthetic data and DOM stubs. No production deployment or actual batch verification is implied.
 
 
 ## R345 • Coconut milk powder
@@ -151,3 +151,6 @@ PMSV-R354-Nutraceutical-Additives-Audit.csv covers 72 scope entries and 176 Anne
 41 catalogue audits completed, 109 open. PMSV-R380-Ksheerasara-Audit.csv covers 185 entries. Separated dairy factor from sweetened yield. Added spice and sugar checks and corrected conditional saffrole scope for the earlier 12.1 beverage. Use measured yield, actual added sugars and residual lactose. Require milk declaration and assess sulphite carry-over. Review actual evidence before release.
 
 R380 also supersedes the blanket saffrole check in the historical R377 report. Under [the amendment effective 1 December 2026](https://fssai.gov.in/upload/uploadfiles/files/272840.pdf#page=5) the 10 ppm comparison requires mace or nutmeg kernel. Neither occurs in the listed 12.1 drink. The cumulative logs retain the original entry and the correction.
+
+## R381 • Yava Ksheera
+42 catalogue audits completed, 108 open. PMSV-R381-Yava-Ksheera-Audit.csv covers 161 entries. Separated barley grade, raw and finished toxins, canned tin and five-unit microbiology checks. Check liquid sugars by volume, milk and barley declarations, density and retained nutrients. Review actual evidence before release.
