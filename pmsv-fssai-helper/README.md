@@ -1,19 +1,19 @@
 # PMSV FSSAI Product Helper
-R352 · 16 December 2026
+R353 · 16 December 2026
 
-Download index.html and open it in a current browser supporting gzip DecompressionStream. To edit the self-contained source extract PMSV-FSSAI-Product-Helper-R352.html.gz. The previous R340 workbook covers 126–150 and predates this audit.
+Download index.html and open it in a current browser supporting gzip DecompressionStream. To edit the self-contained source extract PMSV-FSSAI-Product-Helper-R353.html.gz. The previous R340 workbook covers 126–150 and predates this audit.
 
 ## Audit of the helper
 The first 150 checkpoints cover 147 distinct IDs. Repeated checkpoints 113, 122 and 135 correspond to 18, 19 and 7. Product 27 is scheduled nutraceutical ingredients. The earlier display heading was wrong.
 
-Checkpoints 1–13 have a completed catalogue audit. Scope covers plain natural mineral water, packaged drinking water, native arrowroot starch , whole fermented dried cocoa beans, plain cocoa mass , plain press cake , coconut milk powder , coffee-chicory mixtures , colostrum , egg powder , enzyme preparations , raw royal jelly , Narikela Ksheerika and Ksheerapaka. Added ingredients and claims require reassessment. This is a review of regulatory logic and nutrition applicability, not a certificate, lab report, or approval for an actual SKU or lot.
+Checkpoints 1–14 have a completed catalogue audit. Scope covers plain natural mineral water, packaged drinking water, native arrowroot starch , whole fermented dried cocoa beans, plain cocoa mass , plain press cake , coconut milk powder , coffee-chicory mixtures , colostrum , egg powder , enzyme preparations , raw royal jelly , Narikela Ksheerika , Ksheerapaka and Appendix A additive scope. Added ingredients and claims require reassessment. This is a review of regulatory logic and nutrition applicability, not a certificate, lab report, or approval for an actual SKU or lot.
 
-- PMSV-R352-Audit-1-150.csv records each status, nutrition route, source and next verification. Mention flags identify keywords in plan rows and panel text. They do not establish correctness.
-- PMSV-R352-Limit-Checks.csv compares 492 limits and conditions, including repeated checkpoints. For natural mineral water the stricter horizontal arsenic limit applies. The packaged water ranges include the February 2026 changes.
-- PMSV-R352-Trace.csv is a review queue. It samples existing rule text beginning with numbers or comparator symbols. An automatic candidate means at least one parameter word and all extracted numbers co-occur near a source line. Page hits do not verify food scope, inequality, units, dates or legal interpretation. A missing match can mean a different source edition, incomplete retrieval or extraction format. The separate comparison register controls over these hints.
+- PMSV-R353-Audit-1-150.csv records each status, nutrition route, source and next verification. Mention flags identify keywords in plan rows and panel text. They do not establish correctness.
+- PMSV-R353-Limit-Checks.csv compares 511 limits and conditions, including repeated checkpoints. For natural mineral water the stricter horizontal arsenic limit applies. The packaged water ranges include the February 2026 changes.
+- PMSV-R353-Trace.csv is a review queue. It samples existing rule text beginning with numbers or comparator symbols. An automatic candidate means at least one parameter word and all extracted numbers co-occur near a source line. Page hits do not verify food scope, inequality, units, dates or legal interpretation. A missing match can mean a different source edition, incomplete retrieval or extraction format. The separate comparison register controls over these hints.
 - The new calculator was tested using synthetic values for all 150 routes. Blank values are not zero. Earlier calculators were tested separately where identified. No claim or exemption is automatically approved. Source evidence and open items take precedence over historical progress labels.
 
-To run the calculator regressions from this folder, use Node.js with test352.cjs. No external modules required.
+To run the calculator regressions from this folder, use Node.js with test353.cjs. No external modules required.
 
 ## Arrowroot • 16 December 2026
 
@@ -27,7 +27,7 @@ PMSV-R343-Cocoa-Beans-Audit.csv covers all 98 catalogue rows. Five quality limit
 
 Select 4 in the audit register. The quality screen takes moisture as a percent and four defect groups as integer counts. Enter the combined count for germinated or flat beans, counting overlap once. Check physical purity and live insects separately. Nutrition uses edible-portion values, not the wet or dry mass of a discarded shell. Verify the retail exemption or non-retail documentation as applicable.
 
-PMSV-R352-Gaps.csv records the changes. Run node test352.cjs from this folder for the calculation and selection tests. These use synthetic inputs and DOM stubs, not an end-to-end browser test.
+PMSV-R353-Gaps.csv records the changes. Run node test353.cjs from this folder for the calculation and selection tests. These use synthetic inputs and DOM stubs, not an end-to-end browser test.
 
 ## Cocoa mass, chocolate liquor and press cake • 16 December 2026
 
@@ -35,7 +35,7 @@ PMSV-R344-Cocoa-Mass-Cake-Audit.csv contains 119 scope decisions. The 29 compari
 
 Choose checkpoint 5 and select a form before entering data. The nutrition calculator requires confirmation of the analytical basis. Switching forms clears the audit inputs. The 612 kcal example belongs to one supplier specification and does not populate product values. A press cake grade is not a full nutrition panel. Report data on the applicable analytical basis, particularly for shell, alkalinity, ash and crude fibre.
 
-Run node test352.cjs with the compressed R352 source in this directory. Tests cover calculation modules and selection logic using synthetic data and DOM stubs. No production deployment or actual batch verification is implied.
+Run node test353.cjs with the compressed R353 source in this directory. Tests cover calculation modules and selection logic using synthetic data and DOM stubs. No production deployment or actual batch verification is implied.
 
 
 ## R345 • Coconut milk powder
@@ -61,7 +61,10 @@ PMSV-R350-Royal-Jelly-Audit.csv covers 90 rows and 36 comparisons across two raw
 PMSV-R351-Narikela-Audit.csv covers 58 entries and 19 comparisons. The listed Category A recipe uses cow milk and sufficient fresh coconut kernel. Estimates assume only water loss and require actual product verification. No fixed serving is inferred. 138 checkpoints open.
 
 ## R352 • Royal jelly recheck
-Added sugar, oil or other additions now disable the raw route even when the raw checkbox remains selected. The 90-row review is carried forward from R350. Cumulative coverage stays at 13 completed checkpoints and 492 comparisons.
+Added sugar, oil or other additions now disable the raw route even when the raw checkbox remains selected. The 90-row review is carried forward from R350. Cumulative coverage stays at 14 completed checkpoints and 511 comparisons.
 
 ## R352 • Ksheerapaka
-PMSV-R352-Ksheerapaka-Audit.csv covers 64 entries including 20 comparisons. Equal quantities are checked by mass. Verify the final volume, actual nutrients and precaution against the product and label. 137 checkpoints open.
+PMSV-R352-Ksheerapaka-Audit.csv covers 64 entries including 20 comparisons. Equal quantities are checked by mass. Verify the final volume, actual nutrients and precaution against the product and label. 137 checkpoints open at R352.
+
+## R353 • Food additives
+PMSV-R353-Appendix-A-Audit.csv covers 64 catalogue rows and 19 comparisons. Use this review for classification and the listed examples. Check the specific additive, use, food, assay, basis, current amendments and claims for each formulation. INS 962 is entered as active salt grams for the INS 950 comparison only. Separate permission and other limits remain necessary. 136 checkpoints open.
