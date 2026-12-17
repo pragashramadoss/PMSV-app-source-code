@@ -1,19 +1,19 @@
 # PMSV FSSAI Product Helper
-R442 · 17 December 2026
+R443 · 17 December 2026
 
-Download index.html and open it in a current browser supporting gzip DecompressionStream. To edit the self-contained source extract PMSV-FSSAI-Product-Helper-R442.html.gz. The previous R340 workbook covers 126–150 and predates this audit.
+Download index.html and open it in a current browser supporting gzip DecompressionStream. To edit the self-contained source extract PMSV-FSSAI-Product-Helper-R443.html.gz. The previous R340 workbook covers 126–150 and predates this audit.
 
 ## Audit of the helper
 The first 150 checkpoints cover 147 distinct IDs. Repeated checkpoints 113, 122 and 135 correspond to 18, 19 and 7. Product 27 is scheduled nutraceutical ingredients. The earlier display heading was wrong.
 
-Checkpoints 1–103 have a completed catalogue audit. Scope covers plain natural mineral water, packaged drinking water, native arrowroot starch , whole fermented dried cocoa beans, plain cocoa mass , plain press cake , coconut milk powder , coffee-chicory mixtures , colostrum , egg powder , enzyme preparations , raw royal jelly , Narikela Ksheerika , Ksheerapaka , Appendix A additive scope , nutraceutical additives , animal casings , carob powder , edible catechu , chia seeds and soluble dextrin, Dried glucose syrup, Vending water, Cocoa sugar mixes, Edible lactose, Child supplement, Frozen fruits, Scheduled ingredients, Misri, Functional premix, Pickled eggs, Polyols, Sajji Khar, Salt substitutes, Seedless tamarind, Silver leaf, Trehalose, Water chestnut flour, Lajadi Kashaya, Krishara, Golaka Dugdha, Ksheerasara, Yava Ksheera, Dugdha Kupika, Sugandhit Ksheera, Kulmasha, Ace-K, Ammonium bicarbonate, Fumaric acid, Tartaric acid, Trisodium citrate, Ajowan, RTD, Almond kernels, Dairy analogue, Cream analogue, Powder analogue, Cheese analogue, Dessert analogue, Spread analogue, Emulsion analogue, Fat dessert, Anhydrous fat, Aniseed, BHA, Dodecyl gallate, Other foodgrains, Supari, Asafoetida, Aspartame, Bajra flour, Bakery margarine, Shortening, Baking powder, Bamboo wine, Barley Water, Basmati Rice, Bean, Beer, Bees Wax, Besan, Biscuit, BWG Peppers, Blended Rice, Bread, Brandy, Breakfast Cereal, Brie, Chestnut, Retort Meat, Canned Fish, Chestnut Puree, Cane Gur, Candied Produce, Camembert, Buffalo Milk, Bura Sugar, Butter Oil, Butter, Plain Buttermilk, Calcium Saccharin, Camel Milk, Comminuted Retort Meat, Canned Tomatoes. Added ingredients and claims require reassessment. This is a review of regulatory logic and nutrition applicability, not a certificate, lab report, or approval for an actual SKU or lot.
+Checkpoints 1–104 have a completed catalogue audit. Scope covers plain natural mineral water, packaged drinking water, native arrowroot starch , whole fermented dried cocoa beans, plain cocoa mass , plain press cake , coconut milk powder , coffee-chicory mixtures , colostrum , egg powder , enzyme preparations , raw royal jelly , Narikela Ksheerika , Ksheerapaka , Appendix A additive scope , nutraceutical additives , animal casings , carob powder , edible catechu , chia seeds and soluble dextrin, Dried glucose syrup, Vending water, Cocoa sugar mixes, Edible lactose, Child supplement, Frozen fruits, Scheduled ingredients, Misri, Functional premix, Pickled eggs, Polyols, Sajji Khar, Salt substitutes, Seedless tamarind, Silver leaf, Trehalose, Water chestnut flour, Lajadi Kashaya, Krishara, Golaka Dugdha, Ksheerasara, Yava Ksheera, Dugdha Kupika, Sugandhit Ksheera, Kulmasha, Ace-K, Ammonium bicarbonate, Fumaric acid, Tartaric acid, Trisodium citrate, Ajowan, RTD, Almond kernels, Dairy analogue, Cream analogue, Powder analogue, Cheese analogue, Dessert analogue, Spread analogue, Emulsion analogue, Fat dessert, Anhydrous fat, Aniseed, BHA, Dodecyl gallate, Other foodgrains, Supari, Asafoetida, Aspartame, Bajra flour, Bakery margarine, Shortening, Baking powder, Bamboo wine, Barley Water, Basmati Rice, Bean, Beer, Bees Wax, Besan, Biscuit, BWG Peppers, Blended Rice, Bread, Brandy, Breakfast Cereal, Brie, Chestnut, Retort Meat, Canned Fish, Chestnut Puree, Cane Gur, Candied Produce, Camembert, Buffalo Milk, Bura Sugar, Butter Oil, Butter, Plain Buttermilk, Calcium Saccharin, Camel Milk, Comminuted Retort Meat, Canned Tomatoes, Carbonated Caffeinated Beverage. Added ingredients and claims require reassessment. This is a review of regulatory logic and nutrition applicability, not a certificate, lab report, or approval for an actual SKU or lot.
 
-- PMSV-R442-Audit-1-150.csv records each status, nutrition route, source and next verification. Mention flags identify keywords in plan rows and panel text. They do not establish correctness.
-- PMSV-R442-Limit-Checks.csv compares 9091 limits and conditions, including repeated checkpoints. For natural mineral water the stricter horizontal arsenic limit applies. The packaged water ranges include the February 2026 changes.
-- PMSV-R442-Trace.csv is a review queue. It samples existing rule text beginning with numbers or comparator symbols. An automatic candidate means at least one parameter word and all extracted numbers co-occur near a source line. Page hits do not verify food scope, inequality, units, dates or legal interpretation. A missing match can mean a different source edition, incomplete retrieval or extraction format. The separate comparison register controls over these hints.
+- PMSV-R443-Audit-1-150.csv records each status, nutrition route, source and next verification. Mention flags identify keywords in plan rows and panel text. They do not establish correctness.
+- PMSV-R443-Limit-Checks.csv compares 9198 limits and conditions, including repeated checkpoints. For natural mineral water the stricter horizontal arsenic limit applies. The packaged water ranges include the February 2026 changes.
+- PMSV-R443-Trace.csv is a review queue. It samples existing rule text beginning with numbers or comparator symbols. An automatic candidate means at least one parameter word and all extracted numbers co-occur near a source line. Page hits do not verify food scope, inequality, units, dates or legal interpretation. A missing match can mean a different source edition, incomplete retrieval or extraction format. The separate comparison register controls over these hints.
 - The new calculator was tested using synthetic values for all 150 routes. Blank values are not zero. Earlier calculators were tested separately where identified. No claim or exemption is automatically approved. Source evidence and open items take precedence over historical progress labels.
 
-To run the calculator regressions from this folder, use Node.js with test442.cjs. No external modules required.
+To run the calculator regressions from this folder, use Node.js with test443.cjs. No external modules required.
 
 ## Arrowroot • 17 December 2026
 
@@ -27,7 +27,7 @@ PMSV-R343-Cocoa-Beans-Audit.csv covers all 98 catalogue rows. Five quality limit
 
 Select 4 in the audit register. The quality screen takes moisture as a percent and four defect groups as integer counts. Enter the combined count for germinated or flat beans, counting overlap once. Check physical purity and live insects separately. Nutrition uses edible-portion values, not the wet or dry mass of a discarded shell. Verify the retail exemption or non-retail documentation as applicable.
 
-PMSV-R442-Gaps.csv records the changes. Run node test442.cjs from this folder for the calculation and selection tests. These use synthetic inputs and DOM stubs, not an end-to-end browser test.
+PMSV-R443-Gaps.csv records the changes. Run node test443.cjs from this folder for the calculation and selection tests. These use synthetic inputs and DOM stubs, not an end-to-end browser test.
 
 ## Cocoa mass, chocolate liquor and press cake • 17 December 2026
 
@@ -35,7 +35,7 @@ PMSV-R344-Cocoa-Mass-Cake-Audit.csv contains 119 scope decisions. The 29 compari
 
 Choose checkpoint 5 and select a form before entering data. The nutrition calculator requires confirmation of the analytical basis. Switching forms clears the audit inputs. The 612 kcal example belongs to one supplier specification and does not populate product values. A press cake grade is not a full nutrition panel. Report data on the applicable analytical basis, particularly for shell, alkalinity, ash and crude fibre.
 
-Run node test442.cjs with the compressed R442 source in this directory. Tests cover calculation modules and selection logic using synthetic data and DOM stubs. No production deployment or actual batch verification is implied.
+Run node test443.cjs with the compressed R443 source in this directory. Tests cover calculation modules and selection logic using synthetic data and DOM stubs. No production deployment or actual batch verification is implied.
 
 
 ## R345 • Coconut milk powder
@@ -345,3 +345,6 @@ For checks 75–77, enter measured results and verify the scope before selecting
 
 ## R442 • Canned Tomatoes
 103 catalogue audits completed, 47 open. PMSV-R442-Canned-Tomatoes-Audit.csv covers 137 entries. Added style, calcium, packing, defect, claim, contaminant and process-specific controls. Reconcile salt correction, sodium, medium, added sugars and servings. Review actual evidence before release.
+
+## R443 • Carbonated Caffeinated Beverage
+104 catalogue audits completed, 46 open. PMSV-R443-Carbonated-Caffeinated-Beverage-Audit.csv covers 107 entries. Added daily intake, caffeine, sweetener placement, liquid claims, additive and safety controls. Use per 100 mL and serving values. Check total caffeine and limiting daily ingredient. Review actual evidence before release.
