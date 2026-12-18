@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R506 · 18 December 2026
+R507 · 18 December 2026
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R506-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test506.cjs for regression testing.
+Current status: use PMSV-R507-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test507.cjs for regression testing.
 
 
 
@@ -39,7 +39,9 @@ Current status: use PMSV-R506-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 166 completed numbered checkpoints; 163 distinct audited of 535; 372 open. Latest checkpoint 166: Curry Powder. Enforced 85% spices and all seven product limits, separate dry/wet conversion, salt sodium consistency, exact nutrition exemption, ingredient residues and December saffrole scope. Ordinary curry powder may be nutrition-exempt, not sprinkler masala. Use actual as-sold panel for voluntary declaration or claims. Do not infer total dietary fibre or fat from proximate chemical assays. No SKU release.
+
+
+Live status: 167 completed numbered checkpoints; 164 distinct audited of 535; 371 open. Latest checkpoint 167: Custard powder. Added three composition limits with dry conversion and specific ingredient gates, current category additive and colour authority review, raw versus finished contaminant and HCN routes, dry powder micro and nutrition controls. As-sold powder nutrient and serving data, not prepared dessert values. Verify milk or egg ingredients, actual sodium from all sources and claims. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -582,3 +584,6 @@ PMSV-R505-Cured-whole-cuts-Audit.csv: 99 reviewed entries. Catalogue work only. 
 
 ## R506 • Curry Powder
 PMSV-R506-Curry-Powder-Audit.csv: 61 reviewed entries. Catalogue only. SKU requires botanical identity, ground spice recipe, analytical basis, ingredient-specific pesticide/toxin checks, treatment, shelf-life, individual microbial and artwork evidence. Current official training FoSCoS confirms 12.2.1; this is not a live full-catalogue reconciliation.
+
+## R507 • Custard powder
+PMSV-R507-Custard-powder-Audit.csv: 59 reviewed entries. Catalogue only. SKU requires actual recipe, approved identity/category and colour/additive authority, ash method and laboratory results, HCN where applicable, milk/egg input and microbial risk evidence, cooking instructions and artwork. The older 100 ppm colour provision is not assumed operative after the substituted chapter; positive colour remains held pending exact current legal authorization. No explicit dry powder Table 9 criteria are invented.
