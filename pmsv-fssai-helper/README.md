@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R509 · 18 December 2026
+R510 · 18 December 2026 (coverage-only extension)
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R509-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test509.cjs for regression testing.
+Current status: use PMSV-R510-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test510.cjs for regression testing.
 
 
 
@@ -45,7 +45,7 @@ Current status: use PMSV-R509-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 169 completed numbered checkpoints; 166 distinct audited of 535; 369 open. Latest checkpoint 169: Dairy Permeate Powders. Added three variant routes, lactose conversion and crystal-water balance, all 6 composition criteria, 7 microbial plans, ten additive entries, group and ingredient evidence, current milk product residue and claim gates. Mandatory as-sold nutrient, lactose/sugar and nitrogen/protein reconciliation. Seed lactose contribution to added sugars, label serving and actual claims; no assumed lactose-free or nutrition exemption. No SKU release.
+Live status: 169 completed numbered checkpoints; 166 distinct audited of 545; 379 open. Next open checkpoint 170, Dairy Whitener. Latest checkpoint 169: Dairy Permeate Powders. Added three variant routes, lactose conversion and crystal-water balance, all 6 composition criteria, 7 microbial plans, ten additive entries, group and ingredient evidence, current milk product residue and claim gates. Mandatory as-sold nutrient, lactose/sugar and nitrogen/protein reconciliation. Seed lactose contribution to added sugars, label serving and actual claims; no assumed lactose-free or nutrition exemption. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -597,3 +597,7 @@ PMSV-R508-Cut-vanilla-Audit.csv: 50 reviewed entries. Catalogue only. Actual cur
 
 ## R509 • Dairy Permeate Powders
 PMSV-R509-Dairy-Permeate-Powders-Audit.csv: 177 reviewed entries. Catalogue only. SKU needs exact dairy/whey/milk source, precrystallization and source COA, Disc B, lactose and crystal water methodology, proper additive group and processing aid authority, raw and finished residue and microbiology reports, true name, milk allergen, pack and storage evidence. AFM1 input limits are not generic permeate limits; future milk logo graphic applies July 2028.
+
+
+## R510 • Coverage-only extension, checkpoint 170 remains Open
+10 new standalone regulated food-additive product keys (539–548) were identified using current FSSAI Chapter 3 v4 (01.08.2025) standards and official FoSCoS training product listing. See PMSV-R510-Coverage-Reconciliation.csv. Existing 538 rows and all historical IDs remain unchanged. The production FoSCoS list remains inaccessible as a complete table: this is a confirmed incremental coverage correction, not a declaration of complete list reconciliation. No SKU approvals or new full audits. The R510 gap, comparison and trace logs are byte-identical carry-forwards of the R509 completed-audit logs; this coverage-only extension creates no new completed-audit findings. The separate coverage reconciliation lists the new missing keys. The checkpoint 170 candidate and evidence are separate, not deployed as compliance logic.
