@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R513 · 19 December 2026 (coverage-only extension)
+R514 · 19 December 2026 (source evidence + coverage extension)
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R513-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test513.cjs for regression testing.
+Current status: use PMSV-R514-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test514.cjs for regression testing.
 
 
 
@@ -45,7 +45,7 @@ Current status: use PMSV-R513-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 169 completed numbered checkpoints; 166 distinct audited of 589; 423 open. Next open checkpoint 170, Dairy Whitener. Latest checkpoint 169: Dairy Permeate Powders. Added three variant routes, lactose conversion and crystal-water balance, all 6 composition criteria, 7 microbial plans, ten additive entries, group and ingredient evidence, current milk product residue and claim gates. Mandatory as-sold nutrient, lactose/sugar and nitrogen/protein reconciliation. Seed lactose contribution to added sugars, label serving and actual claims; no assumed lactose-free or nutrition exemption. No SKU release.
+Live status: 169 completed numbered checkpoints; 166 distinct audited of 601; 435 open. Next open checkpoint 170, Dairy Whitener. Latest checkpoint 169: Dairy Permeate Powders. Added three variant routes, lactose conversion and crystal-water balance, all 6 composition criteria, 7 microbial plans, ten additive entries, group and ingredient evidence, current milk product residue and claim gates. Mandatory as-sold nutrient, lactose/sugar and nitrogen/protein reconciliation. Seed lactose contribution to added sugars, label serving and actual claims; no assumed lactose-free or nutrition exemption. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -613,3 +613,7 @@ PMSV-R509-Dairy-Permeate-Powders-Audit.csv: 177 reviewed entries. Catalogue only
 
 ## R513 • Standalone preservatives, yeast, lactic acid, flavour and processing-aid coverage
 14 new mappings appended as IDs 579–592, all OPEN. Eight named standalone Chapter 3 standards (six training-list matches, two standalone specifications with production name pending); six training-list categories (three flavour classes, antifoaming agents, GMM enzymes, microorganism preparations not meant for direct consumption). The 99.6 training reference to legacy Schedule VII must be reconciled with the operationalised 2022 framework and subsequent directions. Sorbitol remains one existing key 456 despite an alternate training route (99.1). No approval, permission, regulatory limit or audit completion inferred from this coverage mapping. R512 register and source data preserved; only new entries appended and displayed counts/version updated. Checkpoint 170 source access and additive interpretation still unresolved. See R513 reconciliation and retry report.
+
+
+## R514 • Current Dairy Whitener method pages and all training 99.4 groups
+Current 25 May 2026 manual successfully retrieved: 01.061/062/064 remain rev 0.0 and 2023 conditional order recovered. No dedicated quantitative dextrose/maltodextrin method found in this manual; separate current order/applicability, ash basis, phosphate matrix/intrinsic P and antioxidant note 196 still unresolved. Candidate v7 records source verification; no calculator deployed; checkpoint 170 OPEN/HOLD. 12 additional exact training 99.4 groups appended at 593–604, all Open, two existing 99.4 keys retained. 678 training rows retrieved and candidate crosswalk recorded (not production rows, no automatic audit or duplication). Source mapping reconciliation remains open, including 99.5 and all unmatched/variant/FCS conflict rows. All prior 592 identifiers and 169 statuses preserved. Current 604 numbered, 601 distinct, 166 audited distinct, 435 open. See R514 retry report, coverage-reconciliation and training-crosswalk.
