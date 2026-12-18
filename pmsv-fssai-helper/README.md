@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R508 · 18 December 2026
+R509 · 18 December 2026
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R508-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test508.cjs for regression testing.
+Current status: use PMSV-R509-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test509.cjs for regression testing.
 
 
 
@@ -43,7 +43,9 @@ Current status: use PMSV-R508-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 168 completed numbered checkpoints; 165 distinct audited of 535; 370 open. Latest checkpoint 168: Cut vanilla. Enforced cut-specific 30% moisture, wet vanillin 2%, dry ash 5/1%, dry lead 10 mg/kg, seven dried-spice microbial criteria, category, claims, toxin and residue basis. Single-ingredient plain spice may qualify for nutrition exemption; actual as-sold nutrient and serving evidence required for voluntary panels or claims. Vanillin and ash are not nutrient data. No SKU release.
+
+
+Live status: 169 completed numbered checkpoints; 166 distinct audited of 535; 369 open. Latest checkpoint 169: Dairy Permeate Powders. Added three variant routes, lactose conversion and crystal-water balance, all 6 composition criteria, 7 microbial plans, ten additive entries, group and ingredient evidence, current milk product residue and claim gates. Mandatory as-sold nutrient, lactose/sugar and nitrogen/protein reconciliation. Seed lactose contribution to added sugars, label serving and actual claims; no assumed lactose-free or nutrition exemption. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -592,3 +594,6 @@ PMSV-R507-Custard-powder-Audit.csv: 59 reviewed entries. Catalogue only. SKU req
 
 ## R508 • Cut vanilla
 PMSV-R508-Cut-vanilla-Audit.csv: 50 reviewed entries. Catalogue only. Actual cured cut vanilla species, purity, sensory, natural flavour, treatment, correct analytical matrix, residue and microbial evidence, storage and artwork are needed. FoSCoS training lists 04.1.1.1, which does not establish additive authority for cured fruit; hold any proposed additions/category conflict for documented approval. Whole pods and powder remain separately numbered.
+
+## R509 • Dairy Permeate Powders
+PMSV-R509-Dairy-Permeate-Powders-Audit.csv: 177 reviewed entries. Catalogue only. SKU needs exact dairy/whey/milk source, precrystallization and source COA, Disc B, lactose and crystal water methodology, proper additive group and processing aid authority, raw and finished residue and microbiology reports, true name, milk allergen, pack and storage evidence. AFM1 input limits are not generic permeate limits; future milk logo graphic applies July 2028.
