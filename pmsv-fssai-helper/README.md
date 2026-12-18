@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R496 · 18 December 2026
+R497 · 18 December 2026
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R496-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test496.cjs for regression testing.
+Current status: use PMSV-R497-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test497.cjs for regression testing.
 
 
 
@@ -19,7 +19,9 @@ Current status: use PMSV-R496-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 156 completed numbered checkpoints; 153 distinct audited of 535; 382 open. Latest checkpoint 156: Cream. Added dairy fat class and acidity gates, 1.4.1/1.4.2 permissions and 65 GMP rows, restrictions and dairy stabilizer threshold, process-specific counts and sterility, 55 finished pesticide rows and 14 EMRLs, ingredient-specific references and nutritional/label checks. As-sold wet mass worksheet, documented volume conversion, milk-protein factor 6.38, label and claim basis; processed cream not exempt under the current single-ingredient rule. No SKU release.
+
+
+Live status: 157 completed numbered checkpoints; 154 distinct audited of 535; 381 open. Latest checkpoint 157: Cream Cheese. Added named solids checks, explicit cream cheese additive exception, milk residue matrices, footnote and all row 11 tests. Use milk fat dry basis for named standard only, as-sold nutrient declaration, lactose, sodium, correct serving and claim evidence. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -532,3 +534,6 @@ PMSV-R495-Cow-Milk-Audit.csv: 153 reviewed entries. Catalogue only. Verify anima
 
 ## R496 • Cream
 PMSV-R496-Cream-Audit.csv: 219 reviewed entries. Catalogue only. Require actual milk origin and identity, validated heat treatment, food-contact packaging, microbiology, all additive and ingredient permissions, residue/matrix evidence and actual label/claims. Fermented cream and Malai remain separately numbered; unresolved classification must HOLD. No SKU release.
+
+## R497 • Cream Cheese
+PMSV-R497-Cream-Cheese-Audit.csv: 183 reviewed entries. Catalogue only. Verify pasteurized milk and cream, cultures, optional coagulating enzymes, unripened process and permitted flavour ingredients, contaminant/MRL and microbiological reports, pack, shelf life and actual claims.
