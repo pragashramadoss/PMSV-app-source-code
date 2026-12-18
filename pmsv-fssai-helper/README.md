@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R500 · 18 December 2026
+R501 · 18 December 2026
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R500-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test500.cjs for regression testing.
+Current status: use PMSV-R501-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test501.cjs for regression testing.
 
 
 
@@ -27,7 +27,9 @@ Current status: use PMSV-R500-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 160 completed numbered checkpoints; 157 distinct audited of 535; 378 open. Latest checkpoint 160: Cube Sugar. Executable finished and raw input limits, conditional direct additive, metals, dry microbiology, processing aids, nutrition exemption and claim gates. Per 100 g marketed sugar. Single ingredient exemption conditional on documented operative direction, no additive/claim; if panel present, verify total sugar, carbohydrate, serving, energy and added-sugar basis. July 2027 final amendment not early-applied. No SKU release.
+
+
+Live status: 161 completed numbered checkpoints; 158 distinct audited of 535; 377 open. Latest checkpoint 161: Culinary Pastes. Added ginger/generic composition, rigid fill, parent and child additive ceilings and stricter colour rule; process-specific micro gates, contaminant and claim evidence. Per 100 g semisolid as sold, actual serving and pack count; no inferred exempt panel or prepared-only claim. Verify salt-free TSS independent from nutrition carbohydrate and total sodium. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -552,3 +554,6 @@ PMSV-R499-Crush-Audit.csv: 121 reviewed entries. Catalogue only. Actual fruit eq
 
 ## R500 • Cube Sugar
 PMSV-R500-Cube-Sugar-Audit.csv: 43 reviewed entries. Catalogue only. Actual refined sugar COA, cube composition, sulphated ash matrix, legal sulphite category, ingredient/aid/contaminant/microbial evidence and artwork required. Conservative SKU hold if >20 mg/kg SO₂ until category basis independently confirmed.
+
+## R501 • Culinary Pastes
+PMSV-R501-Culinary-Pastes-Audit.csv: 88 reviewed entries. Catalogue only. Actual paste subtype, preparation and additive category, validated sample/recipe, microbiology route and finished/input contaminant matrices plus labelling needed. Other process or liquid form needs classification and separate assessment. Conservative fat-basis combination screen and SKU hold for unverified permissions.
