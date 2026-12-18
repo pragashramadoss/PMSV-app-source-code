@@ -1,12 +1,15 @@
 # PMSV FSSAI Product Helper
-R490 · 18 December 2026
+R491 · 18 December 2026
 
 ## Full catalogue extension
-Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. All new entries remain Open. No SKU approval.
+Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R490-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test490.cjs for regression testing.
+Current status: use PMSV-R491-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test491.cjs for regression testing.
+
+
+Live status: 151 completed numbered checkpoints; 148 distinct audited of 535; 387 open. Latest checkpoint 151: Caraway spice. Added missing whole black and powder limits, basis conversions, defect checks, conditional exemption and both microbial plans. Verify plain spice exemption, claims, optional panel and serving data. Volatile oil is not total dietary fat. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -501,3 +504,6 @@ For checks 75–77, enter measured results and verify the scope before selecting
 
 ## R489 • Cottage cheese
 150 catalogue audits completed, 0 open. PMSV-R489-Cottage-cheese-Audit.csv covers 92 entries. Reconciled both variants, 26 additive entries including propionates, milk inputs and finished safety limits, nutrient claims and final status filter. Use cheese as sold, including any dressing. Verify lactose, dairy fat, salt and energy, protein and calcium claim basis. Review actual evidence before release.
+
+## R491 • Caraway spice
+PMSV-R491-Caraway-spice-Audit.csv: 81 reviewed entries. Require botanical identity and powder grade, treatment, correct basis, validated lab and residue results, packing and claims evidence. Refer all additions and ambiguous species.
