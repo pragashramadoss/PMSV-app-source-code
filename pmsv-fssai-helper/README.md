@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R501 · 18 December 2026
+R502 · 18 December 2026
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R501-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test501.cjs for regression testing.
+Current status: use PMSV-R502-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test502.cjs for regression testing.
 
 
 
@@ -29,7 +29,9 @@ Current status: use PMSV-R501-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 161 completed numbered checkpoints; 158 distinct audited of 535; 377 open. Latest checkpoint 161: Culinary Pastes. Added ginger/generic composition, rigid fill, parent and child additive ceilings and stricter colour rule; process-specific micro gates, contaminant and claim evidence. Per 100 g semisolid as sold, actual serving and pack count; no inferred exempt panel or prepared-only claim. Verify salt-free TSS independent from nutrition carbohydrate and total sodium. No SKU release.
+
+
+Live status: 162 completed numbered checkpoints; 159 distinct audited of 535; 376 open. Latest checkpoint 162: Culinary Sauce. Added chilli, fruit/vegetable and generic composition, rigid fill, parent and child additive ceilings and stricter colour rule; process-specific micro gates, contaminant and claim evidence. Per 100 g or mL as sold with density for mass conversions, actual serving and pack count; no inferred exempt panel or prepared-only claim. Verify salt-free TSS independent from nutrition carbohydrate and total sodium. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -557,3 +559,6 @@ PMSV-R500-Cube-Sugar-Audit.csv: 43 reviewed entries. Catalogue only. Actual refi
 
 ## R501 • Culinary Pastes
 PMSV-R501-Culinary-Pastes-Audit.csv: 88 reviewed entries. Catalogue only. Actual paste subtype, preparation and additive category, validated sample/recipe, microbiology route and finished/input contaminant matrices plus labelling needed. Other process or liquid form needs classification and separate assessment. Conservative fat-basis combination screen and SKU hold for unverified permissions.
+
+## R502 • Culinary Sauce
+PMSV-R502-Culinary-Sauce-Audit.csv: 111 reviewed entries. Catalogue only. Actual sauce subtype, preparation and additive category, validated sample/recipe, microbiology route and finished/input contaminant matrices plus labelling needed. Other process needs classification and separate assessment. Conservative fat-basis combination screen and SKU hold for unverified permissions.
