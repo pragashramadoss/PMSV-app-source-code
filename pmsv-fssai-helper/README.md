@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R503 · 18 December 2026
+R504 · 18 December 2026
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R503-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test503.cjs for regression testing.
+Current status: use PMSV-R504-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test504.cjs for regression testing.
 
 
 
@@ -33,7 +33,9 @@ Current status: use PMSV-R503-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 163 completed numbered checkpoints; 160 distinct audited of 535; 375 open. Latest checkpoint 163: Cumin spice. Implemented all four FoSCoS variants, individual defect, oil, ash, uric acid and ether extract criteria, named pesticide and organic screens, microbial, nutrition and ingredient evidence. Verify plain spice exemption, claims and voluntary panel. Volatile oil and nonvolatile ether extract are not dietary fat. No SKU release.
+
+
+Live status: 164 completed numbered checkpoints; 161 distinct audited of 535; 374 open. Latest checkpoint 164: Cured comminuted meat. Added three actual process plans, independent cold chain and pickle gates, conditional meat composition and claims, named additive scope and contaminant/EMRL screens. Reconcile actual as-sold nutrition, serving, salt and all other sodium sources, meat fat, cholesterol, claims and additional composition. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -567,3 +569,6 @@ PMSV-R502-Culinary-Sauce-Audit.csv: 111 reviewed entries. Catalogue only. Actual
 
 ## R503 • Cumin spice
 PMSV-R503-Cumin-spice-Audit.csv: 103 reviewed entries. Require actual botanical identity, form, treatment, lab results, named MRL commodity and analyte evidence, packaging and artwork. Hold all proposed additions and uncertain matrix/identity.
+
+## R504 • Cured comminuted meat
+PMSV-R504-Cured-comminuted-meat-Audit.csv: 101 reviewed entries. Catalogue work only; actual cure authority and classification conflict, recipe, species, process, shelf-life, microbial and contaminant lab evidence, pack and artwork are required. In particular 2.5.2(3) curing ingredient wording is not a generic nitrite authorization under Appendix A note 286: nonnamed positive residual nitrite remains held for competent review. Do not clear actual SKU or use sibling permissions.
