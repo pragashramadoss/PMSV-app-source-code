@@ -1,4 +1,15 @@
 # PMSV FSSAI Product Helper
+R490 · 18 December 2026
+
+## Full catalogue extension
+Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. All new entries remain Open. No SKU approval.
+
+The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
+
+Current status: use PMSV-R490-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test490.cjs for regression testing.
+
+## Phase-one history
+# PMSV FSSAI Product Helper
 R489 · 18 December 2026
 
 Download index.html and open it in a current browser supporting gzip DecompressionStream. To edit the self-contained source extract PMSV-FSSAI-Product-Helper-R489.html.gz. The previous R340 workbook covers 126–150 and predates this audit.
