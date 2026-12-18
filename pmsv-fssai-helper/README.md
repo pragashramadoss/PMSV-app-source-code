@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R494 · 18 December 2026
+R495 · 18 December 2026
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R494-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test494.cjs for regression testing.
+Current status: use PMSV-R495-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test495.cjs for regression testing.
 
 
 
@@ -15,7 +15,9 @@ Current status: use PMSV-R494-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 154 completed numbered checkpoints; 151 distinct audited of 535; 384 open. Latest checkpoint 154: Couscous. Added exclusive recipe routes, dry ash and sieve validation, category additive limits and scope holds, separate raw wheat mycotoxins, conditional microbial plans and wheat allergen/nutrition checks. Use as-sold dry product nutrient panel and serving data. Do not apply the July 2027 single-ingredient substitution early; prepared values require separately evidenced yields. No SKU release.
+
+
+Live status: 155 completed numbered checkpoints; 152 distinct audited of 535; 383 open. Latest checkpoint 155: Cow Milk. Added cow-specific composition, all five process routes, phosphate and micro scopes, explicit 55 pesticide and 50 veterinary residue limits with whole/fat and mg/L bases, paraquat missing route and nutrition/label conditions. Use measured density, independent fat/SNF mass, sodium per 100 g SNF and protein N × 6.38; raw-only documented exemption on current rule. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -522,3 +524,6 @@ PMSV-R493-Country-or-Indian-liquor-Audit.csv: 89 reviewed entries. Catalogue onl
 
 ## R494 • Couscous
 PMSV-R494-Couscous-Audit.csv: 49 reviewed entries. Catalogue only. Require actual durum semolina mixture, potable water, process and validated sieve method, raw wheat COA and residue scope, microbiology classification, complete additive/aid assessment and actual artwork. Unresolved product-specific classification remains a SKU HOLD.
+
+## R495 • Cow Milk
+PMSV-R495-Cow-Milk-Audit.csv: 153 reviewed entries. Catalogue only. Verify animal species, cow milk class, actual heat process, cold chain and shelf life, per-analyte residues and methods, organic evidence where used, legal additive and actual artwork. No SKU release.
