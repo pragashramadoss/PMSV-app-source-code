@@ -1,0 +1,18 @@
+# Checkpoint 170 — Dairy Whitener: 19 December 2026 (IST)
+## Sequential audit outcome
+**OPEN — SKU HOLD.** Live R510 head ab890eaa6de949e60325d6d78300738d9a020c7b and parent 6b5f6bc84ea5874509c8567d48254f74f338baa5 were verified, and local compressed source, register, cumulative logs, tests, README, launcher and v6 candidate matched their live Git blob hashes. The 548-checkpoint register had 169 completed rows (166 distinct keys), 379 open, lowest open 170. Main regression and 3,600 candidate boundary/hold tests passed again. No new verified dairy-specific legal interpretation was found; no change to deployed regulatory conclusions or checkpoint status.
+ 
+The official older manuals index confirms an updated dairy testing manual dated 25 May 2026:
+https://stg-old.fssai.gov.in/cms/manuals-of-methods-of-analysis-for-various-food-products.php
+The legacy index's exact manual link and alternative docs path returned inaccessible; the old 2022 MSNF method is not proof of the 2026 method. The July 2023 superseding order remains accessible at:
+https://www.fssai.gov.in/docs/food-testing/manuals-method/Revised%20Order_Dairy%20Whitener.pdf#page=1
+This specifies subtracting added carbohydrate and fat from total solids, and provides a conditional label-based route for dextrose/maltodextrin until a dedicated analytical method exists. A current superseding method was not verified. The October 2026 published enforcement dispute about intrinsic vs additive phosphorus remains unresolved; no authoritative determination found for the final matrix or the mixed-basis combined antioxidants rule. See the prior v6 report for exact regulatory trace and evidence. No user or product confidential data is used. No additional candidate arithmetic is deployed or labelled complete.
+ 
+## Independently verified catalogue coverage correction
+The current Chapter 3 consolidated v4 (01.08.2025) provides 11 named standalone specifications not present in the R510 register or full JSON ledger as independent keys. Exact standard pages and INS identities are recorded in the R511 coverage reconciliation. Four names are corroborated by current indexed official FoSCoS training rows; the other seven are corroborated by the named standards and the 2019 FSSAI consultation crosswalk, which is only historical mapping evidence. The production standardized-products list remains unverified as a complete current table. No end-use or SKU release inference from these new entries. 
+- Chapter 3 current compendium index: https://fssai.gov.in/food-law/regulations/compendium/food-products-standards
+- Official training product listing: https://fcstraining.fssai.gov.in/standard-product (indexed row search yielded four matches; direct JavaScript-only page does not expose table)
+- Historical consultation crosswalk p25: https://www.fssai.gov.in/upload/advisories/2019/12/5df88efcd1f01Consultation_Paper_Methodology_Licensing_17_12_2019.pdf#page=25
+- Current accessible amendments index: https://stg-old.fssai.gov.in/cms/amendment-fss-fps-fa.php (lists Amendment 84, July 2025; this is not conclusive that no later amendment exists). 2026 draft search results not treated as operative.
+ 
+IDs 549–559 appended only, all OPEN. Original 548 audit rows retained byte-for-byte and 545 ledger entries retained structurally unchanged. Current R511 559 checkpoints, 556 unique keys, 169 completed checkpoints, 166 distinct audited, 390 open. Main app gzip, launcher, status selector and regressions extended, no new completed-audit records. Gap, comparison and trace logs carry forward byte-identically. Next sequential audit is still 170, pending access to current official method pages and clarification of additive interpretation.
