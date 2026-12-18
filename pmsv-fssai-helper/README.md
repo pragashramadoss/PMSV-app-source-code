@@ -1,17 +1,19 @@
 # PMSV FSSAI Product Helper
-R492 · 18 December 2026
+R493 · 18 December 2026
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R492-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test492.cjs for regression testing.
+Current status: use PMSV-R493-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test493.cjs for regression testing.
 
 
 
 
-Live status: 152 completed numbered checkpoints; 149 distinct audited of 535; 386 open. Latest checkpoint 152: Coulommiers cheese. Added named solids checks, explicit Coulommiers additive exclusion, milk residue matrices, footnote and all row 11 tests. Use milk fat dry basis for named standard only, as-sold nutrient declaration, lactose, sodium, correct serving and claim evidence. No SKU release.
+
+
+Live status: 153 completed numbered checkpoints; 150 distinct audited of 535; 385 open. Latest checkpoint 153: Country or Indian liquor. Added two variant comparators and strength-tolerance zones, explicit colour exclusion, contaminant and additive conditions, labelling and energy checks. Voluntary kcal only. No general nutrition panel or RDA; reconcile ethanol and other energy contributors. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -512,3 +514,6 @@ PMSV-R491-Caraway-spice-Audit.csv: 81 reviewed entries. Require botanical identi
 
 ## R492 • Coulommiers cheese
 PMSV-R492-Coulommiers-cheese-Audit.csv: 89 reviewed entries. Catalogue only. Verify milk, cultures, coagulating enzymes, unripened process, contaminant/MRL and microbiological reports, pack, shelf life and actual claims.
+
+## R493 • Country or Indian liquor
+PMSV-R493-Country-or-Indian-liquor-Audit.csv: 89 reviewed entries. Catalogue only. Require actual identity, raw materials, process, contaminant, residue and microbiological risk evidence, additive permission, pack, artwork and state excise verification. Refer bulk and alternate Annexure classifications separately.
