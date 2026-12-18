@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R498 · 18 December 2026
+R499 · 18 December 2026
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R498-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test498.cjs for regression testing.
+Current status: use PMSV-R499-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test499.cjs for regression testing.
 
 
 
@@ -23,7 +23,9 @@ Current status: use PMSV-R498-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 158 completed numbered checkpoints; 155 distinct audited of 535; 380 open. Latest checkpoint 158: Creamed whey cheese. Added composition and route-specific additive controls, measured ratio evidence, mould-ripened footnote, all row 11 gates, milk residue matrices, input references and nutrition. 33% fat dry basis separately from as-sold nutrients, no named moisture or lactose ceiling; actual claim and declaration basis. No SKU release.
+
+
+Live status: 159 completed numbered checkpoints; 156 distinct audited of 535; 379 open. Latest checkpoint 159: Crush. Replaced generic squash/crush defaults; added 25/55/3.5 and rigid-fill gates; parent and child additive check with actual served mass conversion, sulphite and salt warnings, route micro gates and contaminant evidence. As-sold volume nutrition and separate prepared water-only calculations; measured wet mass fraction for served additive limits; no claim transfer from diluted product. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -542,3 +544,6 @@ PMSV-R497-Cream-Cheese-Audit.csv: 183 reviewed entries. Catalogue only. Verify p
 
 ## R498 • Creamed whey cheese
 PMSV-R498-Creamed-whey-cheese-Audit.csv: 162 reviewed entries. Catalogue only. Actual process, 1.6.3 versus 1.6.6 mapping, dairy origin, ratio when coagulated, legal ingredient and additive use, COAs, microbiological reports, label and pack, shelf life and actual claims needed. No SKU release.
+
+## R499 • Crush
+PMSV-R499-Crush-Audit.csv: 121 reviewed entries. Catalogue only. Actual fruit equivalent, composition, formula, lawful additive permissions, label and packaging, process, laboratory and shelf-life plus ingredient-specific MRL evidence required. Refer ambiguous process or claim basis; no SKU release.
