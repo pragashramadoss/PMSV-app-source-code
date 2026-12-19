@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R545 · 19 December 2026 (Product 185 Dried Ginger (Sonth, Dried Adrak) full catalogue audit)
+R546 · 19 December 2026 (Product 186 Dried Laurel or Dried Bay Leaf full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R545.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R546.html.gz and open the HTML.
 
-Current status: use PMSV-R545-Unique-Product-Tracker.csv and PMSV-R545-Audit-Full.csv; Product 185 (checkpoint 188) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test545.cjs for regression testing.
+Current status: use PMSV-R546-Unique-Product-Tracker.csv and PMSV-R546-Audit-Full.csv; Product 186 (checkpoint 189) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test546.cjs for regression testing.
 
-Live R545 status: 185/700 distinct audited products (26.43%), 188/703 completed checkpoints, 515 remaining. Next Product 186 Dried Laurel or Dried Bay Leaf (checkpoint 189). SKU remains NOT APPROVED/HOLD.
+Live R546 status: 186/700 distinct audited products (26.57%), 189/703 completed checkpoints, 514 remaining. Next Product 187 Dried Mango Powder (Amchur) (checkpoint 190). SKU remains NOT APPROVED/HOLD.
+
+## R546 • Product 186 — Dried Laurel or Dried Bay Leaf (checkpoint 189), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 14 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R546-Product-186-Dried-Laurel-or-Dried-Bay-Leaf-Audit.md.
 
 ## R545 • Product 185 — Dried Ginger (Sonth, Dried Adrak) (checkpoint 188), FULL CATALOGUE AUDIT COMPLETED
 
