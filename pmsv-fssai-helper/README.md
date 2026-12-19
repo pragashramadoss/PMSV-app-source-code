@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R518 · 19 December 2026 (Dairy Whitener reference-only ash sensitivity; 170 remains OPEN)
+R519 · 19 December 2026 (Dairy Whitener conditional protein and measured variant/acidity; 170 remains OPEN)
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R518-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test518.cjs for regression testing.
+Current status: use PMSV-R519-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test519.cjs for regression testing.
 
 
 
@@ -633,3 +633,7 @@ Current 25 May 2026 manual successfully retrieved: 01.061/062/064 remain rev 0.0
 
 ## R518 • Product 170 diagnostic in actual helper, no approval
 The selected OPEN checkpoint now exposes a separate ash denominator sensitivity screen, independent of the hidden nutrition declaration calculator. Inputs are explicit same-sample mass percentages, no inferred zeros; integer decimal comparison to 9.3%, reject nonphysical mass. 2022 01.064 arithmetic and hypothetical extra-carbohydrate sensitivity are distinctly identified; July 2023 order is for protein MSNF only. This does not resolve the ash legal basis, conditional method applicability, added-P matrix or Note 196. OPEN/HOLD, no status or SKU release change. 2026 manual index refreshed; direct revised PDF unavailable this run; earlier verified pages retained. See partial checks and draft-only coverage watchlist (minor seed oils, edible seeds, grape wine INS 456; not operative merely by draft). No new coverage entries. 703 checkpoints / 700 distinct, 169 complete numbered / 166 distinct, 534 open, next 170. Prior completed comparison/gap/trace logs retained.
+
+
+## R519 • Product 170 actual helper reference-only protein and variant diagnostic
+The 24 July 2023 conditional MSNF order and 2.1.11 v3 table and protein conversion footnote were freshly retrieved. UI now distinguishes as-sold protein from conditional MSNF protein, applies exact decimal 34% boundary arithmetic and checks underlying measured-fat bands and variant-specific acidity ceiling. Reject missing/invalid input and impossible protein mass. Flag protein plus ash cross-check when ash entered; ash diagnostic independent. Does not declare identity, applicable method, compliance or release; the separate ash basis, phosphorus matrix and Note 196 remain unresolved. Current revised manual direct access unavailable again, production FoSCoS JS shell; no draft permission or added verified identities. 703 checkpoints / 700 distinct, 169 complete numbered / 166 distinct, 534 open and next 170. Prior completed comparison/gap/trace logs unchanged.
