@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R563 · 20 December 2026 (Product 203 Durum wheat maida full catalogue audit)
+R564 · 20 December 2026 (Product 204 Durum Wheat Semolina and Whole durum wheat semolina full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R563.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R564.html.gz and open the HTML.
 
-Current status: use PMSV-R563-Unique-Product-Tracker.csv and PMSV-R563-Audit-Full.csv; Product 203 (checkpoint 206) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test563.cjs for regression testing.
+Current status: use PMSV-R564-Unique-Product-Tracker.csv and PMSV-R564-Audit-Full.csv; Product 204 (checkpoint 207) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test564.cjs for regression testing.
 
-Live R563 status: 203/700 distinct audited products (29.00%), 206/703 completed checkpoints, 497 remaining. Next Product 204 Durum Wheat Semolina and Whole durum wheat semolina (checkpoint 207). SKU remains NOT APPROVED/HOLD.
+Live R564 status: 204/700 distinct audited products (29.14%), 207/703 completed checkpoints, 496 remaining. Next Product 205 Edam Cheese (checkpoint 208). SKU remains NOT APPROVED/HOLD.
+
+## R564 • Product 204 — Durum Wheat Semolina and Whole durum wheat semolina (checkpoint 207), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 11 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R564-Product-204-Durum-Wheat-Semolina-and-Whole-durum-wheat-semolina-Audit.md.
 
 ## R563 • Product 203 — Durum wheat maida (checkpoint 206), FULL CATALOGUE AUDIT COMPLETED
 
