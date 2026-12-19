@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R562 · 20 December 2026 (Product 202 Durum Wheat full catalogue audit)
+R563 · 20 December 2026 (Product 203 Durum wheat maida full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R562.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R563.html.gz and open the HTML.
 
-Current status: use PMSV-R562-Unique-Product-Tracker.csv and PMSV-R562-Audit-Full.csv; Product 202 (checkpoint 205) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test562.cjs for regression testing.
+Current status: use PMSV-R563-Unique-Product-Tracker.csv and PMSV-R563-Audit-Full.csv; Product 203 (checkpoint 206) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test563.cjs for regression testing.
 
-Live R562 status: 202/700 distinct audited products (28.86%), 205/703 completed checkpoints, 498 remaining. Next Product 203 Durum wheat maida (checkpoint 206). SKU remains NOT APPROVED/HOLD.
+Live R563 status: 203/700 distinct audited products (29.00%), 206/703 completed checkpoints, 497 remaining. Next Product 204 Durum Wheat Semolina and Whole durum wheat semolina (checkpoint 207). SKU remains NOT APPROVED/HOLD.
+
+## R563 • Product 203 — Durum wheat maida (checkpoint 206), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R563-Product-203-Durum-wheat-maida-Audit.md.
 
 ## R562 • Product 202 — Durum Wheat (checkpoint 205), FULL CATALOGUE AUDIT COMPLETED
 
