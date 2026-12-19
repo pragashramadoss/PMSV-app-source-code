@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R550 · 20 December 2026 (Product 190 Dried or dehydrated meat products - Comminuted full catalogue audit)
+R551 · 20 December 2026 (Product 191 Dried or Dehydrated Meat Products - Whole pieces or cuts full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R550.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R551.html.gz and open the HTML.
 
-Current status: use PMSV-R550-Unique-Product-Tracker.csv and PMSV-R550-Audit-Full.csv; Product 190 (checkpoint 193) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test550.cjs for regression testing.
+Current status: use PMSV-R551-Unique-Product-Tracker.csv and PMSV-R551-Audit-Full.csv; Product 191 (checkpoint 194) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test551.cjs for regression testing.
 
-Live R550 status: 190/700 distinct audited products (27.14%), 193/703 completed checkpoints, 510 remaining. Next Product 191 Dried or Dehydrated Meat Products - Whole pieces or cuts (checkpoint 194). SKU remains NOT APPROVED/HOLD.
+Live R551 status: 191/700 distinct audited products (27.29%), 194/703 completed checkpoints, 509 remaining. Next Product 192 Dried Oregano (checkpoint 195). SKU remains NOT APPROVED/HOLD.
+
+## R551 • Product 191 — Dried or Dehydrated Meat Products - Whole pieces or cuts (checkpoint 194), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 13 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R551-Product-191-Dried-or-Dehydrated-Meat-Products-Whole-pieces-or-cuts-Audit.md.
 
 ## R550 • Product 190 — Dried or dehydrated meat products - Comminuted (checkpoint 193), FULL CATALOGUE AUDIT COMPLETED
 
