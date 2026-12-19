@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R554 · 20 December 2026 (Product 194 Dried Rosemary full catalogue audit)
+R555 · 20 December 2026 (Product 195 DRIED SAGE full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R554.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R555.html.gz and open the HTML.
 
-Current status: use PMSV-R554-Unique-Product-Tracker.csv and PMSV-R554-Audit-Full.csv; Product 194 (checkpoint 197) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test554.cjs for regression testing.
+Current status: use PMSV-R555-Unique-Product-Tracker.csv and PMSV-R555-Audit-Full.csv; Product 195 (checkpoint 198) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test555.cjs for regression testing.
 
-Live R554 status: 194/700 distinct audited products (27.71%), 197/703 completed checkpoints, 506 remaining. Next Product 195 DRIED SAGE (checkpoint 198). SKU remains NOT APPROVED/HOLD.
+Live R555 status: 195/700 distinct audited products (27.86%), 198/703 completed checkpoints, 505 remaining. Next Product 196 Dried Sweet Basil Leaves (checkpoint 199). SKU remains NOT APPROVED/HOLD.
+
+## R555 • Product 195 — DRIED SAGE (checkpoint 198), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 18 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R555-Product-195-DRIED-SAGE-Audit.md.
 
 ## R554 • Product 194 — Dried Rosemary (checkpoint 197), FULL CATALOGUE AUDIT COMPLETED
 
