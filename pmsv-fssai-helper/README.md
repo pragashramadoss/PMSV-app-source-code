@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R539 · 19 December 2026 (Product 179 Double Toned Milk full catalogue audit)
+R540 · 19 December 2026 (Product 180 Draught Beer full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R539.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R540.html.gz and open the HTML.
 
-Current status: use PMSV-R539-Unique-Product-Tracker.csv and PMSV-R539-Audit-Full.csv; Product 179 (checkpoint 182) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test539.cjs for regression testing.
+Current status: use PMSV-R540-Unique-Product-Tracker.csv and PMSV-R540-Audit-Full.csv; Product 180 (checkpoint 183) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test540.cjs for regression testing.
 
-Live R539 status: 179/700 distinct audited products (25.57%), 182/703 completed checkpoints, 521 remaining. Next Product 180 Draught Beer (checkpoint 183). SKU remains NOT APPROVED/HOLD.
+Live R540 status: 180/700 distinct audited products (25.71%), 183/703 completed checkpoints, 520 remaining. Next Product 181 Dried Apricots (checkpoint 184). SKU remains NOT APPROVED/HOLD.
+
+## R540 • Product 180 — Draught Beer (checkpoint 183), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 13 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R540-Product-180-Draught-Beer-Audit.md.
 
 ## R539 • Product 179 — Double Toned Milk (checkpoint 182), FULL CATALOGUE AUDIT COMPLETED
 
