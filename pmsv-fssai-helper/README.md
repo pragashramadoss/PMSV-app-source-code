@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R556 · 20 December 2026 (Product 196 Dried Sweet Basil Leaves full catalogue audit)
+R557 · 20 December 2026 (Product 197 Dried Sweet Marjoram full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R556.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R557.html.gz and open the HTML.
 
-Current status: use PMSV-R556-Unique-Product-Tracker.csv and PMSV-R556-Audit-Full.csv; Product 196 (checkpoint 199) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test556.cjs for regression testing.
+Current status: use PMSV-R557-Unique-Product-Tracker.csv and PMSV-R557-Audit-Full.csv; Product 197 (checkpoint 200) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test557.cjs for regression testing.
 
-Live R556 status: 196/700 distinct audited products (28.00%), 199/703 completed checkpoints, 504 remaining. Next Product 197 Dried Sweet Marjoram (checkpoint 200). SKU remains NOT APPROVED/HOLD.
+Live R557 status: 197/700 distinct audited products (28.14%), 200/703 completed checkpoints, 503 remaining. Next Product 198 DRIED THYME (checkpoint 201). SKU remains NOT APPROVED/HOLD.
+
+## R557 • Product 197 — Dried Sweet Marjoram (checkpoint 200), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 19 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R557-Product-197-Dried-Sweet-Marjoram-Audit.md.
 
 ## R556 • Product 196 — Dried Sweet Basil Leaves (checkpoint 199), FULL CATALOGUE AUDIT COMPLETED
 
