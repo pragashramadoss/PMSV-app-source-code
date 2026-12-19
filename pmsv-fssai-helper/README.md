@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R519 · 19 December 2026 (Dairy Whitener conditional protein and measured variant/acidity; 170 remains OPEN)
+R520 · 19 December 2026 (Dairy Whitener original Gazette provenance and additive evidence references; 170 remains OPEN)
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R519-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test519.cjs for regression testing.
+Current status: use PMSV-R520-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test520.cjs for regression testing.
 
 
 
@@ -637,3 +637,7 @@ The selected OPEN checkpoint now exposes a separate ash denominator sensitivity 
 
 ## R519 • Product 170 actual helper reference-only protein and variant diagnostic
 The 24 July 2023 conditional MSNF order and 2.1.11 v3 table and protein conversion footnote were freshly retrieved. UI now distinguishes as-sold protein from conditional MSNF protein, applies exact decimal 34% boundary arithmetic and checks underlying measured-fat bands and variant-specific acidity ceiling. Reject missing/invalid input and impossible protein mass. Flag protein plus ash cross-check when ash entered; ash diagnostic independent. Does not declare identity, applicable method, compliance or release; the separate ash basis, phosphorus matrix and Note 196 remain unresolved. Current revised manual direct access unavailable again, production FoSCoS JS shell; no draft permission or added verified identities. 703 checkpoints / 700 distinct, 169 complete numbered / 166 distinct, 534 open and next 170. Prior completed comparison/gap/trace logs unchanged.
+
+
+## R520 • Product 170 original Gazette provenance and actual helper additive reference checks
+Original November 2018 Gazette independently establishes final-as-consumed default and child classification 1.5.1.1; original 2016 Notes 15, 33, 196 and Appendix A v3 pp90–91 reviewed. Actual UI now preserves independently documented powder/actual consumed-food formulation additive-derived and laboratory total elemental P, plus consumed-food fat/individual BHA/BHT/propyl gallate reference comparisons. Exact before-rounding relations, input validity, zero-fat and mixed-group HOLD gates; no assumed dilution, intrinsic subtraction, or individual/combined permission decision. Main regression and 97 new tests passed. Ash-method/conditional applicability, practical P matrix and intrinsic treatment, combined Note 196 remain OPEN; SKU separately HOLD. Current methods PDF unavailable again and official full-list reconciliation unresolved. 703 checkpoints / 700 keys, 169 complete numbered / 166 distinct, 534 open; next 170. Completed history and coverage mapping unchanged. See PMSV-170-Dairy-Whitener-OPEN-retry-R520.md and partial checks for precise original authority and residual blockers.
