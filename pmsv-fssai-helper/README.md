@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R535 · 19 December 2026 (Product 175 Dehydrated Tarragon full catalogue audit)
+R536 · 19 December 2026 (Product 176 Dehydrated Vegetables full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R535.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R536.html.gz and open the HTML.
 
-Current status: use PMSV-R535-Unique-Product-Tracker.csv and PMSV-R535-Audit-Full.csv; Product 175 (checkpoint 178) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test535.cjs for regression testing.
+Current status: use PMSV-R536-Unique-Product-Tracker.csv and PMSV-R536-Audit-Full.csv; Product 176 (checkpoint 179) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test536.cjs for regression testing.
 
-Live R535 status: 175/700 distinct audited products (25.00%), 178/703 completed checkpoints, 525 remaining. Next Product 176 Dehydrated Vegetables (checkpoint 179). SKU remains NOT APPROVED/HOLD.
+Live R536 status: 176/700 distinct audited products (25.14%), 179/703 completed checkpoints, 524 remaining. Next Product 177 Desiccated Coconut (checkpoint 180). SKU remains NOT APPROVED/HOLD.
+
+## R536 • Product 176 — Dehydrated Vegetables (checkpoint 179), FULL CATALOGUE AUDIT COMPLETED
+
+5 gap controls and 6 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R536-Product-176-Dehydrated-Vegetables-Audit.md.
 
 ## R535 • Product 175 — Dehydrated Tarragon (checkpoint 178), FULL CATALOGUE AUDIT COMPLETED
 
