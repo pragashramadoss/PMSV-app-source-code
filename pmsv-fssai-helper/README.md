@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R549 · 19 December 2026 (Product 189 Dried Mint full catalogue audit)
+R550 · 20 December 2026 (Product 190 Dried or dehydrated meat products - Comminuted full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R549.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R550.html.gz and open the HTML.
 
-Current status: use PMSV-R549-Unique-Product-Tracker.csv and PMSV-R549-Audit-Full.csv; Product 189 (checkpoint 192) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test549.cjs for regression testing.
+Current status: use PMSV-R550-Unique-Product-Tracker.csv and PMSV-R550-Audit-Full.csv; Product 190 (checkpoint 193) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test550.cjs for regression testing.
 
-Live R549 status: 189/700 distinct audited products (27.00%), 192/703 completed checkpoints, 511 remaining. Next Product 190 Dried or dehydrated meat products - Comminuted (checkpoint 193). SKU remains NOT APPROVED/HOLD.
+Live R550 status: 190/700 distinct audited products (27.14%), 193/703 completed checkpoints, 510 remaining. Next Product 191 Dried or Dehydrated Meat Products - Whole pieces or cuts (checkpoint 194). SKU remains NOT APPROVED/HOLD.
+
+## R550 • Product 190 — Dried or dehydrated meat products - Comminuted (checkpoint 193), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 13 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R550-Product-190-Dried-or-dehydrated-meat-products-Comminuted-Audit.md.
 
 ## R549 • Product 189 — Dried Mint (checkpoint 192), FULL CATALOGUE AUDIT COMPLETED
 
