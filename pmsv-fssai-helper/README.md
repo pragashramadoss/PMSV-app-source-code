@@ -1,14 +1,18 @@
 # PMSV FSSAI Product Helper
-R529 · 19 December 2026 (Product 168 Danbo Cheese partial audit) 
+R530 · 19 December 2026 (Product 168 Danbo Cheese full catalogue audit) 
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R529-Unique-Product-Tracker.csv and PMSV-R529-Audit-Full.csv; Product 168 (internal checkpoint 171) remains partial and Open. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test529.cjs for regression testing.
+Current status: use PMSV-R530-Unique-Product-Tracker.csv and PMSV-R530-Audit-Full.csv; Product 168 (internal checkpoint 171) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Use index.html or decompress the current source. Run node test530.cjs for regression testing.
 
-Live R523 status: 170 completed numbered checkpoints, 167 distinct audited keys of 700, 533 open checkpoints and 703 numbered checkpoints. Checkpoint 170 Dairy Whitener is catalogue-complete; the actual SKU remains NOT APPROVED/HOLD. Next open checkpoint: 171 Danbo Cheese.
+Live R530 status: 168/700 distinct audited products (24%), 171/703 completed checkpoints, 532 remaining. Next Product 169 Date Paste (checkpoint 172). SKU remains NOT APPROVED/HOLD.
+
+## R530 • Product 168 — Danbo Cheese (checkpoint 171), FULL CATALOGUE AUDIT COMPLETED
+
+Dedicated nutrition activated with exact composition and documentary safeguards; phosphate evidence gate added. 4 gap controls and 6 source comparisons. Alternate/higher additive use and unprinted mixed-ion or group marker interpretation remain SKU-route HOLD, not inferred permission. See PMSV-R530-Product-168-Danbo-Audit.md.
 
 ## R529 • Product 168 — Danbo Cheese (internal checkpoint 171), OPEN
 
