@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R552 · 20 December 2026 (Product 192 Dried Oregano full catalogue audit)
+R553 · 20 December 2026 (Product 193 Dried Parsley full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R552.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R553.html.gz and open the HTML.
 
-Current status: use PMSV-R552-Unique-Product-Tracker.csv and PMSV-R552-Audit-Full.csv; Product 192 (checkpoint 195) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test552.cjs for regression testing.
+Current status: use PMSV-R553-Unique-Product-Tracker.csv and PMSV-R553-Audit-Full.csv; Product 193 (checkpoint 196) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test553.cjs for regression testing.
 
-Live R552 status: 192/700 distinct audited products (27.43%), 195/703 completed checkpoints, 508 remaining. Next Product 193 Dried Parsley (checkpoint 196). SKU remains NOT APPROVED/HOLD.
+Live R553 status: 193/700 distinct audited products (27.57%), 196/703 completed checkpoints, 507 remaining. Next Product 194 Dried Rosemary (checkpoint 197). SKU remains NOT APPROVED/HOLD.
+
+## R553 • Product 193 — Dried Parsley (checkpoint 196), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 18 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R553-Product-193-Dried-Parsley-Audit.md.
 
 ## R552 • Product 192 — Dried Oregano (checkpoint 195), FULL CATALOGUE AUDIT COMPLETED
 
