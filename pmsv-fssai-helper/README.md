@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R547 · 19 December 2026 (Product 187 Dried Mango Powder (Amchur) full catalogue audit)
+R548 · 19 December 2026 (Product 188 Dried Mango Slices full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R547.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R548.html.gz and open the HTML.
 
-Current status: use PMSV-R547-Unique-Product-Tracker.csv and PMSV-R547-Audit-Full.csv; Product 187 (checkpoint 190) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test547.cjs for regression testing.
+Current status: use PMSV-R548-Unique-Product-Tracker.csv and PMSV-R548-Audit-Full.csv; Product 188 (checkpoint 191) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test548.cjs for regression testing.
 
-Live R547 status: 187/700 distinct audited products (26.71%), 190/703 completed checkpoints, 513 remaining. Next Product 188 Dried Mango Slices (checkpoint 191). SKU remains NOT APPROVED/HOLD.
+Live R548 status: 188/700 distinct audited products (26.86%), 191/703 completed checkpoints, 512 remaining. Next Product 189 Dried Mint (checkpoint 192). SKU remains NOT APPROVED/HOLD.
+
+## R548 • Product 188 — Dried Mango Slices (checkpoint 191), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 10 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R548-Product-188-Dried-Mango-Slices-Audit.md.
 
 ## R547 • Product 187 — Dried Mango Powder (Amchur) (checkpoint 190), FULL CATALOGUE AUDIT COMPLETED
 
