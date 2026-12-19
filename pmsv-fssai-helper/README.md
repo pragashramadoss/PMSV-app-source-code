@@ -1,14 +1,15 @@
 # PMSV FSSAI Product Helper
-R530 · 19 December 2026 (Product 168 Danbo Cheese full catalogue audit) 
+R531 · 19 December 2026 (Products 169–171 full catalogue audits) 
 
-## Full catalogue extension
-Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R531.html.gz and open the HTML.
 
-The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
+Current status: use PMSV-R531-Unique-Product-Tracker.csv and PMSV-R531-Audit-Full.csv; Products 169–171 (checkpoints 172–174) are Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test531.cjs for regression testing.
 
-Current status: use PMSV-R530-Unique-Product-Tracker.csv and PMSV-R530-Audit-Full.csv; Product 168 (internal checkpoint 171) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Use index.html or decompress the current source. Run node test530.cjs for regression testing.
+Live R531 status: 171/700 distinct audited products (24.43%), 174/703 completed checkpoints, 529 remaining. Next Product 172 Dehydrated Fruits (checkpoint 175). SKU remains NOT APPROVED/HOLD.
 
-Live R530 status: 168/700 distinct audited products (24%), 171/703 completed checkpoints, 532 remaining. Next Product 169 Date Paste (checkpoint 172). SKU remains NOT APPROVED/HOLD.
+## R531 • Products 169–171 — FULL CATALOGUE AUDITS COMPLETED
+
+Date Paste: exact identity, composition, no-additive, conditional microbiology and CTR-scope controls. Dates: exact composition/defects, treatment-vs-additive, no-colour, microbiology and CTR controls. Degermed maize meal/grits: dry-basis composition, form-specific sieves, intermediate exception and exact finished-use microbiology control. 10 gap controls and 15 primary numerical/permission comparisons added. See the three R531 product audit reports.
 
 ## R530 • Product 168 — Danbo Cheese (checkpoint 171), FULL CATALOGUE AUDIT COMPLETED
 
