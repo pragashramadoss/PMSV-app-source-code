@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R544 · 19 December 2026 (Product 184 Dried Fungi Concentrate full catalogue audit)
+R545 · 19 December 2026 (Product 185 Dried Ginger (Sonth, Dried Adrak) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R544.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R545.html.gz and open the HTML.
 
-Current status: use PMSV-R544-Unique-Product-Tracker.csv and PMSV-R544-Audit-Full.csv; Product 184 (checkpoint 187) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test544.cjs for regression testing.
+Current status: use PMSV-R545-Unique-Product-Tracker.csv and PMSV-R545-Audit-Full.csv; Product 185 (checkpoint 188) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test545.cjs for regression testing.
 
-Live R544 status: 184/700 distinct audited products (26.29%), 187/703 completed checkpoints, 516 remaining. Next Product 185 Dried Ginger (Sonth, Dried Adrak) (checkpoint 188). SKU remains NOT APPROVED/HOLD.
+Live R545 status: 185/700 distinct audited products (26.43%), 188/703 completed checkpoints, 515 remaining. Next Product 186 Dried Laurel or Dried Bay Leaf (checkpoint 189). SKU remains NOT APPROVED/HOLD.
+
+## R545 • Product 185 — Dried Ginger (Sonth, Dried Adrak) (checkpoint 188), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 18 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R545-Product-185-Dried-Ginger-Sonth-Dried-Adrak-Audit.md.
 
 ## R544 • Product 184 — Dried Fungi Concentrate (checkpoint 187), FULL CATALOGUE AUDIT COMPLETED
 
