@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R521 · 19 December 2026 (Dairy Whitener laboratory method scope and evidence gates; 170 remains OPEN)
+R522 · 19 December 2026 (Dairy Whitener current revised manual recovered; direct reported ash route; 170 remains OPEN)
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R521-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test521.cjs for regression testing.
+Current status: use PMSV-R522-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test522.cjs for regression testing.
 
 
 
@@ -645,3 +645,7 @@ Original November 2018 Gazette independently establishes final-as-consumed defau
 
 ## R521 • Product 170 laboratory-method version scope and analytical evidence safeguards
 2016 adopting order and additive manual 5.2.2.3 substantiate gallate interference with BHA colorimetry. The June 2024 metals/minerals consultation draft 09.003 and separately indexed 09.001 total-element ICP method have conflicting method numbering; alternate adoption unverified. Both describe total elemental P, not source attribution. 2020 approved methods order in Annexure II is for formulated supplements, not whitener additive permission. 20 Jan 2023 Gazette Rules 2.4.2(7) establishes an operative recognized-agency validated fallback if the adopted parameter method is absent; 1 Apr 2027 laboratory regulation insertion is future only. Actual UI requires lab report type, method/revision, adopted or validated alternate route, matrix/range evidence and reporting bound/LOQ before quantified comparison; ND or below-LOQ is censored, no zero/point substitution. Antioxidant evidence route distinguishes formulation, documented lab method and interference-not-resolved. 54 new tests passed and full regression retained. No legal ash/conditional applicability, intrinsic P/matrix or mixed Note 196 conclusion; still OPEN and SKU HOLD. 703 checkpoints, 700 distinct keys; 169 numbered/166 distinct audited, 534 open. Next 170. Completed logs and earlier stable mapping unchanged. See product report and partial-check CSV.
+
+## R522 • Checkpoint 170 direct laboratory ash report and revised manual retrieval
+
+Current 25 May 2026 revised dairy manual recovered via both major FSSAI paths; 01.061 and 01.064 retain revision 0.0. The 24 July 2023 protein order is not an ash amendment. Added separate direct corrected-basis lab ash report input with basis, method and declared-composition evidence checks, avoiding double normalization; exact 9.3% reference comparison remains OPEN/HOLD. BIS certification source cross-checked, never substituted into FSSAI. See [product report](PMSV-170-Dairy-Whitener-OPEN-retry-R522.md) and [partial-check record](PMSV-170-Partial-Checks-R522.csv). Three specific catalogue clarification questions remain; no new completed checkpoint. 169/703 checkpoints, 166/700 distinct keys audited; 534 open; next 170. Historical completed-gap, comparison and trace bytes unchanged.
