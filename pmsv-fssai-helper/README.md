@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R540 · 19 December 2026 (Product 180 Draught Beer full catalogue audit)
+R541 · 19 December 2026 (Product 181 Dried Apricots full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R540.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R541.html.gz and open the HTML.
 
-Current status: use PMSV-R540-Unique-Product-Tracker.csv and PMSV-R540-Audit-Full.csv; Product 180 (checkpoint 183) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test540.cjs for regression testing.
+Current status: use PMSV-R541-Unique-Product-Tracker.csv and PMSV-R541-Audit-Full.csv; Product 181 (checkpoint 184) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test541.cjs for regression testing.
 
-Live R540 status: 180/700 distinct audited products (25.71%), 183/703 completed checkpoints, 520 remaining. Next Product 181 Dried Apricots (checkpoint 184). SKU remains NOT APPROVED/HOLD.
+Live R541 status: 181/700 distinct audited products (25.86%), 184/703 completed checkpoints, 519 remaining. Next Product 182 Dried fruits/vegetables/nut based mouth fresheners (checkpoint 185). SKU remains NOT APPROVED/HOLD.
+
+## R541 • Product 181 — Dried Apricots (checkpoint 184), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 11 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R541-Product-181-Dried-Apricots-Audit.md.
 
 ## R540 • Product 180 — Draught Beer (checkpoint 183), FULL CATALOGUE AUDIT COMPLETED
 
