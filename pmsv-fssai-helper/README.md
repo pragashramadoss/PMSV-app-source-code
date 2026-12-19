@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R546 · 19 December 2026 (Product 186 Dried Laurel or Dried Bay Leaf full catalogue audit)
+R547 · 19 December 2026 (Product 187 Dried Mango Powder (Amchur) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R546.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R547.html.gz and open the HTML.
 
-Current status: use PMSV-R546-Unique-Product-Tracker.csv and PMSV-R546-Audit-Full.csv; Product 186 (checkpoint 189) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test546.cjs for regression testing.
+Current status: use PMSV-R547-Unique-Product-Tracker.csv and PMSV-R547-Audit-Full.csv; Product 187 (checkpoint 190) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test547.cjs for regression testing.
 
-Live R546 status: 186/700 distinct audited products (26.57%), 189/703 completed checkpoints, 514 remaining. Next Product 187 Dried Mango Powder (Amchur) (checkpoint 190). SKU remains NOT APPROVED/HOLD.
+Live R547 status: 187/700 distinct audited products (26.71%), 190/703 completed checkpoints, 513 remaining. Next Product 188 Dried Mango Slices (checkpoint 191). SKU remains NOT APPROVED/HOLD.
+
+## R547 • Product 187 — Dried Mango Powder (Amchur) (checkpoint 190), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 10 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R547-Product-187-Dried-Mango-Powder-Amchur-Audit.md.
 
 ## R546 • Product 186 — Dried Laurel or Dried Bay Leaf (checkpoint 189), FULL CATALOGUE AUDIT COMPLETED
 
