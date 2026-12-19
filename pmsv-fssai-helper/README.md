@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R536 · 19 December 2026 (Product 176 Dehydrated Vegetables full catalogue audit)
+R537 · 19 December 2026 (Product 177 Desiccated Coconut full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R536.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R537.html.gz and open the HTML.
 
-Current status: use PMSV-R536-Unique-Product-Tracker.csv and PMSV-R536-Audit-Full.csv; Product 176 (checkpoint 179) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test536.cjs for regression testing.
+Current status: use PMSV-R537-Unique-Product-Tracker.csv and PMSV-R537-Audit-Full.csv; Product 177 (checkpoint 180) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test537.cjs for regression testing.
 
-Live R536 status: 176/700 distinct audited products (25.14%), 179/703 completed checkpoints, 524 remaining. Next Product 177 Desiccated Coconut (checkpoint 180). SKU remains NOT APPROVED/HOLD.
+Live R537 status: 177/700 distinct audited products (25.29%), 180/703 completed checkpoints, 523 remaining. Next Product 178 Dextrose (checkpoint 181). SKU remains NOT APPROVED/HOLD.
+
+## R537 • Product 177 — Desiccated Coconut (checkpoint 180), FULL CATALOGUE AUDIT COMPLETED
+
+5 gap controls and 8 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R537-Product-177-Desiccated-Coconut-Audit.md.
 
 ## R536 • Product 176 — Dehydrated Vegetables (checkpoint 179), FULL CATALOGUE AUDIT COMPLETED
 
