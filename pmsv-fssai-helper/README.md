@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R532 · 19 December 2026 (Product 172 Dehydrated Fruits full catalogue audit)
+R533 · 19 December 2026 (Product 173 Dehydrated Onion (Sukha Pyaj) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R532.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R533.html.gz and open the HTML.
 
-Current status: use PMSV-R532-Unique-Product-Tracker.csv and PMSV-R532-Audit-Full.csv; Product 172 (checkpoint 175) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test532.cjs for regression testing.
+Current status: use PMSV-R533-Unique-Product-Tracker.csv and PMSV-R533-Audit-Full.csv; Product 173 (checkpoint 176) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test533.cjs for regression testing.
 
-Live R532 status: 172/700 distinct audited products (24.57%), 175/703 completed checkpoints, 528 remaining. Next Product 173 Dehydrated Onion (Sukha Pyaj) (checkpoint 176). SKU remains NOT APPROVED/HOLD.
+Live R533 status: 173/700 distinct audited products (24.71%), 176/703 completed checkpoints, 527 remaining. Next Product 174 Dehydrated Soybean Curd Film (checkpoint 177). SKU remains NOT APPROVED/HOLD.
+
+## R533 • Product 173 — Dehydrated Onion (Sukha Pyaj) (checkpoint 176), FULL CATALOGUE AUDIT COMPLETED
+
+5 gap controls and 7 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R533-Product-173-Dehydrated-Onion-Sukha-Pyaj-Audit.md.
 
 ## R532 • Product 172 — Dehydrated Fruits (checkpoint 175), FULL CATALOGUE AUDIT COMPLETED
 
