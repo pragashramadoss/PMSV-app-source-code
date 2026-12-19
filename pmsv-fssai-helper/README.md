@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R559 · 20 December 2026 (Product 199 Drinks based on fermented milk full catalogue audit)
+R560 · 20 December 2026 (Product 200 Dry Fruit and nuts based Sweets full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R559.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R560.html.gz and open the HTML.
 
-Current status: use PMSV-R559-Unique-Product-Tracker.csv and PMSV-R559-Audit-Full.csv; Product 199 (checkpoint 202) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test559.cjs for regression testing.
+Current status: use PMSV-R560-Unique-Product-Tracker.csv and PMSV-R560-Audit-Full.csv; Product 200 (checkpoint 203) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test560.cjs for regression testing.
 
-Live R559 status: 199/700 distinct audited products (28.43%), 202/703 completed checkpoints, 501 remaining. Next Product 200 Dry Fruit and nuts based Sweets (checkpoint 203). SKU remains NOT APPROVED/HOLD.
+Live R560 status: 200/700 distinct audited products (28.57%), 203/703 completed checkpoints, 500 remaining. Next Product 201 Dry fruits and Nuts (checkpoint 204). SKU remains NOT APPROVED/HOLD.
+
+## R560 • Product 200 — Dry Fruit and nuts based Sweets (checkpoint 203), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 2 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R560-Product-200-Dry-Fruit-and-nuts-based-Sweets-Audit.md.
 
 ## R559 • Product 199 — Drinks based on fermented milk (checkpoint 202), FULL CATALOGUE AUDIT COMPLETED
 
