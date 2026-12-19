@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R537 · 19 December 2026 (Product 177 Desiccated Coconut full catalogue audit)
+R538 · 19 December 2026 (Product 178 Dextrose full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R537.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R538.html.gz and open the HTML.
 
-Current status: use PMSV-R537-Unique-Product-Tracker.csv and PMSV-R537-Audit-Full.csv; Product 177 (checkpoint 180) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test537.cjs for regression testing.
+Current status: use PMSV-R538-Unique-Product-Tracker.csv and PMSV-R538-Audit-Full.csv; Product 178 (checkpoint 181) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test538.cjs for regression testing.
 
-Live R537 status: 177/700 distinct audited products (25.29%), 180/703 completed checkpoints, 523 remaining. Next Product 178 Dextrose (checkpoint 181). SKU remains NOT APPROVED/HOLD.
+Live R538 status: 178/700 distinct audited products (25.43%), 181/703 completed checkpoints, 522 remaining. Next Product 179 Double Toned Milk (checkpoint 182). SKU remains NOT APPROVED/HOLD.
+
+## R538 • Product 178 — Dextrose (checkpoint 181), FULL CATALOGUE AUDIT COMPLETED
+
+5 gap controls and 4 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R538-Product-178-Dextrose-Audit.md.
 
 ## R537 • Product 177 — Desiccated Coconut (checkpoint 180), FULL CATALOGUE AUDIT COMPLETED
 
