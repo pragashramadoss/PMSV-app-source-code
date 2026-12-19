@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R557 · 20 December 2026 (Product 197 Dried Sweet Marjoram full catalogue audit)
+R558 · 20 December 2026 (Product 198 DRIED THYME full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R557.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R558.html.gz and open the HTML.
 
-Current status: use PMSV-R557-Unique-Product-Tracker.csv and PMSV-R557-Audit-Full.csv; Product 197 (checkpoint 200) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test557.cjs for regression testing.
+Current status: use PMSV-R558-Unique-Product-Tracker.csv and PMSV-R558-Audit-Full.csv; Product 198 (checkpoint 201) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test558.cjs for regression testing.
 
-Live R557 status: 197/700 distinct audited products (28.14%), 200/703 completed checkpoints, 503 remaining. Next Product 198 DRIED THYME (checkpoint 201). SKU remains NOT APPROVED/HOLD.
+Live R558 status: 198/700 distinct audited products (28.29%), 201/703 completed checkpoints, 502 remaining. Next Product 199 Drinks based on fermented milk (checkpoint 202). SKU remains NOT APPROVED/HOLD.
+
+## R558 • Product 198 — DRIED THYME (checkpoint 201), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 22 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R558-Product-198-DRIED-THYME-Audit.md.
 
 ## R557 • Product 197 — Dried Sweet Marjoram (checkpoint 200), FULL CATALOGUE AUDIT COMPLETED
 
