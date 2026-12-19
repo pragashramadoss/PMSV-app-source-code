@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R560 · 20 December 2026 (Product 200 Dry Fruit and nuts based Sweets full catalogue audit)
+R561 · 20 December 2026 (Product 201 Dry fruits and Nuts full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R560.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R561.html.gz and open the HTML.
 
-Current status: use PMSV-R560-Unique-Product-Tracker.csv and PMSV-R560-Audit-Full.csv; Product 200 (checkpoint 203) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test560.cjs for regression testing.
+Current status: use PMSV-R561-Unique-Product-Tracker.csv and PMSV-R561-Audit-Full.csv; Product 201 (checkpoint 204) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test561.cjs for regression testing.
 
-Live R560 status: 200/700 distinct audited products (28.57%), 203/703 completed checkpoints, 500 remaining. Next Product 201 Dry fruits and Nuts (checkpoint 204). SKU remains NOT APPROVED/HOLD.
+Live R561 status: 201/700 distinct audited products (28.71%), 204/703 completed checkpoints, 499 remaining. Next Product 202 Durum Wheat (checkpoint 205). SKU remains NOT APPROVED/HOLD.
+
+## R561 • Product 201 — Dry fruits and Nuts (checkpoint 204), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 15 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R561-Product-201-Dry-fruits-and-Nuts-Audit.md.
 
 ## R560 • Product 200 — Dry Fruit and nuts based Sweets (checkpoint 203), FULL CATALOGUE AUDIT COMPLETED
 
