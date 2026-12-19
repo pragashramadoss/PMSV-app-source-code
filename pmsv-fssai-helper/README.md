@@ -1,12 +1,12 @@
 # PMSV FSSAI Product Helper
-R516 · 19 December 2026 (measured composition boundaries + oil/fat coverage extension)
+R517 · 19 December 2026 (remaining training-list reconciliation; 170 remains OPEN)
 
 ## Full catalogue extension
 Phase one remains complete: 150 numbered checkpoints, 147 distinct keys, 674 historical gaps and 13,301 comparisons. R490 adds 388 open checkpoints, 386 from the original ledger and 2 newly identified FoSCoS groups, for 538 checkpoints and 535 distinct product keys. IDs 1–150 are unchanged, including repeated mappings. New baseline IDs 151–536 are ordered by product name and key. Craft Beer (537) and Food colours - Caramel (538) are separately appended. At baseline all new entries were Open. No SKU approval.
 
 The 28 November 2025 FoSCoS variant clubbing list was compared with the embedded ledger, and the 151-group candidate crosswalk is in PMSV-R490-Coverage.csv. The live standardized-products page exposed table headers without the complete row list, so comprehensive official-list reconciliation remains open. Candidate matches need variant-level checking. Verified missing applicable keys will be appended rather than renumbered. The original 533 ledger is retained intact.
 
-Current status: use PMSV-R516-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test516.cjs for regression testing.
+Current status: use PMSV-R517-Audit-Full.csv. Open products are barred from unverified nutrition calculations. The prior register, comparison and gap history are preserved. Use index.html in a compatible browser or decompress the current source. Run node test517.cjs for regression testing.
 
 
 
@@ -45,7 +45,7 @@ Current status: use PMSV-R516-Audit-Full.csv. Open products are barred from unve
 
 
 
-Live status: 169 completed numbered checkpoints; 166 distinct audited of 689; 523 open. Next open checkpoint 170, Dairy Whitener. Latest checkpoint 169: Dairy Permeate Powders. Added three variant routes, lactose conversion and crystal-water balance, all 6 composition criteria, 7 microbial plans, ten additive entries, group and ingredient evidence, current milk product residue and claim gates. Mandatory as-sold nutrient, lactose/sugar and nitrogen/protein reconciliation. Seed lactose contribution to added sugars, label serving and actual claims; no assumed lactose-free or nutrition exemption. No SKU release.
+Live status: 169 completed numbered checkpoints; 166 distinct audited of 700; 534 open. Next open checkpoint 170, Dairy Whitener. Latest checkpoint 169: Dairy Permeate Powders. Added three variant routes, lactose conversion and crystal-water balance, all 6 composition criteria, 7 microbial plans, ten additive entries, group and ingredient evidence, current milk product residue and claim gates. Mandatory as-sold nutrient, lactose/sugar and nitrogen/protein reconciliation. Seed lactose contribution to added sugars, label serving and actual claims; no assumed lactose-free or nutrition exemption. No SKU release.
 
 ## Phase-one history
 # PMSV FSSAI Product Helper
@@ -625,3 +625,7 @@ Current 25 May 2026 manual successfully retrieved: 01.061/062/064 remain rev 0.0
 
 ## R516 • missing dairy/fat/oil routes and measured composition checks
 79 unresolved training rows in the category were mapped: 75 new numbered OPEN identities (618–692) and 4 provisional refined-name aliases (cottonseed, mahua, maize, rice bran) pointing to a common OPEN finished-food checkpoint; production licensing/raw-intermediate splits require confirmation. Current Chapter 2.2 v5 plus original July 2025 Gazette support identity mapping, including RI changes effective 1 Feb 2026; Chapter 2.1 v3 supports ghee and anhydrous butter oil. Exact training suffixes retained separately from operative FSSR clauses. No numeric approval and no full audits. Current source training listing indexed; production remains unreachable; 25 unresolved names and six FCS conflicts remain. 170 v9 evaluates strict underlying measured moisture and sucrose limits and fat variant/acidity; also reconciles protein-plus-ash mass. 3,729 candidate tests passed; candidate remains excluded from approval UI. Conditional 2023 analytical order applicability, ash basis, added P and mixed antioxidant group basis remain unresolved. Prior completed logs unchanged. 692 numbered, 689 distinct, 169 completed numbered / 166 distinct audited, 523 open; next 170.
+
+
+## R517 • remaining training-list reconciliation, no audit completion
+31 previously unmatched/conflicting training rows reviewed: 11 OPEN routes added (693–703); 19 candidate spelling, licensing or superseded-name aliases; one unresolved chemical identity (training carotenol versus FSSR carotenal, INS 160e). Pickles in FCS 04.1.2.10 are separately listed from 04.1.2.3 in official FoSCoS clubbing table, so preserve both FCS pathways. Four distinct alcoholic identities, neutral spirit, four functional ingredients and the broad non-nutraceutical ingredient listing remain unaudited. No blanket end-use permission. 99.1 versus 11.6 bulk additive/retail category mapping remains provisional; no status transfer. Synthetic-colour preparation legacy name maps to broader standard amended in 2025. Full production FoSCoS portal still exposes only JS shell; production reconciliation, aliases and chemical identity outstanding. 703 numbered / 700 distinct, 169 complete numbered / 166 distinct, 534 open, next 170. No new source resolved conditional analytical order, ash basis, added P and mixed antioxidant Note 196; V9 reference diagnostic unchanged. All prior register rows and completed log histories preserved.
