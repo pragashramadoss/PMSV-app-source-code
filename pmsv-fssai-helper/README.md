@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R543 · 19 December 2026 (Product 183 Dried fungi full catalogue audit)
+R544 · 19 December 2026 (Product 184 Dried Fungi Concentrate full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R543.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R544.html.gz and open the HTML.
 
-Current status: use PMSV-R543-Unique-Product-Tracker.csv and PMSV-R543-Audit-Full.csv; Product 183 (checkpoint 186) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test543.cjs for regression testing.
+Current status: use PMSV-R544-Unique-Product-Tracker.csv and PMSV-R544-Audit-Full.csv; Product 184 (checkpoint 187) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test544.cjs for regression testing.
 
-Live R543 status: 183/700 distinct audited products (26.14%), 186/703 completed checkpoints, 517 remaining. Next Product 184 Dried Fungi Concentrate (checkpoint 187). SKU remains NOT APPROVED/HOLD.
+Live R544 status: 184/700 distinct audited products (26.29%), 187/703 completed checkpoints, 516 remaining. Next Product 185 Dried Ginger (Sonth, Dried Adrak) (checkpoint 188). SKU remains NOT APPROVED/HOLD.
+
+## R544 • Product 184 — Dried Fungi Concentrate (checkpoint 187), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 7 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R544-Product-184-Dried-Fungi-Concentrate-Audit.md.
 
 ## R543 • Product 183 — Dried fungi (checkpoint 186), FULL CATALOGUE AUDIT COMPLETED
 
