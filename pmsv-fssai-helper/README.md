@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R602 · 20 December 2026 (Product 242 Fresh or Chilled Beef full catalogue audit)
+R603 · 20 December 2026 (Product 243 Fresh or Chilled Chevon or Goat Meat full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R602.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R603.html.gz and open the HTML.
 
-Current status: use PMSV-R602-Unique-Product-Tracker.csv and PMSV-R602-Audit-Full.csv; Product 242 (checkpoint 245) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test602.cjs for regression testing.
+Current status: use PMSV-R603-Unique-Product-Tracker.csv and PMSV-R603-Audit-Full.csv; Product 243 (checkpoint 246) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test603.cjs for regression testing.
 
-Live R602 status: 242/700 distinct audited products (34.57%), 245/703 completed checkpoints, 458 remaining. Next Product 243 Fresh or Chilled Chevon or Goat Meat (checkpoint 246). SKU remains NOT APPROVED/HOLD.
+Live R603 status: 243/700 distinct audited products (34.71%), 246/703 completed checkpoints, 457 remaining. Next Product 244 Fresh or Chilled Mutton or Sheep Meat (checkpoint 247). SKU remains NOT APPROVED/HOLD.
+
+## R603 • Product 243 — Fresh or Chilled Chevon or Goat Meat (checkpoint 246), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 11 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R603-Product-243-Fresh-or-Chilled-Chevon-or-Goat-Meat-Audit.md.
 
 ## R602 • Product 242 — Fresh or Chilled Beef (checkpoint 245), FULL CATALOGUE AUDIT COMPLETED
 
