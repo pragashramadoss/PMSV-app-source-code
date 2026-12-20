@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R566 · 20 December 2026 (Product 206 Edible Casein Products full catalogue audit)
+R567 · 20 December 2026 (Product 207 Edible Cassava or Tapioca Flour full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R566.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R567.html.gz and open the HTML.
 
-Current status: use PMSV-R566-Unique-Product-Tracker.csv and PMSV-R566-Audit-Full.csv; Product 206 (checkpoint 209) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test566.cjs for regression testing.
+Current status: use PMSV-R567-Unique-Product-Tracker.csv and PMSV-R567-Audit-Full.csv; Product 207 (checkpoint 210) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test567.cjs for regression testing.
 
-Live R566 status: 206/700 distinct audited products (29.43%), 209/703 completed checkpoints, 494 remaining. Next Product 207 Edible Cassava or Tapioca Flour (checkpoint 210). SKU remains NOT APPROVED/HOLD.
+Live R567 status: 207/700 distinct audited products (29.57%), 210/703 completed checkpoints, 493 remaining. Next Product 208 Edible Common Salt (checkpoint 211). SKU remains NOT APPROVED/HOLD.
+
+## R567 • Product 207 — Edible Cassava or Tapioca Flour (checkpoint 210), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 7 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R567-Product-207-Edible-Cassava-or-Tapioca-Flour-Audit.md.
 
 ## R566 • Product 206 — Edible Casein Products (checkpoint 209), FULL CATALOGUE AUDIT COMPLETED
 
