@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R600 · 20 December 2026 (Product 240 Fresh and Quick Frozen Raw Scallop Products full catalogue audit)
+R601 · 20 December 2026 (Product 241 Fresh Eggs full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R600.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R601.html.gz and open the HTML.
 
-Current status: use PMSV-R600-Unique-Product-Tracker.csv and PMSV-R600-Audit-Full.csv; Product 240 (checkpoint 243) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test600.cjs for regression testing.
+Current status: use PMSV-R601-Unique-Product-Tracker.csv and PMSV-R601-Audit-Full.csv; Product 241 (checkpoint 244) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test601.cjs for regression testing.
 
-Live R600 status: 240/700 distinct audited products (34.29%), 243/703 completed checkpoints, 460 remaining. Next Product 241 Fresh Eggs (checkpoint 244). SKU remains NOT APPROVED/HOLD.
+Live R601 status: 241/700 distinct audited products (34.43%), 244/703 completed checkpoints, 459 remaining. Next Product 242 Fresh or Chilled Beef (checkpoint 245). SKU remains NOT APPROVED/HOLD.
+
+## R601 • Product 241 — Fresh Eggs (checkpoint 244), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 34 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R601-Product-241-Fresh-Eggs-Audit.md.
 
 ## R600 • Product 240 — Fresh and Quick Frozen Raw Scallop Products (checkpoint 243), FULL CATALOGUE AUDIT COMPLETED
 
