@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R629 · 21 December 2026 (Product 269 Fruit Bar/Toffee full catalogue audit)
+R630 · 21 December 2026 (Product 270 Fruit Based Beverage Mix/Powdered Fruit Based Beverage full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R629.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R630.html.gz and open the HTML.
 
-Current status: use PMSV-R629-Unique-Product-Tracker.csv and PMSV-R629-Audit-Full.csv; Product 269 (checkpoint 272) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test629.cjs for regression testing.
+Current status: use PMSV-R630-Unique-Product-Tracker.csv and PMSV-R630-Audit-Full.csv; Product 270 (checkpoint 273) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test630.cjs for regression testing.
 
-Live R629 status: 269/700 distinct audited products (38.43%), 272/703 completed checkpoints, 431 remaining. Next Product 270 Fruit Based Beverage Mix/Powdered Fruit Based Beverage (checkpoint 273). SKU remains NOT APPROVED/HOLD.
+Live R630 status: 270/700 distinct audited products (38.57%), 273/703 completed checkpoints, 430 remaining. Next Product 271 Fruit Cheese (checkpoint 274). SKU remains NOT APPROVED/HOLD.
+
+## R630 • Product 270 — Fruit Based Beverage Mix/Powdered Fruit Based Beverage (checkpoint 273), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 10 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R630-Product-270-Fruit-Based-Beverage-Mix-Powdered-Fruit-Based-Beverage-Audit.md.
 
 ## R629 • Product 269 — Fruit Bar/Toffee (checkpoint 272), FULL CATALOGUE AUDIT COMPLETED
 
