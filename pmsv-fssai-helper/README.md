@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R597 · 20 December 2026 (Product 237 Foods for Infants with Inborn Errors of Metabolism (IEM) full catalogue audit)
+R598 · 20 December 2026 (Product 238 Fortified wine full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R597.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R598.html.gz and open the HTML.
 
-Current status: use PMSV-R597-Unique-Product-Tracker.csv and PMSV-R597-Audit-Full.csv; Product 237 (checkpoint 240) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test597.cjs for regression testing.
+Current status: use PMSV-R598-Unique-Product-Tracker.csv and PMSV-R598-Audit-Full.csv; Product 238 (checkpoint 241) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test598.cjs for regression testing.
 
-Live R597 status: 237/700 distinct audited products (33.86%), 240/703 completed checkpoints, 463 remaining. Next Product 238 Fortified wine (checkpoint 241). SKU remains NOT APPROVED/HOLD.
+Live R598 status: 238/700 distinct audited products (34.00%), 241/703 completed checkpoints, 462 remaining. Next Product 239 Freeze dried prawns (Shrimps) (checkpoint 242). SKU remains NOT APPROVED/HOLD.
+
+## R598 • Product 238 — Fortified wine (checkpoint 241), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 20 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R598-Product-238-Fortified-wine-Audit.md.
 
 ## R597 • Product 237 — Foods for Infants with Inborn Errors of Metabolism (IEM) (checkpoint 240), FULL CATALOGUE AUDIT COMPLETED
 
