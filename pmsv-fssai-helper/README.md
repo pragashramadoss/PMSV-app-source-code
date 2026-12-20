@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R598 · 20 December 2026 (Product 238 Fortified wine full catalogue audit)
+R599 · 20 December 2026 (Product 239 Freeze dried prawns (Shrimps) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R598.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R599.html.gz and open the HTML.
 
-Current status: use PMSV-R598-Unique-Product-Tracker.csv and PMSV-R598-Audit-Full.csv; Product 238 (checkpoint 241) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test598.cjs for regression testing.
+Current status: use PMSV-R599-Unique-Product-Tracker.csv and PMSV-R599-Audit-Full.csv; Product 239 (checkpoint 242) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test599.cjs for regression testing.
 
-Live R598 status: 238/700 distinct audited products (34.00%), 241/703 completed checkpoints, 462 remaining. Next Product 239 Freeze dried prawns (Shrimps) (checkpoint 242). SKU remains NOT APPROVED/HOLD.
+Live R599 status: 239/700 distinct audited products (34.14%), 242/703 completed checkpoints, 461 remaining. Next Product 240 Fresh and Quick Frozen Raw Scallop Products (checkpoint 243). SKU remains NOT APPROVED/HOLD.
+
+## R599 • Product 239 — Freeze dried prawns (Shrimps) (checkpoint 242), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 15 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R599-Product-239-Freeze-dried-prawns-Shrimps-Audit.md.
 
 ## R598 • Product 238 — Fortified wine (checkpoint 241), FULL CATALOGUE AUDIT COMPLETED
 
