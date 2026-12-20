@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R619 · 20 December 2026 (Product 259 Frozen Minced Fish Meat full catalogue audit)
+R620 · 20 December 2026 (Product 260 Frozen Mutton or Sheep Meat full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R619.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R620.html.gz and open the HTML.
 
-Current status: use PMSV-R619-Unique-Product-Tracker.csv and PMSV-R619-Audit-Full.csv; Product 259 (checkpoint 262) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test619.cjs for regression testing.
+Current status: use PMSV-R620-Unique-Product-Tracker.csv and PMSV-R620-Audit-Full.csv; Product 260 (checkpoint 263) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test620.cjs for regression testing.
 
-Live R619 status: 259/700 distinct audited products (37.00%), 262/703 completed checkpoints, 441 remaining. Next Product 260 Frozen Mutton or Sheep Meat (checkpoint 263). SKU remains NOT APPROVED/HOLD.
+Live R620 status: 260/700 distinct audited products (37.14%), 263/703 completed checkpoints, 440 remaining. Next Product 261 Frozen Pork or Pig Meat (checkpoint 264). SKU remains NOT APPROVED/HOLD.
+
+## R620 • Product 260 — Frozen Mutton or Sheep Meat (checkpoint 263), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 10 primary numerical/plan comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R620-Product-260-Frozen-Mutton-or-Sheep-Meat-Audit.md.
 
 ## R619 • Product 259 — Frozen Minced Fish Meat (checkpoint 262), FULL CATALOGUE AUDIT COMPLETED
 
