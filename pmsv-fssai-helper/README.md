@@ -1,7 +1,7 @@
 # PMSV FSSAI Product Helper
 R573 · 20 December 2026 (Product 213 Evaporated or Concentrated Milk full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R573.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R574.html.gz and open the HTML.
 
 Current status: use PMSV-R573-Unique-Product-Tracker.csv and PMSV-R573-Audit-Full.csv; Product 213 (checkpoint 216) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test573.cjs for regression testing.
 
@@ -852,3 +852,11 @@ Original November 2018 Gazette independently establishes final-as-consumed defau
 ## R522 • Checkpoint 170 direct laboratory ash report and revised manual retrieval
 
 Current 25 May 2026 revised dairy manual recovered via both major FSSAI paths; 01.061 and 01.064 retain revision 0.0. The 24 July 2023 protein order is not an ash amendment. Added separate direct corrected-basis lab ash report input with basis, method and declared-composition evidence checks, avoiding double normalization; exact 9.3% reference comparison remains OPEN/HOLD. BIS certification source cross-checked, never substituted into FSSAI. See [product report](PMSV-170-Dairy-Whitener-OPEN-retry-R522.md) and [partial-check record](PMSV-170-Partial-Checks-R522.csv). Three specific catalogue clarification questions remain; no new completed checkpoint. 169/703 checkpoints, 166/700 distinct keys audited; 534 open; next 170. Historical completed-gap, comparison and trace bytes unchanged.
+
+
+## R574 — Product 214 Expeller Pressed Edible Groundnut Flour
+
+- Full catalogue audit completed at checkpoint 217; SKU release remains HOLD / NOT APPROVED.
+- Progress: 214/700 unique products; 217/703 checkpoints; 486 open.
+- Source: https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_4_Cereals%20and%20Cereal%20products%281%29.pdf#page=58
+- Corrected gaps: 6; added limit comparisons: 9.
