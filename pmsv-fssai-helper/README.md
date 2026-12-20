@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R603 · 20 December 2026 (Product 243 Fresh or Chilled Chevon or Goat Meat full catalogue audit)
+R604 · 20 December 2026 (Product 244 Fresh or Chilled Mutton or Sheep Meat full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R603.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R604.html.gz and open the HTML.
 
-Current status: use PMSV-R603-Unique-Product-Tracker.csv and PMSV-R603-Audit-Full.csv; Product 243 (checkpoint 246) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test603.cjs for regression testing.
+Current status: use PMSV-R604-Unique-Product-Tracker.csv and PMSV-R604-Audit-Full.csv; Product 244 (checkpoint 247) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test604.cjs for regression testing.
 
-Live R603 status: 243/700 distinct audited products (34.71%), 246/703 completed checkpoints, 457 remaining. Next Product 244 Fresh or Chilled Mutton or Sheep Meat (checkpoint 247). SKU remains NOT APPROVED/HOLD.
+Live R604 status: 244/700 distinct audited products (34.86%), 247/703 completed checkpoints, 456 remaining. Next Product 245 Fresh or Chilled Pork or Pig Meat (checkpoint 248). SKU remains NOT APPROVED/HOLD.
+
+## R604 • Product 244 — Fresh or Chilled Mutton or Sheep Meat (checkpoint 247), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 11 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R604-Product-244-Fresh-or-Chilled-Mutton-or-Sheep-Meat-Audit.md.
 
 ## R603 • Product 243 — Fresh or Chilled Chevon or Goat Meat (checkpoint 246), FULL CATALOGUE AUDIT COMPLETED
 
