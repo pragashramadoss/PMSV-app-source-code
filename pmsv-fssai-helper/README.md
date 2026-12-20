@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R606 · 20 December 2026 (Product 246 Fresh or Chilled Poultry Meat full catalogue audit)
+R607 · 20 December 2026 (Product 247 Fresh or Chilled Rabbit meat full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R606.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R607.html.gz and open the HTML.
 
-Current status: use PMSV-R606-Unique-Product-Tracker.csv and PMSV-R606-Audit-Full.csv; Product 246 (checkpoint 249) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test606.cjs for regression testing.
+Current status: use PMSV-R607-Unique-Product-Tracker.csv and PMSV-R607-Audit-Full.csv; Product 247 (checkpoint 250) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test607.cjs for regression testing.
 
-Live R606 status: 246/700 distinct audited products (35.14%), 249/703 completed checkpoints, 454 remaining. Next Product 247 Fresh or Chilled Rabbit meat (checkpoint 250). SKU remains NOT APPROVED/HOLD.
+Live R607 status: 247/700 distinct audited products (35.29%), 250/703 completed checkpoints, 453 remaining. Next Product 248 Frozen Beef (checkpoint 251). SKU remains NOT APPROVED/HOLD.
+
+## R607 • Product 247 — Fresh or Chilled Rabbit meat (checkpoint 250), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 11 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R607-Product-247-Fresh-or-Chilled-Rabbit-meat-Audit.md.
 
 ## R606 • Product 246 — Fresh or Chilled Poultry Meat (checkpoint 249), FULL CATALOGUE AUDIT COMPLETED
 
