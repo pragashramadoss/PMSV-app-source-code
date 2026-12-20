@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R604 · 20 December 2026 (Product 244 Fresh or Chilled Mutton or Sheep Meat full catalogue audit)
+R605 · 20 December 2026 (Product 245 Fresh or Chilled Pork or Pig Meat full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R604.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R605.html.gz and open the HTML.
 
-Current status: use PMSV-R604-Unique-Product-Tracker.csv and PMSV-R604-Audit-Full.csv; Product 244 (checkpoint 247) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test604.cjs for regression testing.
+Current status: use PMSV-R605-Unique-Product-Tracker.csv and PMSV-R605-Audit-Full.csv; Product 245 (checkpoint 248) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test605.cjs for regression testing.
 
-Live R604 status: 244/700 distinct audited products (34.86%), 247/703 completed checkpoints, 456 remaining. Next Product 245 Fresh or Chilled Pork or Pig Meat (checkpoint 248). SKU remains NOT APPROVED/HOLD.
+Live R605 status: 245/700 distinct audited products (35.00%), 248/703 completed checkpoints, 455 remaining. Next Product 246 Fresh or Chilled Poultry Meat (checkpoint 249). SKU remains NOT APPROVED/HOLD.
+
+## R605 • Product 245 — Fresh or Chilled Pork or Pig Meat (checkpoint 248), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 11 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R605-Product-245-Fresh-or-Chilled-Pork-or-Pig-Meat-Audit.md.
 
 ## R604 • Product 244 — Fresh or Chilled Mutton or Sheep Meat (checkpoint 247), FULL CATALOGUE AUDIT COMPLETED
 
