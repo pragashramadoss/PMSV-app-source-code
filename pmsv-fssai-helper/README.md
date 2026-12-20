@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R622 · 21 December 2026 (Product 262 Frozen Poultry Meat full catalogue audit)
+R623 · 21 December 2026 (Product 263 Frozen Rabbit meat full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R622.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R623.html.gz and open the HTML.
 
-Current status: use PMSV-R622-Unique-Product-Tracker.csv and PMSV-R622-Audit-Full.csv; Product 262 (checkpoint 265) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test622.cjs for regression testing.
+Current status: use PMSV-R623-Unique-Product-Tracker.csv and PMSV-R623-Audit-Full.csv; Product 263 (checkpoint 266) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test623.cjs for regression testing.
 
-Live R622 status: 262/700 distinct audited products (37.43%), 265/703 completed checkpoints, 438 remaining. Next Product 263 Frozen Rabbit meat (checkpoint 266). SKU remains NOT APPROVED/HOLD.
+Live R623 status: 263/700 distinct audited products (37.57%), 266/703 completed checkpoints, 437 remaining. Next Product 264 Frozen shrimp (checkpoint 267). SKU remains NOT APPROVED/HOLD.
+
+## R623 • Product 263 — Frozen Rabbit meat (checkpoint 266), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 10 primary numerical/plan comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R623-Product-263-Frozen-Rabbit-meat-Audit.md.
 
 ## R622 • Product 262 — Frozen Poultry Meat (checkpoint 265), FULL CATALOGUE AUDIT COMPLETED
 
