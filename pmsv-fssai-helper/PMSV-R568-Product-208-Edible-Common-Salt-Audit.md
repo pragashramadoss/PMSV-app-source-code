@@ -6,4 +6,4 @@ Verified the current common-salt composition standard, mandatory iodized route f
 
 The separate Iron Fortified Iodized Salt product is not merged into this audit. Catalogue rules are complete; actual salt source, additive, laboratory, nutrition, packaging, iodine-retention and artwork evidence remain SKU HOLD.
 
-Primary source: https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_9_Salt_Spices_Condiments_and_Related_Products.pdf#page=32
+Primary source: https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_9_Salt_Spices_Condiments%20and%20related%20products.pdf#page=35
