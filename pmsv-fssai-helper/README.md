@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R565 · 20 December 2026 (Product 205 Edam Cheese full catalogue audit)
+R566 · 20 December 2026 (Product 206 Edible Casein Products full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R565.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R566.html.gz and open the HTML.
 
-Current status: use PMSV-R565-Unique-Product-Tracker.csv and PMSV-R565-Audit-Full.csv; Product 205 (checkpoint 208) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test565.cjs for regression testing.
+Current status: use PMSV-R566-Unique-Product-Tracker.csv and PMSV-R566-Audit-Full.csv; Product 206 (checkpoint 209) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test566.cjs for regression testing.
 
-Live R565 status: 205/700 distinct audited products (29.29%), 208/703 completed checkpoints, 495 remaining. Next Product 206 Edible Casein Products (checkpoint 209). SKU remains NOT APPROVED/HOLD.
+Live R566 status: 206/700 distinct audited products (29.43%), 209/703 completed checkpoints, 494 remaining. Next Product 207 Edible Cassava or Tapioca Flour (checkpoint 210). SKU remains NOT APPROVED/HOLD.
+
+## R566 • Product 206 — Edible Casein Products (checkpoint 209), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 21 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R566-Product-206-Edible-Casein-Products-Audit.md.
 
 ## R565 • Product 205 — Edam Cheese (checkpoint 208), FULL CATALOGUE AUDIT COMPLETED
 
