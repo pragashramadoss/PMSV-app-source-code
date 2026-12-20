@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R596 · 20 December 2026 (Product 236 Food for special medical purpose intended for infants full catalogue audit)
+R597 · 20 December 2026 (Product 237 Foods for Infants with Inborn Errors of Metabolism (IEM) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R596.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R597.html.gz and open the HTML.
 
-Current status: use PMSV-R596-Unique-Product-Tracker.csv and PMSV-R596-Audit-Full.csv; Product 236 (checkpoint 239) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test596.cjs for regression testing.
+Current status: use PMSV-R597-Unique-Product-Tracker.csv and PMSV-R597-Audit-Full.csv; Product 237 (checkpoint 240) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test597.cjs for regression testing.
 
-Live R596 status: 236/700 distinct audited products (33.71%), 239/703 completed checkpoints, 464 remaining. Next Product 237 Foods for Infants with Inborn Errors of Metabolism (IEM) (checkpoint 240). SKU remains NOT APPROVED/HOLD.
+Live R597 status: 237/700 distinct audited products (33.86%), 240/703 completed checkpoints, 463 remaining. Next Product 238 Fortified wine (checkpoint 241). SKU remains NOT APPROVED/HOLD.
+
+## R597 • Product 237 — Foods for Infants with Inborn Errors of Metabolism (IEM) (checkpoint 240), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 15 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R597-Product-237-Foods-for-Infants-with-Inborn-Errors-of-Metabolism-IEM-Audit.md.
 
 ## R596 • Product 236 — Food for special medical purpose intended for infants (checkpoint 239), FULL CATALOGUE AUDIT COMPLETED
 
