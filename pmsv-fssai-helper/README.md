@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R626 · 21 December 2026 (Product 266 Frozen Vegetables full catalogue audit)
+R627 · 21 December 2026 (Product 267 Fruit and vegetable based snacks & savouries full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R626.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R627.html.gz and open the HTML.
 
-Current status: use PMSV-R626-Unique-Product-Tracker.csv and PMSV-R626-Audit-Full.csv; Product 266 (checkpoint 269) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test626.cjs for regression testing.
+Current status: use PMSV-R627-Unique-Product-Tracker.csv and PMSV-R627-Audit-Full.csv; Product 267 (checkpoint 270) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test627.cjs for regression testing.
 
-Live R626 status: 266/700 distinct audited products (38.00%), 269/703 completed checkpoints, 434 remaining. Next Product 267 Fruit and vegetable based snacks & savouries (checkpoint 270). SKU remains NOT APPROVED/HOLD.
+Live R627 status: 267/700 distinct audited products (38.14%), 270/703 completed checkpoints, 433 remaining. Next Product 268 Fruit and Vegetables based Sweets (checkpoint 271). SKU remains NOT APPROVED/HOLD.
+
+## R627 • Product 267 — Fruit and vegetable based snacks & savouries (checkpoint 270), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 7 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R627-Product-267-Fruit-and-vegetable-based-snacks-savouries-Audit.md.
 
 ## R626 • Product 266 — Frozen Vegetables (checkpoint 269), FULL CATALOGUE AUDIT COMPLETED
 
