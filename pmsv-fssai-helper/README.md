@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R616 · 20 December 2026 (Product 256 Frozen finfish full catalogue audit)
+R617 · 20 December 2026 (Product 257 Frozen fish fillets full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R616.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R617.html.gz and open the HTML.
 
-Current status: use PMSV-R616-Unique-Product-Tracker.csv and PMSV-R616-Audit-Full.csv; Product 256 (checkpoint 259) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test616.cjs for regression testing.
+Current status: use PMSV-R617-Unique-Product-Tracker.csv and PMSV-R617-Audit-Full.csv; Product 257 (checkpoint 260) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test617.cjs for regression testing.
 
-Live R616 status: 256/700 distinct audited products (36.57%), 259/703 completed checkpoints, 444 remaining. Next Product 257 Frozen fish fillets (checkpoint 260). SKU remains NOT APPROVED/HOLD.
+Live R617 status: 257/700 distinct audited products (36.71%), 260/703 completed checkpoints, 443 remaining. Next Product 258 Frozen Lobsters (checkpoint 261). SKU remains NOT APPROVED/HOLD.
+
+## R617 • Product 257 — Frozen fish fillets (checkpoint 260), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary numerical/plan comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R617-Product-257-Frozen-fish-fillets-Audit.md.
 
 ## R616 • Product 256 — Frozen finfish (checkpoint 259), FULL CATALOGUE AUDIT COMPLETED
 
