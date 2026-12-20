@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R581 · 20 December 2026 (Product 221 Fermented Meat Products - Comminuted full catalogue audit)
+R582 · 20 December 2026 (Product 222 Fermented Meat Products - Whole pieces or cuts full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R581.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R582.html.gz and open the HTML.
 
-Current status: use PMSV-R581-Unique-Product-Tracker.csv and PMSV-R581-Audit-Full.csv; Product 221 (checkpoint 224) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test581.cjs for regression testing.
+Current status: use PMSV-R582-Unique-Product-Tracker.csv and PMSV-R582-Audit-Full.csv; Product 222 (checkpoint 225) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test582.cjs for regression testing.
 
-Live R581 status: 221/700 distinct audited products (31.57%), 224/703 completed checkpoints, 479 remaining. Next Product 222 Fermented Meat Products - Whole pieces or cuts (checkpoint 225). SKU remains NOT APPROVED/HOLD.
+Live R582 status: 222/700 distinct audited products (31.71%), 225/703 completed checkpoints, 478 remaining. Next Product 223 Fermented Milk (checkpoint 226). SKU remains NOT APPROVED/HOLD.
+
+## R582 • Product 222 — Fermented Meat Products - Whole pieces or cuts (checkpoint 225), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R582-Product-222-Fermented-Meat-Products-Whole-pieces-or-cuts-Audit.md.
 
 ## R581 • Product 221 — Fermented Meat Products - Comminuted (checkpoint 224), FULL CATALOGUE AUDIT COMPLETED
 
