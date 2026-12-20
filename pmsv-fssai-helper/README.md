@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R583 · 20 December 2026 (Product 223 Fermented Milk full catalogue audit)
+R584 · 20 December 2026 (Product 224 Fermented milk products based Indian Sweets full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R583.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R584.html.gz and open the HTML.
 
-Current status: use PMSV-R583-Unique-Product-Tracker.csv and PMSV-R583-Audit-Full.csv; Product 223 (checkpoint 226) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test583.cjs for regression testing.
+Current status: use PMSV-R584-Unique-Product-Tracker.csv and PMSV-R584-Audit-Full.csv; Product 224 (checkpoint 227) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test584.cjs for regression testing.
 
-Live R583 status: 223/700 distinct audited products (31.86%), 226/703 completed checkpoints, 477 remaining. Next Product 224 Fermented milk products based Indian Sweets (checkpoint 227). SKU remains NOT APPROVED/HOLD.
+Live R584 status: 224/700 distinct audited products (32.00%), 227/703 completed checkpoints, 476 remaining. Next Product 225 Fermented Soybean Curd (checkpoint 228). SKU remains NOT APPROVED/HOLD.
+
+## R584 • Product 224 — Fermented milk products based Indian Sweets (checkpoint 227), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 9 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R584-Product-224-Fermented-milk-products-based-Indian-Sweets-Audit.md.
 
 ## R583 • Product 223 — Fermented Milk (checkpoint 226), FULL CATALOGUE AUDIT COMPLETED
 
