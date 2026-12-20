@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R573 · 20 December 2026 (Product 213 Evaporated or Concentrated Milk full catalogue audit)
+R576 · 20 December 2026 (Product 216 Fat spread full catalogue audit)
 
 Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R576.html.gz and open the HTML.
 
-Current status: use PMSV-R573-Unique-Product-Tracker.csv and PMSV-R573-Audit-Full.csv; Product 213 (checkpoint 216) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test573.cjs for regression testing.
+Current status: use PMSV-R576-Unique-Product-Tracker.csv and PMSV-R576-Audit-Full.csv; Product 216 (checkpoint 219) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test576.cjs for regression testing.
 
-Live R573 status: 213/700 distinct audited products (30.43%), 216/703 completed checkpoints, 487 remaining. Next Product 214 Expeller Pressed Edible Groundnut Flour (checkpoint 217). SKU remains NOT APPROVED/HOLD.
+Live R576 status: 216/700 distinct audited products (30.86%), 219/703 completed checkpoints, 484 remaining. Next Product 217 Fennel (Saunf) (checkpoint 220). SKU remains NOT APPROVED/HOLD.
+
+## R576 • Product 216 — Fat spread (checkpoint 219), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 12 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R576-Product-216-Fat-spread-Audit.md.
 
 ## R573 • Product 213 — Evaporated or Concentrated Milk (checkpoint 216), FULL CATALOGUE AUDIT COMPLETED
 
