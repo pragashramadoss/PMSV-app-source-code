@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R607 · 20 December 2026 (Product 247 Fresh or Chilled Rabbit meat full catalogue audit)
+R608 · 20 December 2026 (Product 248 Frozen Beef full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R607.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R608.html.gz and open the HTML.
 
-Current status: use PMSV-R607-Unique-Product-Tracker.csv and PMSV-R607-Audit-Full.csv; Product 247 (checkpoint 250) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test607.cjs for regression testing.
+Current status: use PMSV-R608-Unique-Product-Tracker.csv and PMSV-R608-Audit-Full.csv; Product 248 (checkpoint 251) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test608.cjs for regression testing.
 
-Live R607 status: 247/700 distinct audited products (35.29%), 250/703 completed checkpoints, 453 remaining. Next Product 248 Frozen Beef (checkpoint 251). SKU remains NOT APPROVED/HOLD.
+Live R608 status: 248/700 distinct audited products (35.43%), 251/703 completed checkpoints, 452 remaining. Next Product 249 Frozen Cephalopods (checkpoint 252). SKU remains NOT APPROVED/HOLD.
+
+## R608 • Product 248 — Frozen Beef (checkpoint 251), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 12 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R608-Product-248-Frozen-Beef-Audit.md.
 
 ## R607 • Product 247 — Fresh or Chilled Rabbit meat (checkpoint 250), FULL CATALOGUE AUDIT COMPLETED
 
