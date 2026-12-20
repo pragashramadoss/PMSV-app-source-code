@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R582 · 20 December 2026 (Product 222 Fermented Meat Products - Whole pieces or cuts full catalogue audit)
+R583 · 20 December 2026 (Product 223 Fermented Milk full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R582.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R583.html.gz and open the HTML.
 
-Current status: use PMSV-R582-Unique-Product-Tracker.csv and PMSV-R582-Audit-Full.csv; Product 222 (checkpoint 225) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test582.cjs for regression testing.
+Current status: use PMSV-R583-Unique-Product-Tracker.csv and PMSV-R583-Audit-Full.csv; Product 223 (checkpoint 226) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test583.cjs for regression testing.
 
-Live R582 status: 222/700 distinct audited products (31.71%), 225/703 completed checkpoints, 478 remaining. Next Product 223 Fermented Milk (checkpoint 226). SKU remains NOT APPROVED/HOLD.
+Live R583 status: 223/700 distinct audited products (31.86%), 226/703 completed checkpoints, 477 remaining. Next Product 224 Fermented milk products based Indian Sweets (checkpoint 227). SKU remains NOT APPROVED/HOLD.
+
+## R583 • Product 223 — Fermented Milk (checkpoint 226), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 16 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R583-Product-223-Fermented-Milk-Audit.md.
 
 ## R582 • Product 222 — Fermented Meat Products - Whole pieces or cuts (checkpoint 225), FULL CATALOGUE AUDIT COMPLETED
 
