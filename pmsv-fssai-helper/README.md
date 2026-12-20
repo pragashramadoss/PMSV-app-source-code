@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R568 · 20 December 2026 (Product 208 Edible Common Salt full catalogue audit)
+R569 · 20 December 2026 (Product 209 Edible Dried Seeds obtained from Fruits full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R568.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R569.html.gz and open the HTML.
 
-Current status: use PMSV-R568-Unique-Product-Tracker.csv and PMSV-R568-Audit-Full.csv; Product 208 (checkpoint 211) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test568.cjs for regression testing.
+Current status: use PMSV-R569-Unique-Product-Tracker.csv and PMSV-R569-Audit-Full.csv; Product 209 (checkpoint 212) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test569.cjs for regression testing.
 
-Live R568 status: 208/700 distinct audited products (29.71%), 211/703 completed checkpoints, 492 remaining. Next Product 209 Edible Dried Seeds obtained from Fruits (checkpoint 212). SKU remains NOT APPROVED/HOLD.
+Live R569 status: 209/700 distinct audited products (29.86%), 212/703 completed checkpoints, 491 remaining. Next Product 210 Edible Dried Seeds obtained from Vegetables (checkpoint 213). SKU remains NOT APPROVED/HOLD.
+
+## R569 • Product 209 — Edible Dried Seeds obtained from Fruits (checkpoint 212), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R569-Product-209-Edible-Dried-Seeds-obtained-from-Fruits-Audit.md.
 
 ## R568 • Product 208 — Edible Common Salt (checkpoint 211), FULL CATALOGUE AUDIT COMPLETED
 
