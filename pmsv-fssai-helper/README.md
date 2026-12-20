@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R579 · 20 December 2026 (Product 219 Fenugreek (Methi) full catalogue audit)
+R580 · 20 December 2026 (Product 220 Fermented Fungi full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R579.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R580.html.gz and open the HTML.
 
-Current status: use PMSV-R579-Unique-Product-Tracker.csv and PMSV-R579-Audit-Full.csv; Product 219 (checkpoint 222) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test579.cjs for regression testing.
+Current status: use PMSV-R580-Unique-Product-Tracker.csv and PMSV-R580-Audit-Full.csv; Product 220 (checkpoint 223) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test580.cjs for regression testing.
 
-Live R579 status: 219/700 distinct audited products (31.29%), 222/703 completed checkpoints, 481 remaining. Next Product 220 Fermented Fungi (checkpoint 223). SKU remains NOT APPROVED/HOLD.
+Live R580 status: 220/700 distinct audited products (31.43%), 223/703 completed checkpoints, 480 remaining. Next Product 221 Fermented Meat Products - Comminuted (checkpoint 224). SKU remains NOT APPROVED/HOLD.
+
+## R580 • Product 220 — Fermented Fungi (checkpoint 223), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 13 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R580-Product-220-Fermented-Fungi-Audit.md.
 
 ## R579 • Product 219 — Fenugreek (Methi) (checkpoint 222), FULL CATALOGUE AUDIT COMPLETED
 
