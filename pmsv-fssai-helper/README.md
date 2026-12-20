@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R571 · 20 December 2026 (Product 211 Edible Fish Powder full catalogue audit)
+R572 · 20 December 2026 (Product 212 Emmental or Emmentaler cheese full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R571.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R572.html.gz and open the HTML.
 
-Current status: use PMSV-R571-Unique-Product-Tracker.csv and PMSV-R571-Audit-Full.csv; Product 211 (checkpoint 214) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test571.cjs for regression testing.
+Current status: use PMSV-R572-Unique-Product-Tracker.csv and PMSV-R572-Audit-Full.csv; Product 212 (checkpoint 215) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test572.cjs for regression testing.
 
-Live R571 status: 211/700 distinct audited products (30.14%), 214/703 completed checkpoints, 489 remaining. Next Product 212 Emmental or Emmentaler cheese (checkpoint 215). SKU remains NOT APPROVED/HOLD.
+Live R572 status: 212/700 distinct audited products (30.29%), 215/703 completed checkpoints, 488 remaining. Next Product 213 Evaporated or Concentrated Milk (checkpoint 216). SKU remains NOT APPROVED/HOLD.
+
+## R572 • Product 212 — Emmental or Emmentaler cheese (checkpoint 215), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R572-Product-212-Emmental-or-Emmentaler-cheese-Audit.md.
 
 ## R571 • Product 211 — Edible Fish Powder (checkpoint 214), FULL CATALOGUE AUDIT COMPLETED
 
