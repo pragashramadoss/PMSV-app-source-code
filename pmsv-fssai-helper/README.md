@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R594 · 20 December 2026 (Product 234 Follow-up Formula full catalogue audit)
+R595 · 20 December 2026 (Product 235 Food for Infants based on traditional food ingredients full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R594.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R595.html.gz and open the HTML.
 
-Current status: use PMSV-R594-Unique-Product-Tracker.csv and PMSV-R594-Audit-Full.csv; Product 234 (checkpoint 237) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test594.cjs for regression testing.
+Current status: use PMSV-R595-Unique-Product-Tracker.csv and PMSV-R595-Audit-Full.csv; Product 235 (checkpoint 238) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test595.cjs for regression testing.
 
-Live R594 status: 234/700 distinct audited products (33.43%), 237/703 completed checkpoints, 466 remaining. Next Product 235 Food for Infants based on traditional food ingredients (checkpoint 238). SKU remains NOT APPROVED/HOLD.
+Live R595 status: 235/700 distinct audited products (33.57%), 238/703 completed checkpoints, 465 remaining. Next Product 236 Food for special medical purpose intended for infants (checkpoint 239). SKU remains NOT APPROVED/HOLD.
+
+## R595 • Product 235 — Food for Infants based on traditional food ingredients (checkpoint 238), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 18 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R595-Product-235-Food-for-Infants-based-on-traditional-food-ingredients-Audit.md.
 
 ## R594 • Product 234 — Follow-up Formula (checkpoint 237), FULL CATALOGUE AUDIT COMPLETED
 
