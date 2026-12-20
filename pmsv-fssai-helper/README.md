@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R605 · 20 December 2026 (Product 245 Fresh or Chilled Pork or Pig Meat full catalogue audit)
+R606 · 20 December 2026 (Product 246 Fresh or Chilled Poultry Meat full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R605.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R606.html.gz and open the HTML.
 
-Current status: use PMSV-R605-Unique-Product-Tracker.csv and PMSV-R605-Audit-Full.csv; Product 245 (checkpoint 248) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test605.cjs for regression testing.
+Current status: use PMSV-R606-Unique-Product-Tracker.csv and PMSV-R606-Audit-Full.csv; Product 246 (checkpoint 249) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test606.cjs for regression testing.
 
-Live R605 status: 245/700 distinct audited products (35.00%), 248/703 completed checkpoints, 455 remaining. Next Product 246 Fresh or Chilled Poultry Meat (checkpoint 249). SKU remains NOT APPROVED/HOLD.
+Live R606 status: 246/700 distinct audited products (35.14%), 249/703 completed checkpoints, 454 remaining. Next Product 247 Fresh or Chilled Rabbit meat (checkpoint 250). SKU remains NOT APPROVED/HOLD.
+
+## R606 • Product 246 — Fresh or Chilled Poultry Meat (checkpoint 249), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 11 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R606-Product-246-Fresh-or-Chilled-Poultry-Meat-Audit.md.
 
 ## R605 • Product 245 — Fresh or Chilled Pork or Pig Meat (checkpoint 248), FULL CATALOGUE AUDIT COMPLETED
 
