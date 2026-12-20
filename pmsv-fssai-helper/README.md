@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R591 · 20 December 2026 (Product 231 Fish Sauce full catalogue audit)
+R592 · 20 December 2026 (Product 232 Flavoured fermented milk full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R591.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R592.html.gz and open the HTML.
 
-Current status: use PMSV-R591-Unique-Product-Tracker.csv and PMSV-R591-Audit-Full.csv; Product 231 (checkpoint 234) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test591.cjs for regression testing.
+Current status: use PMSV-R592-Unique-Product-Tracker.csv and PMSV-R592-Audit-Full.csv; Product 232 (checkpoint 235) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test592.cjs for regression testing.
 
-Live R591 status: 231/700 distinct audited products (33.00%), 234/703 completed checkpoints, 469 remaining. Next Product 232 Flavoured fermented milk (checkpoint 235). SKU remains NOT APPROVED/HOLD.
+Live R592 status: 232/700 distinct audited products (33.14%), 235/703 completed checkpoints, 468 remaining. Next Product 233 Flavoured Milk (checkpoint 236). SKU remains NOT APPROVED/HOLD.
+
+## R592 • Product 232 — Flavoured fermented milk (checkpoint 235), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 16 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R592-Product-232-Flavoured-fermented-milk-Audit.md.
 
 ## R591 • Product 231 — Fish Sauce (checkpoint 234), FULL CATALOGUE AUDIT COMPLETED
 
