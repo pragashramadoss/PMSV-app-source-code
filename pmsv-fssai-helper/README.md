@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R628 · 21 December 2026 (Product 268 Fruit and Vegetables based Sweets full catalogue audit)
+R629 · 21 December 2026 (Product 269 Fruit Bar/Toffee full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R628.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R629.html.gz and open the HTML.
 
-Current status: use PMSV-R628-Unique-Product-Tracker.csv and PMSV-R628-Audit-Full.csv; Product 268 (checkpoint 271) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test628.cjs for regression testing.
+Current status: use PMSV-R629-Unique-Product-Tracker.csv and PMSV-R629-Audit-Full.csv; Product 269 (checkpoint 272) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test629.cjs for regression testing.
 
-Live R628 status: 268/700 distinct audited products (38.29%), 271/703 completed checkpoints, 432 remaining. Next Product 269 Fruit Bar/Toffee (checkpoint 272). SKU remains NOT APPROVED/HOLD.
+Live R629 status: 269/700 distinct audited products (38.43%), 272/703 completed checkpoints, 431 remaining. Next Product 270 Fruit Based Beverage Mix/Powdered Fruit Based Beverage (checkpoint 273). SKU remains NOT APPROVED/HOLD.
+
+## R629 • Product 269 — Fruit Bar/Toffee (checkpoint 272), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 11 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R629-Product-269-Fruit-Bar-Toffee-Audit.md.
 
 ## R628 • Product 268 — Fruit and Vegetables based Sweets (checkpoint 271), FULL CATALOGUE AUDIT COMPLETED
 
