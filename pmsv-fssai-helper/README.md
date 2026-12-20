@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R577 · 20 December 2026 (Product 217 Fennel (Saunf) full catalogue audit)
+R578 · 20 December 2026 (Product 218 Fenny or Feni full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R577.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R578.html.gz and open the HTML.
 
-Current status: use PMSV-R577-Unique-Product-Tracker.csv and PMSV-R577-Audit-Full.csv; Product 217 (checkpoint 220) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test577.cjs for regression testing.
+Current status: use PMSV-R578-Unique-Product-Tracker.csv and PMSV-R578-Audit-Full.csv; Product 218 (checkpoint 221) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test578.cjs for regression testing.
 
-Live R577 status: 217/700 distinct audited products (31.00%), 220/703 completed checkpoints, 483 remaining. Next Product 218 Fenny or Feni (checkpoint 221). SKU remains NOT APPROVED/HOLD.
+Live R578 status: 218/700 distinct audited products (31.14%), 221/703 completed checkpoints, 482 remaining. Next Product 219 Fenugreek (Methi) (checkpoint 222). SKU remains NOT APPROVED/HOLD.
+
+## R578 • Product 218 — Fenny or Feni (checkpoint 221), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 19 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R578-Product-218-Fenny-or-Feni-Audit.md.
 
 ## R577 • Product 217 — Fennel (Saunf) (checkpoint 220), FULL CATALOGUE AUDIT COMPLETED
 
