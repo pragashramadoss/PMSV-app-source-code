@@ -1,27 +1,19 @@
 # PMSV FSSAI Product Helper
-R624 · 21 December 2026 (Product 264 Frozen shrimp full catalogue audit)
+R625 · 21 December 2026 (Product 265 Frozen squid and parts of squid full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R624.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R625.html.gz and open the HTML.
 
-Current status: use PMSV-R624-Unique-Product-Tracker.csv and PMSV-R624-Audit-Full.csv; Product 264 (checkpoint 267) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test624.cjs for regression testing.
+Current status: use PMSV-R625-Unique-Product-Tracker.csv and PMSV-R625-Audit-Full.csv; Product 265 (checkpoint 268) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test625.cjs for regression testing.
 
-Live R624 status: 264/700 distinct audited products (37.71%), 267/703 completed checkpoints, 436 remaining. Next Product 265 Frozen squid and parts of squid (checkpoint 268). SKU remains NOT APPROVED/HOLD.
+Live R625 status: 265/700 distinct audited products (37.86%), 268/703 completed checkpoints, 435 remaining. Next Product 266 Frozen Vegetables (checkpoint 269). SKU remains NOT APPROVED/HOLD.
 
-## R624 • Product 264 — Frozen shrimp (checkpoint 267), FULL CATALOGUE AUDIT COMPLETED
+## R625 • Product 265 — Frozen squid and parts of squid (checkpoint 268), FULL CATALOGUE AUDIT COMPLETED
 
-6 gap controls and 9 primary numerical/plan comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R624-Product-264-Frozen-shrimp-Audit.md.
+6 gap controls and 6 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R625-Product-265-Frozen-squid-and-parts-of-squid-Audit.md.
 
-## R623 • Product 263 — Frozen Rabbit meat (checkpoint 266), FULL CATALOGUE AUDIT COMPLETED
+## R624 — Product 264 Frozen shrimp
 
-6 gap controls and 10 primary numerical/plan comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R623-Product-263-Frozen-Rabbit-meat-Audit.md.
-
-## R622 • Product 262 — Frozen Poultry Meat (checkpoint 265), FULL CATALOGUE AUDIT COMPLETED
-
-6 gap controls and 10 primary numerical/plan comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R622-Product-262-Frozen-Poultry-Meat-Audit.md.
-
-## R621 — Product 261 Frozen Pork or Pig Meat
-
-- Full catalogue audit completed at checkpoint 264; SKU release remains HOLD / NOT APPROVED.
-- Progress: 261/700 unique products; 264/703 checkpoints; 439 open.
-- Source: https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%202_5_Meat%20and%20Meat%20products%281%29.pdf
-- Corrected gaps: 6; added limit comparisons: 10.
+- Full catalogue audit completed at checkpoint 267; SKU release remains HOLD / NOT APPROVED.
+- Progress: 264/700 unique products; 267/703 checkpoints; 436 open.
+- Source: https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_6_Fish_and_Fish_products.pdf#page=1
+- Corrected gaps: 6; added limit comparisons: 9.
