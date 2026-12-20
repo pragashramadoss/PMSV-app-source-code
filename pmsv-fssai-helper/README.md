@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R593 · 20 December 2026 (Product 233 Flavoured Milk full catalogue audit)
+R594 · 20 December 2026 (Product 234 Follow-up Formula full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R593.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R594.html.gz and open the HTML.
 
-Current status: use PMSV-R593-Unique-Product-Tracker.csv and PMSV-R593-Audit-Full.csv; Product 233 (checkpoint 236) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test593.cjs for regression testing.
+Current status: use PMSV-R594-Unique-Product-Tracker.csv and PMSV-R594-Audit-Full.csv; Product 234 (checkpoint 237) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test594.cjs for regression testing.
 
-Live R593 status: 233/700 distinct audited products (33.29%), 236/703 completed checkpoints, 467 remaining. Next Product 234 Follow-up Formula (checkpoint 237). SKU remains NOT APPROVED/HOLD.
+Live R594 status: 234/700 distinct audited products (33.43%), 237/703 completed checkpoints, 466 remaining. Next Product 235 Food for Infants based on traditional food ingredients (checkpoint 238). SKU remains NOT APPROVED/HOLD.
+
+## R594 • Product 234 — Follow-up Formula (checkpoint 237), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 54 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R594-Product-234-Follow-up-Formula-Audit.md.
 
 ## R593 • Product 233 — Flavoured Milk (checkpoint 236), FULL CATALOGUE AUDIT COMPLETED
 
