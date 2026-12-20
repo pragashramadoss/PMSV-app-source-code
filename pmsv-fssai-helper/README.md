@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R580 · 20 December 2026 (Product 220 Fermented Fungi full catalogue audit)
+R581 · 20 December 2026 (Product 221 Fermented Meat Products - Comminuted full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R580.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R581.html.gz and open the HTML.
 
-Current status: use PMSV-R580-Unique-Product-Tracker.csv and PMSV-R580-Audit-Full.csv; Product 220 (checkpoint 223) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test580.cjs for regression testing.
+Current status: use PMSV-R581-Unique-Product-Tracker.csv and PMSV-R581-Audit-Full.csv; Product 221 (checkpoint 224) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test581.cjs for regression testing.
 
-Live R580 status: 220/700 distinct audited products (31.43%), 223/703 completed checkpoints, 480 remaining. Next Product 221 Fermented Meat Products - Comminuted (checkpoint 224). SKU remains NOT APPROVED/HOLD.
+Live R581 status: 221/700 distinct audited products (31.57%), 224/703 completed checkpoints, 479 remaining. Next Product 222 Fermented Meat Products - Whole pieces or cuts (checkpoint 225). SKU remains NOT APPROVED/HOLD.
+
+## R581 • Product 221 — Fermented Meat Products - Comminuted (checkpoint 224), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R581-Product-221-Fermented-Meat-Products-Comminuted-Audit.md.
 
 ## R580 • Product 220 — Fermented Fungi (checkpoint 223), FULL CATALOGUE AUDIT COMPLETED
 
