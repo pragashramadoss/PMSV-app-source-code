@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R569 · 20 December 2026 (Product 209 Edible Dried Seeds obtained from Fruits full catalogue audit)
+R570 · 20 December 2026 (Product 210 Edible Dried Seeds obtained from Vegetables full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R569.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R570.html.gz and open the HTML.
 
-Current status: use PMSV-R569-Unique-Product-Tracker.csv and PMSV-R569-Audit-Full.csv; Product 209 (checkpoint 212) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test569.cjs for regression testing.
+Current status: use PMSV-R570-Unique-Product-Tracker.csv and PMSV-R570-Audit-Full.csv; Product 210 (checkpoint 213) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test570.cjs for regression testing.
 
-Live R569 status: 209/700 distinct audited products (29.86%), 212/703 completed checkpoints, 491 remaining. Next Product 210 Edible Dried Seeds obtained from Vegetables (checkpoint 213). SKU remains NOT APPROVED/HOLD.
+Live R570 status: 210/700 distinct audited products (30.00%), 213/703 completed checkpoints, 490 remaining. Next Product 211 Edible Fish Powder (checkpoint 214). SKU remains NOT APPROVED/HOLD.
+
+## R570 • Product 210 — Edible Dried Seeds obtained from Vegetables (checkpoint 213), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R570-Product-210-Edible-Dried-Seeds-obtained-from-Vegetables-Audit.md.
 
 ## R569 • Product 209 — Edible Dried Seeds obtained from Fruits (checkpoint 212), FULL CATALOGUE AUDIT COMPLETED
 
