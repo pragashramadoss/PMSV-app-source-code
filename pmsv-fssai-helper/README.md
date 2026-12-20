@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R611 · 20 December 2026 (Product 251 Frozen Clam meat full catalogue audit)
+R612 · 20 December 2026 (Product 252 Frozen Curried Vegetables/Ready-to-Eat Vegetables full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R611.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R612.html.gz and open the HTML.
 
-Current status: use PMSV-R611-Unique-Product-Tracker.csv and PMSV-R611-Audit-Full.csv; Product 251 (checkpoint 254) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test611.cjs for regression testing.
+Current status: use PMSV-R612-Unique-Product-Tracker.csv and PMSV-R612-Audit-Full.csv; Product 252 (checkpoint 255) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test612.cjs for regression testing.
 
-Live R611 status: 251/700 distinct audited products (35.86%), 254/703 completed checkpoints, 449 remaining. Next Product 252 Frozen Curried Vegetables/Ready-to-Eat Vegetables (checkpoint 255). SKU remains NOT APPROVED/HOLD.
+Live R612 status: 252/700 distinct audited products (36.00%), 255/703 completed checkpoints, 448 remaining. Next Product 253 Frozen Desserts or Confections with Added Vegetable Oil/ Fat or Vegetable Protein, or both (checkpoint 256). SKU remains NOT APPROVED/HOLD.
+
+## R612 • Product 252 — Frozen Curried Vegetables/Ready-to-Eat Vegetables (checkpoint 255), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 23 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R612-Product-252-Frozen-Curried-Vegetables-Ready-to-Eat-Vegetables-Audit.md.
 
 ## R611 • Product 251 — Frozen Clam meat (checkpoint 254), FULL CATALOGUE AUDIT COMPLETED
 
