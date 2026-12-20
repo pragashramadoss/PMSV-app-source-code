@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R586 · 20 December 2026 (Product 226 Fermented Soybean Curd (made with S. thermophillus + L. bulgaricus) full catalogue audit)
+R587 · 20 December 2026 (Product 227 Fermented Soybean Paste full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R586.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R587.html.gz and open the HTML.
 
-Current status: use PMSV-R586-Unique-Product-Tracker.csv and PMSV-R586-Audit-Full.csv; Product 226 (checkpoint 229) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test586.cjs for regression testing.
+Current status: use PMSV-R587-Unique-Product-Tracker.csv and PMSV-R587-Audit-Full.csv; Product 227 (checkpoint 230) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test587.cjs for regression testing.
 
-Live R586 status: 226/700 distinct audited products (32.29%), 229/703 completed checkpoints, 474 remaining. Next Product 227 Fermented Soybean Paste (checkpoint 230). SKU remains NOT APPROVED/HOLD.
+Live R587 status: 227/700 distinct audited products (32.43%), 230/703 completed checkpoints, 473 remaining. Next Product 228 Fermented/cultured/sour cream (checkpoint 231). SKU remains NOT APPROVED/HOLD.
+
+## R587 • Product 227 — Fermented Soybean Paste (checkpoint 230), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 7 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R587-Product-227-Fermented-Soybean-Paste-Audit.md.
 
 ## R586 • Product 226 — Fermented Soybean Curd (made with S. thermophillus + L. bulgaricus) (checkpoint 229), FULL CATALOGUE AUDIT COMPLETED
 
