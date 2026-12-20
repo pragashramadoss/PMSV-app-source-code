@@ -1,7 +1,7 @@
 # PMSV FSSAI Product Helper
 R573 · 20 December 2026 (Product 213 Evaporated or Concentrated Milk full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R574.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R575.html.gz and open the HTML.
 
 Current status: use PMSV-R573-Unique-Product-Tracker.csv and PMSV-R573-Audit-Full.csv; Product 213 (checkpoint 216) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history preserved. Run node test573.cjs for regression testing.
 
@@ -860,3 +860,10 @@ Current 25 May 2026 revised dairy manual recovered via both major FSSAI paths; 0
 - Progress: 214/700 unique products; 217/703 checkpoints; 486 open.
 - Source: https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_4_Cereals%20and%20Cereal%20products%281%29.pdf#page=58
 - Corrected gaps: 6; added limit comparisons: 9.
+
+## R575 — Product 215 Extra Hard Grating Cheese
+
+- Full catalogue audit completed at checkpoint 218; SKU release remains HOLD / NOT APPROVED.
+- Progress: 215/700 unique products; 218/703 checkpoints; 485 open.
+- Source: https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_1_Dairy_products_and_analogues.pdf#page=60
+- Corrected gaps: 6; added limit comparisons: 8.
