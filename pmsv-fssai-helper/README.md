@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R589 · 20 December 2026 (Product 229 Fish Oil full catalogue audit)
+R590 · 20 December 2026 (Product 230 Fish pickles full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R589.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R590.html.gz and open the HTML.
 
-Current status: use PMSV-R589-Unique-Product-Tracker.csv and PMSV-R589-Audit-Full.csv; Product 229 (checkpoint 232) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test589.cjs for regression testing.
+Current status: use PMSV-R590-Unique-Product-Tracker.csv and PMSV-R590-Audit-Full.csv; Product 230 (checkpoint 233) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test590.cjs for regression testing.
 
-Live R589 status: 229/700 distinct audited products (32.71%), 232/703 completed checkpoints, 471 remaining. Next Product 230 Fish pickles (checkpoint 233). SKU remains NOT APPROVED/HOLD.
+Live R590 status: 230/700 distinct audited products (32.86%), 233/703 completed checkpoints, 470 remaining. Next Product 231 Fish Sauce (checkpoint 234). SKU remains NOT APPROVED/HOLD.
+
+## R590 • Product 230 — Fish pickles (checkpoint 233), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 9 primary numerical/permission comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R590-Product-230-Fish-pickles-Audit.md.
 
 ## R589 • Product 229 — Fish Oil (checkpoint 232), FULL CATALOGUE AUDIT COMPLETED
 
