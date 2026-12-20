@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R620 · 20 December 2026 (Product 260 Frozen Mutton or Sheep Meat full catalogue audit)
+R621 · 20 December 2026 (Product 261 Frozen Pork or Pig Meat full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R620.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R621.html.gz and open the HTML.
 
-Current status: use PMSV-R620-Unique-Product-Tracker.csv and PMSV-R620-Audit-Full.csv; Product 260 (checkpoint 263) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test620.cjs for regression testing.
+Current status: use PMSV-R621-Unique-Product-Tracker.csv and PMSV-R621-Audit-Full.csv; Product 261 (checkpoint 264) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test621.cjs for regression testing.
 
-Live R620 status: 260/700 distinct audited products (37.14%), 263/703 completed checkpoints, 440 remaining. Next Product 261 Frozen Pork or Pig Meat (checkpoint 264). SKU remains NOT APPROVED/HOLD.
+Live R621 status: 261/700 distinct audited products (37.29%), 264/703 completed checkpoints, 439 remaining. Next Product 262 Frozen Poultry Meat (checkpoint 265). SKU remains NOT APPROVED/HOLD.
+
+## R621 • Product 261 — Frozen Pork or Pig Meat (checkpoint 264), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 10 primary numerical/plan comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R621-Product-261-Frozen-Pork-or-Pig-Meat-Audit.md.
 
 ## R620 • Product 260 — Frozen Mutton or Sheep Meat (checkpoint 263), FULL CATALOGUE AUDIT COMPLETED
 
