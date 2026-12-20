@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R635 · 21 December 2026 (Product 275 Fruit Syrup/ Fruit Sharbats full catalogue audit)
+R636 · 21 December 2026 (Product 276 Fruit Wine(other than grape wine) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R635.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R636.html.gz and open the HTML.
 
-Current status: use PMSV-R635-Unique-Product-Tracker.csv and PMSV-R635-Audit-Full.csv; Product 275 (checkpoint 278) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test635.cjs for regression testing.
+Current status: use PMSV-R636-Unique-Product-Tracker.csv and PMSV-R636-Audit-Full.csv; Product 276 (checkpoint 279) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test636.cjs for regression testing.
 
-Live R635 status: 275/700 distinct audited products (39.29%), 278/703 completed checkpoints, 425 remaining. Next Product 276 Fruit Wine(other than grape wine) (checkpoint 279). SKU remains NOT APPROVED/HOLD.
+Live R636 status: 276/700 distinct audited products (39.43%), 279/703 completed checkpoints, 424 remaining. Next Product 277 Fruit/Vegetable, Cereal Flakes (checkpoint 280). SKU remains NOT APPROVED/HOLD.
+
+## R636 • Product 276 — Fruit Wine(other than grape wine) (checkpoint 279), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 16 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R636-Product-276-Fruit-Wine-other-than-grape-wine-Audit.md.
 
 ## R635 • Product 275 — Fruit Syrup/ Fruit Sharbats (checkpoint 278), FULL CATALOGUE AUDIT COMPLETED
 
