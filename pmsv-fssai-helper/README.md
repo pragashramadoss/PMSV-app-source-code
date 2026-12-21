@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R690 · 22 December 2026 (Product 330 Liqueur or cordial or apertifs full catalogue audit)
+R691 · 22 December 2026 (Product 331 Liquid Egg Products full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R690.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R691.html.gz and open the HTML.
 
-Current status: use PMSV-R690-Unique-Product-Tracker.csv and PMSV-R690-Audit-Full.csv; Product 330 (checkpoint 333) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test690.cjs for regression testing.
+Current status: use PMSV-R691-Unique-Product-Tracker.csv and PMSV-R691-Audit-Full.csv; Product 331 (checkpoint 334) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test691.cjs for regression testing.
 
-Live R690 status: 330/700 distinct audited products (47.14%), 333/703 completed checkpoints, 370 remaining. Next Product 331 Liquid Egg Products (checkpoint 334). SKU remains NOT APPROVED/HOLD.
+Live R691 status: 331/700 distinct audited products (47.29%), 334/703 completed checkpoints, 369 remaining. Next Product 332 Live and Raw Bivalve Molluscs (checkpoint 335). SKU remains NOT APPROVED/HOLD.
+
+## R691 • Product 331 — Liquid Egg Products (internal checkpoint 334), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 49 primary comparisons added. FSSR 2.5.3(4) species/process, three composition routes, cold-chain, extraneous/acid indices, current Appendix A permissions, separate Table 8A process-hygiene and Table 8B food-safety plans, current egg residue evidence, nutrition/label/pack controls and SKU HOLD are documented in PMSV-R691-Product-331-Liquid-Egg-Products-Audit.md.
 
 ## R690 • Product 330 — Liqueur or cordial or apertifs (internal checkpoint 333), FULL CATALOGUE AUDIT COMPLETED
 
