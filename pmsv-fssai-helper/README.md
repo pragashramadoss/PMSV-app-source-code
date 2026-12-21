@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R661 · 21 December 2026 (Product 301 Golden Syrup full catalogue audit)
+R662 · 21 December 2026 (Product 302 Gouda Cheese full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R661.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R662.html.gz and open the HTML.
 
-Current status: use PMSV-R661-Unique-Product-Tracker.csv and PMSV-R661-Audit-Full.csv; Product 301 (checkpoint 304) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test661.cjs for regression testing.
+Current status: use PMSV-R662-Unique-Product-Tracker.csv and PMSV-R662-Audit-Full.csv; Product 302 (checkpoint 305) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test662.cjs for regression testing.
 
-Live R661 status: 301/700 distinct audited products (43.00%), 304/703 completed checkpoints, 399 remaining. Next Product 302 Gouda Cheese (checkpoint 305). SKU remains NOT APPROVED/HOLD.
+Live R662 status: 302/700 distinct audited products (43.14%), 305/703 completed checkpoints, 398 remaining. Next Product 303 Green Tea (checkpoint 306). SKU remains NOT APPROVED/HOLD.
+
+## R662 • Product 302 — Gouda Cheese (checkpoint 305), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R662-Product-302-Gouda-Cheese-Audit.md.
 
 ## R661 • Product 301 — Golden Syrup (checkpoint 304), FULL CATALOGUE AUDIT COMPLETED
 
