@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R644 · 21 December 2026 (Product 284 Garlic (Lahsun) full catalogue audit)
+R645 · 21 December 2026 (Product 285 Gelatin full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R644.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R645.html.gz and open the HTML.
 
-Current status: use PMSV-R644-Unique-Product-Tracker.csv and PMSV-R644-Audit-Full.csv; Product 284 (checkpoint 287) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test644.cjs for regression testing.
+Current status: use PMSV-R645-Unique-Product-Tracker.csv and PMSV-R645-Audit-Full.csv; Product 285 (checkpoint 288) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test645.cjs for regression testing.
 
-Live R644 status: 284/700 distinct audited products (40.57%), 287/703 completed checkpoints, 416 remaining. Next Product 285 Gelatin (checkpoint 288). SKU remains NOT APPROVED/HOLD.
+Live R645 status: 285/700 distinct audited products (40.71%), 288/703 completed checkpoints, 415 remaining. Next Product 286 Gelatin from Fish Processing Waste (checkpoint 289). SKU remains NOT APPROVED/HOLD.
+
+## R645 • Product 285 — Gelatin (checkpoint 288), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R645-Product-285-Gelatin-Audit.md.
 
 ## R644 • Product 284 — Garlic (Lahsun) (checkpoint 287), FULL CATALOGUE AUDIT COMPLETED
 
