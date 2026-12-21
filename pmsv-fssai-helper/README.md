@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R671 · 21 December 2026 (Product 311 Honey full catalogue audit)
+R672 · 21 December 2026 (Product 312 Honey wine or Mead full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R671.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R672.html.gz and open the HTML.
 
-Current status: use PMSV-R671-Unique-Product-Tracker.csv and PMSV-R671-Audit-Full.csv; Product 311 (checkpoint 314) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test671.cjs for regression testing.
+Current status: use PMSV-R672-Unique-Product-Tracker.csv and PMSV-R672-Audit-Full.csv; Product 312 (checkpoint 315) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test672.cjs for regression testing.
 
-Live R671 status: 311/700 distinct audited products (44.43%), 314/703 completed checkpoints, 389 remaining. Next Product 312 Honey wine or Mead (checkpoint 315). SKU remains NOT APPROVED/HOLD.
+Live R672 status: 312/700 distinct audited products (44.57%), 315/703 completed checkpoints, 388 remaining. Next Product 313 Hypoallergenic infant milk substitutes (checkpoint 316). SKU remains NOT APPROVED/HOLD.
+
+## R672 • Product 312 — Honey wine or Mead (checkpoint 315), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 14 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R672-Product-312-Honey-wine-or-Mead-Audit.md.
 
 ## R671 • Product 311 — Honey (checkpoint 314), FULL CATALOGUE AUDIT COMPLETED
 
