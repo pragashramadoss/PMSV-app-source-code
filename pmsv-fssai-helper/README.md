@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R640 · 21 December 2026 (Product 280 Full Cream Milk full catalogue audit)
+R641 · 21 December 2026 (Product 281 Fungi extract and Fungi Concentrate full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R640.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R641.html.gz and open the HTML.
 
-Current status: use PMSV-R640-Unique-Product-Tracker.csv and PMSV-R640-Audit-Full.csv; Product 280 (checkpoint 283) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test640.cjs for regression testing.
+Current status: use PMSV-R641-Unique-Product-Tracker.csv and PMSV-R641-Audit-Full.csv; Product 281 (checkpoint 284) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test641.cjs for regression testing.
 
-Live R640 status: 280/700 distinct audited products (40.00%), 283/703 completed checkpoints, 420 remaining. Next Product 281 Fungi extract and Fungi Concentrate (checkpoint 284). SKU remains NOT APPROVED/HOLD.
+Live R641 status: 281/700 distinct audited products (40.14%), 284/703 completed checkpoints, 419 remaining. Next Product 282 Fungi Grits and Fungi Powder (checkpoint 285). SKU remains NOT APPROVED/HOLD.
+
+## R641 • Product 281 — Fungi extract and Fungi Concentrate (checkpoint 284), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 6 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R641-Product-281-Fungi-extract-and-Fungi-Concentrate-Audit.md.
 
 ## R640 • Product 280 — Full Cream Milk (checkpoint 283), FULL CATALOGUE AUDIT COMPLETED
 
