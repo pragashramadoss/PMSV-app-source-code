@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R684 · 21 December 2026 (Product 324 Jowar Flour (Sorghum Flour) full catalogue audit)
+R685 · 21 December 2026 (Product 325 Kangra Tea full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R684.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R685.html.gz and open the HTML.
 
-Current status: use PMSV-R684-Unique-Product-Tracker.csv and PMSV-R684-Audit-Full.csv; Product 324 (checkpoint 327) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test684.cjs for regression testing.
+Current status: use PMSV-R685-Unique-Product-Tracker.csv and PMSV-R685-Audit-Full.csv; Product 325 (checkpoint 328) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test685.cjs for regression testing.
 
-Live R684 status: 324/700 distinct audited products (46.29%), 327/703 completed checkpoints, 376 remaining. Next Product 325 Kangra Tea (checkpoint 328). SKU remains NOT APPROVED/HOLD.
+Live R685 status: 325/700 distinct audited products (46.43%), 328/703 completed checkpoints, 375 remaining. Next Product 326 Khandsari Sugar (checkpoint 329). SKU remains NOT APPROVED/HOLD.
+
+## R685 • Product 325 — Kangra Tea (checkpoint 328), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 10 primary rule/limit comparisons added. The current 125 mg/kg iron ceiling controls; the older method interpretation table is explicitly non-relaxing and actual laboratory reporting remains SKU HOLD. Dedicated identity, composition, flavour/additive, contaminant, microbiology, labelling and release-HOLD controls are documented in PMSV-R685-Product-325-Kangra-Tea-Audit.md.
 
 ## R684 • Product 324 — Jowar Flour (Sorghum Flour) (checkpoint 327), FULL CATALOGUE AUDIT COMPLETED
 
