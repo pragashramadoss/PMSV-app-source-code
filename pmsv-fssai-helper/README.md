@@ -1,26 +1,18 @@
 # PMSV FSSAI Product Helper
-R669 · 21 December 2026 (Product 309 Hemp seed flour full catalogue audit)
+R670 · 21 December 2026 (Product 310 Hemp seed oil full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R669.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R670.html.gz and open the HTML.
 
-Current status: use PMSV-R669-Unique-Product-Tracker.csv and PMSV-R669-Audit-Full.csv; Product 309 (checkpoint 312) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test669.cjs for regression testing.
+Current status: use PMSV-R670-Unique-Product-Tracker.csv and PMSV-R670-Audit-Full.csv; Product 310 (checkpoint 313) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test670.cjs for regression testing.
 
-Live R669 status: 309/700 distinct audited products (44.14%), 312/703 completed checkpoints, 391 remaining. Next Product 310 Hemp seed oil (checkpoint 313). SKU remains NOT APPROVED/HOLD.
+Live R670 status: 310/700 distinct audited products (44.29%), 313/703 completed checkpoints, 390 remaining. Next Product 311 Honey (checkpoint 314). SKU remains NOT APPROVED/HOLD.
 
-## R669 • Product 309 — Hemp seed flour (checkpoint 312), FULL CATALOGUE AUDIT COMPLETED
+## R670 • Product 310 — Hemp seed oil (checkpoint 313), FULL CATALOGUE AUDIT COMPLETED
 
-6 gap controls and 6 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R669-Product-309-Hemp-seed-flour-Audit.md.
+6 gap controls and 6 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R670-Product-310-Hemp-seed-oil-Audit.md.
+## R669 — Product 309 Hemp seed flour
 
-## R668 • Product 308 — Hemp seed (checkpoint 311), FULL CATALOGUE AUDIT COMPLETED
-
-6 gap controls and 8 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R668-Product-308-Hemp-seed-Audit.md.
-
-## R667 • Product 307 — Havarti Cheese (checkpoint 310), FULL CATALOGUE AUDIT COMPLETED
-
-6 gap controls and 12 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R667-Product-307-Havarti-Cheese-Audit.md.
-## R666 — Product 306 Harrisa (Red Hot Pepper Paste)
-
-- Full catalogue audit completed at checkpoint 309; SKU release remains HOLD / NOT APPROVED.
-- Progress: 306/700 unique products; 309/703 checkpoints; 394 open.
-- Source: https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%202_3_Fruit_Vegetable_products.pdf#page=90
-- Corrected gaps: 6; added limit comparisons: 17.
+- Full catalogue audit completed at checkpoint 312; SKU release remains HOLD / NOT APPROVED.
+- Progress: 309/700 unique products; 312/703 checkpoints; 391 open.
+- Source: https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/17_%20Chapter%202_16%20%28Hemp%20seeds%20and%20seed%20products%29.pdf#page=2
+- Corrected gaps: 6; added limit comparisons: 6.
