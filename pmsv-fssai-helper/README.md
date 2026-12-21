@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R647 · 21 December 2026 (Product 287 Gelling Agent or Thickener or Stabilizer Agar full catalogue audit)
+R648 · 21 December 2026 (Product 288 Gelling Agent or Thickener or Stabilizer Alginic Acid full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R647.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R648.html.gz and open the HTML.
 
-Current status: use PMSV-R647-Unique-Product-Tracker.csv and PMSV-R647-Audit-Full.csv; Product 287 (checkpoint 290) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test647.cjs for regression testing.
+Current status: use PMSV-R648-Unique-Product-Tracker.csv and PMSV-R648-Audit-Full.csv; Product 288 (checkpoint 291) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test648.cjs for regression testing.
 
-Live R647 status: 287/700 distinct audited products (41.00%), 290/703 completed checkpoints, 413 remaining. Next Product 288 Gelling Agent or Thickener or Stabilizer Alginic Acid (checkpoint 291). SKU remains NOT APPROVED/HOLD.
+Live R648 status: 288/700 distinct audited products (41.14%), 291/703 completed checkpoints, 412 remaining. Next Product 289 Gelling Agent or Thickener or Stabilizer Calcium Alginate (checkpoint 292). SKU remains NOT APPROVED/HOLD.
+
+## R648 • Product 288 — Gelling Agent or Thickener or Stabilizer Alginic Acid (checkpoint 291), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 9 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R648-Product-288-Gelling-Agent-or-Thickener-or-Stabilizer-Alginic-Acid-Audit.md.
 
 ## R647 • Product 287 — Gelling Agent or Thickener or Stabilizer Agar (checkpoint 290), FULL CATALOGUE AUDIT COMPLETED
 
