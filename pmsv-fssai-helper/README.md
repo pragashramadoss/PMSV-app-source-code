@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R683 · 21 December 2026 (Product 323 Jams, Fruit Jellies and Marmalades full catalogue audit)
+R684 · 21 December 2026 (Product 324 Jowar Flour (Sorghum Flour) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R683.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R684.html.gz and open the HTML.
 
-Current status: use PMSV-R683-Unique-Product-Tracker.csv and PMSV-R683-Audit-Full.csv; Product 323 (checkpoint 326) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test683.cjs for regression testing.
+Current status: use PMSV-R684-Unique-Product-Tracker.csv and PMSV-R684-Audit-Full.csv; Product 324 (checkpoint 327) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test684.cjs for regression testing.
 
-Live R683 status: 323/700 distinct audited products (46.14%), 326/703 completed checkpoints, 377 remaining. Next Product 324 Jowar Flour (Sorghum Flour) (checkpoint 327). SKU remains NOT APPROVED/HOLD.
+Live R684 status: 324/700 distinct audited products (46.29%), 327/703 completed checkpoints, 376 remaining. Next Product 325 Kangra Tea (checkpoint 328). SKU remains NOT APPROVED/HOLD.
+
+## R684 • Product 324 — Jowar Flour (Sorghum Flour) (checkpoint 327), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 7 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R684-Product-324-Jowar-Flour-Sorghum-Flour-Audit.md.
 
 ## R683 • Product 323 — Jams, Fruit Jellies and Marmalades (checkpoint 326), FULL CATALOGUE AUDIT COMPLETED
 
