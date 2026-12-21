@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R686 · 21 December 2026 (Product 326 Khandsari Sugar full catalogue audit)
+R687 · 22 December 2026 (Product 327 Khoa full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R686.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R687.html.gz and open the HTML.
 
-Current status: use PMSV-R686-Unique-Product-Tracker.csv and PMSV-R686-Audit-Full.csv; Product 326 (checkpoint 329) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test686.cjs for regression testing.
+Current status: use PMSV-R687-Unique-Product-Tracker.csv and PMSV-R687-Audit-Full.csv; Product 327 (checkpoint 330) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test687.cjs for regression testing.
 
-Live R686 status: 326/700 distinct audited products (46.57%), 329/703 completed checkpoints, 374 remaining. Next Product 327 Khoa (checkpoint 330). SKU remains NOT APPROVED/HOLD.
+Live R687 status: 327/700 distinct audited products (46.71%), 330/703 completed checkpoints, 373 remaining. Next Product 328 Khoa Based Sweets (checkpoint 331). SKU remains NOT APPROVED/HOLD.
+
+## R687 • Product 327 — Khoa (checkpoint 330), FULL CATALOGUE AUDIT COMPLETED
+
+7 gap controls and 26 primary rule/limit comparisons added. Current 27% fat-DM composition, extracted-fat ghee indices, exact FCS 1.3.1 additive routes, Appendix B row 14 sampling plans, effective 1 December 2026 CTR treatment, contaminant/residue, nutrition, cold-chain/packaging and label/release holds are documented in PMSV-R687-Product-327-Khoa-Audit.md.
 
 ## R686 • Product 326 — Khandsari Sugar (checkpoint 329), FULL CATALOGUE AUDIT COMPLETED
 
