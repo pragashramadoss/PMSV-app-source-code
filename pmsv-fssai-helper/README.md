@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R689 · 22 December 2026 (Product 329 Lactose free infant milk substitutes full catalogue audit)
+R690 · 22 December 2026 (Product 330 Liqueur or cordial or apertifs full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R689.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R690.html.gz and open the HTML.
 
-Current status: use PMSV-R689-Unique-Product-Tracker.csv and PMSV-R689-Audit-Full.csv; Product 329 (checkpoint 332) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test689.cjs for regression testing.
+Current status: use PMSV-R690-Unique-Product-Tracker.csv and PMSV-R690-Audit-Full.csv; Product 330 (checkpoint 333) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test690.cjs for regression testing.
 
-Live R689 status: 329/700 distinct audited products (47.00%), 332/703 completed checkpoints, 371 remaining. Next Product 330 Liqueur or cordial or apertifs (checkpoint 333). SKU remains NOT APPROVED/HOLD.
+Live R690 status: 330/700 distinct audited products (47.14%), 333/703 completed checkpoints, 370 remaining. Next Product 331 Liquid Egg Products (checkpoint 334). SKU remains NOT APPROVED/HOLD.
+
+## R690 • Product 330 — Liqueur or cordial or apertifs (internal checkpoint 333), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 60 primary comparisons added. Regulation 2.7 identity, alcoholic/non-alcoholic route collision, Table 1 column 10, declared-strength tolerances, manufacturer-only bulk exception, current Appendix A permissions versus draft Indigotine, direct and ingredient contaminants, microbiological non-transfer, alcohol-specific nutrition/label/warning/expiry/standard-drink controls and SKU HOLD are documented in PMSV-R690-Product-330-Liqueur-Cordial-Aperitif-Audit.md.
 
 ## R689 • Product 329 — Lactose free infant milk substitutes (checkpoint 332), FULL CATALOGUE AUDIT COMPLETED
 
