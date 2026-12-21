@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R653 · 21 December 2026 (Product 293 Gelling Agent or Thickener or Stabilizer Gum Ghatti full catalogue audit)
+R654 · 21 December 2026 (Product 294 Gelling Agent or Thickener or Stabilizer Gum Karaya full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R653.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R654.html.gz and open the HTML.
 
-Current status: use PMSV-R653-Unique-Product-Tracker.csv and PMSV-R653-Audit-Full.csv; Product 293 (checkpoint 296) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test653.cjs for regression testing.
+Current status: use PMSV-R654-Unique-Product-Tracker.csv and PMSV-R654-Audit-Full.csv; Product 294 (checkpoint 297) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test654.cjs for regression testing.
 
-Live R653 status: 293/700 distinct audited products (41.86%), 296/703 completed checkpoints, 407 remaining. Next Product 294 Gelling Agent or Thickener or Stabilizer Gum Karaya (checkpoint 297). SKU remains NOT APPROVED/HOLD.
+Live R654 status: 294/700 distinct audited products (42.00%), 297/703 completed checkpoints, 406 remaining. Next Product 295 Gelling Agent or Thickener or Stabilizer Pectin (checkpoint 298). SKU remains NOT APPROVED/HOLD.
+
+## R654 • Product 294 — Gelling Agent or Thickener or Stabilizer Gum Karaya (checkpoint 297), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 15 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R654-Product-294-Gelling-Agent-or-Thickener-or-Stabilizer-Gum-Karaya-Audit.md.
 
 ## R653 • Product 293 — Gelling Agent or Thickener or Stabilizer Gum Ghatti (checkpoint 296), FULL CATALOGUE AUDIT COMPLETED
 
