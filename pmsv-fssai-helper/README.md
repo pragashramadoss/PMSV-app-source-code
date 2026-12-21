@@ -1,19 +1,11 @@
 # PMSV FSSAI Product Helper
-R678 · 21 December 2026 (Product 318 Infant formula full catalogue audit)
+R676 · 21 December 2026 (Product 316 Icing Sugar full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R678.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R676.html.gz and open the HTML.
 
-Current status: use PMSV-R678-Unique-Product-Tracker.csv and PMSV-R678-Audit-Full.csv; Product 318 (checkpoint 321) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test678.cjs for regression testing.
+Current status: use PMSV-R676-Unique-Product-Tracker.csv and PMSV-R676-Audit-Full.csv; Product 316 (checkpoint 319) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test676.cjs for regression testing.
 
-Live R678 status: 318/700 distinct audited products (45.43%), 321/703 completed checkpoints, 382 remaining. Next Product 319 Infant Milk Food (checkpoint 322). SKU remains NOT APPROVED/HOLD.
-
-## R678 • Product 318 — Infant formula (checkpoint 321), FULL CATALOGUE AUDIT COMPLETED
-
-6 gap controls and 56 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R678-Product-318-Infant-formula-Audit.md.
-
-## R677 • Product 317 — Indian Confections (checkpoint 320), FULL CATALOGUE AUDIT COMPLETED
-
-6 gap controls and 5 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R677-Product-317-Indian-Confections-Audit.md.
+Live R676 status: 316/700 distinct audited products (45.14%), 319/703 completed checkpoints, 384 remaining. Next Product 317 Indian Confections (checkpoint 320). SKU remains NOT APPROVED/HOLD.
 
 ## R676 • Product 316 — Icing Sugar (checkpoint 319), FULL CATALOGUE AUDIT COMPLETED
 
