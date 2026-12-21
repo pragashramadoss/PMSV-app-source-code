@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R687 · 22 December 2026 (Product 327 Khoa full catalogue audit)
+R688 · 22 December 2026 (Product 328 Khoa Based Sweets full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R687.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R688.html.gz and open the HTML.
 
-Current status: use PMSV-R687-Unique-Product-Tracker.csv and PMSV-R687-Audit-Full.csv; Product 327 (checkpoint 330) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test687.cjs for regression testing.
+Current status: use PMSV-R688-Unique-Product-Tracker.csv and PMSV-R688-Audit-Full.csv; Product 328 (checkpoint 331) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test688.cjs for regression testing.
 
-Live R687 status: 327/700 distinct audited products (46.71%), 330/703 completed checkpoints, 373 remaining. Next Product 328 Khoa Based Sweets (checkpoint 331). SKU remains NOT APPROVED/HOLD.
+Live R688 status: 328/700 distinct audited products (46.86%), 331/703 completed checkpoints, 372 remaining. Next Product 329 Lactose free infant milk substitutes (checkpoint 332). SKU remains NOT APPROVED/HOLD.
+
+## R688 • Product 328 — Khoa Based Sweets (checkpoint 331), FULL CATALOGUE AUDIT COMPLETED
+
+8 gap controls and 38 primary comparisons added. Category 18/proprietary licensing routes, Khoa-input versus finished-sweet composition, Appendix A 1.7 additive limits and exclusions, Appendix B row 14 microbiology, foods-not-specified and base-ingredient contaminant routes, loose/pre-packaged label duties, nutrition, allergens, packaging, shelf life, claims and SKU HOLD are documented in PMSV-R688-Product-328-Khoa-Based-Sweets-Audit.md.
 
 ## R687 • Product 327 — Khoa (checkpoint 330), FULL CATALOGUE AUDIT COMPLETED
 
