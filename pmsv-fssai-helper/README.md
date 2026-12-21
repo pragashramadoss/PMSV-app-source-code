@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R659 · 21 December 2026 (Product 299 Ginger paste full catalogue audit)
+R660 · 21 December 2026 (Product 300 Goat Milk full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R659.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R660.html.gz and open the HTML.
 
-Current status: use PMSV-R659-Unique-Product-Tracker.csv and PMSV-R659-Audit-Full.csv; Product 299 (checkpoint 302) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test659.cjs for regression testing.
+Current status: use PMSV-R660-Unique-Product-Tracker.csv and PMSV-R660-Audit-Full.csv; Product 300 (checkpoint 303) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test660.cjs for regression testing.
 
-Live R659 status: 299/700 distinct audited products (42.71%), 302/703 completed checkpoints, 401 remaining. Next Product 300 Goat Milk (checkpoint 303). SKU remains NOT APPROVED/HOLD.
+Live R660 status: 300/700 distinct audited products (42.86%), 303/703 completed checkpoints, 400 remaining. Next Product 301 Golden Syrup (checkpoint 304). SKU remains NOT APPROVED/HOLD.
+
+## R660 • Product 300 — Goat Milk (checkpoint 303), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 14 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R660-Product-300-Goat-Milk-Audit.md.
 
 ## R659 • Product 299 — Ginger paste (checkpoint 302), FULL CATALOGUE AUDIT COMPLETED
 
