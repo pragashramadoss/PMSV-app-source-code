@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R667 · 21 December 2026 (Product 307 Havarti Cheese full catalogue audit)
+R668 · 21 December 2026 (Product 308 Hemp seed full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R667.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R668.html.gz and open the HTML.
 
-Current status: use PMSV-R667-Unique-Product-Tracker.csv and PMSV-R667-Audit-Full.csv; Product 307 (checkpoint 310) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test667.cjs for regression testing.
+Current status: use PMSV-R668-Unique-Product-Tracker.csv and PMSV-R668-Audit-Full.csv; Product 308 (checkpoint 311) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test668.cjs for regression testing.
 
-Live R667 status: 307/700 distinct audited products (43.86%), 310/703 completed checkpoints, 393 remaining. Next Product 308 Hemp seed (checkpoint 311). SKU remains NOT APPROVED/HOLD.
+Live R668 status: 308/700 distinct audited products (44.00%), 311/703 completed checkpoints, 392 remaining. Next Product 309 Hemp seed flour (checkpoint 312). SKU remains NOT APPROVED/HOLD.
+
+## R668 • Product 308 — Hemp seed (checkpoint 311), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R668-Product-308-Hemp-seed-Audit.md.
 
 ## R667 • Product 307 — Havarti Cheese (checkpoint 310), FULL CATALOGUE AUDIT COMPLETED
 
