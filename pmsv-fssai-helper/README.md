@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R680 · 21 December 2026 (Product 320 Instant Tea in Solid Form full catalogue audit)
+R681 · 21 December 2026 (Product 321 Interesterified vegetable fat/Oil full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R680.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R681.html.gz and open the HTML.
 
-Current status: use PMSV-R680-Unique-Product-Tracker.csv and PMSV-R680-Audit-Full.csv; Product 320 (checkpoint 323) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test680.cjs for regression testing.
+Current status: use PMSV-R681-Unique-Product-Tracker.csv and PMSV-R681-Audit-Full.csv; Product 321 (checkpoint 324) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test681.cjs for regression testing.
 
-Live R680 status: 320/700 distinct audited products (45.71%), 323/703 completed checkpoints, 380 remaining. Next Product 321 Interesterified vegetable fat/Oil (checkpoint 324). SKU remains NOT APPROVED/HOLD.
+Live R681 status: 321/700 distinct audited products (45.86%), 324/703 completed checkpoints, 379 remaining. Next Product 322 Iron Fortified Iodized Salt (checkpoint 325). SKU remains NOT APPROVED/HOLD.
+
+## R681 • Product 321 — Interesterified vegetable fat/Oil (checkpoint 324), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R681-Product-321-Interesterified-vegetable-fat-Oil-Audit.md.
 
 ## R680 • Product 320 — Instant Tea in Solid Form (checkpoint 323), FULL CATALOGUE AUDIT COMPLETED
 
