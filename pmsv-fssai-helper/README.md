@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R688 · 22 December 2026 (Product 328 Khoa Based Sweets full catalogue audit)
+R689 · 22 December 2026 (Product 329 Lactose free infant milk substitutes full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R688.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R689.html.gz and open the HTML.
 
-Current status: use PMSV-R688-Unique-Product-Tracker.csv and PMSV-R688-Audit-Full.csv; Product 328 (checkpoint 331) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test688.cjs for regression testing.
+Current status: use PMSV-R689-Unique-Product-Tracker.csv and PMSV-R689-Audit-Full.csv; Product 329 (checkpoint 332) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test689.cjs for regression testing.
 
-Live R688 status: 328/700 distinct audited products (46.86%), 331/703 completed checkpoints, 372 remaining. Next Product 329 Lactose free infant milk substitutes (checkpoint 332). SKU remains NOT APPROVED/HOLD.
+Live R689 status: 329/700 distinct audited products (47.00%), 332/703 completed checkpoints, 371 remaining. Next Product 330 Liqueur or cordial or apertifs (checkpoint 333). SKU remains NOT APPROVED/HOLD.
+
+## R689 • Product 329 — Lactose free infant milk substitutes (checkpoint 332), FULL CATALOGUE AUDIT COMPLETED
+
+9 gap controls and 60 primary comparisons added. Regulation 14 identity/source routes, infant versus follow-up nutrient baselines, lactose and vegetable-oil-fat limits, the current sucrose/fructose rule versus the October 2026 draft, nutrient carriers, Appendix B infant-milk-substitute sampling plans, direct and ingredient contaminants, exact medical-use labels, general infant labelling, IMS Act controls and SKU HOLD are documented in PMSV-R689-Product-329-Lactose-Free-Infant-Milk-Substitutes-Audit.md.
 
 ## R688 • Product 328 — Khoa Based Sweets (checkpoint 331), FULL CATALOGUE AUDIT COMPLETED
 
