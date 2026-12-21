@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R655 · 21 December 2026 (Product 295 Gelling Agent or Thickener or Stabilizer Pectin full catalogue audit)
+R656 · 21 December 2026 (Product 296 Gelling Agent or Thickener or Stabilizer Tragacanth Gum full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R655.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R656.html.gz and open the HTML.
 
-Current status: use PMSV-R655-Unique-Product-Tracker.csv and PMSV-R655-Audit-Full.csv; Product 295 (checkpoint 298) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test655.cjs for regression testing.
+Current status: use PMSV-R656-Unique-Product-Tracker.csv and PMSV-R656-Audit-Full.csv; Product 296 (checkpoint 299) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test656.cjs for regression testing.
 
-Live R655 status: 295/700 distinct audited products (42.14%), 298/703 completed checkpoints, 405 remaining. Next Product 296 Gelling Agent or Thickener or Stabilizer Tragacanth Gum (checkpoint 299). SKU remains NOT APPROVED/HOLD.
+Live R656 status: 296/700 distinct audited products (42.29%), 299/703 completed checkpoints, 404 remaining. Next Product 297 Gin (checkpoint 300). SKU remains NOT APPROVED/HOLD.
+
+## R656 • Product 296 — Gelling Agent or Thickener or Stabilizer Tragacanth Gum (checkpoint 299), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 11 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R656-Product-296-Gelling-Agent-or-Thickener-or-Stabilizer-Tragacanth-Gum-Audit.md.
 
 ## R655 • Product 295 — Gelling Agent or Thickener or Stabilizer Pectin (checkpoint 298), FULL CATALOGUE AUDIT COMPLETED
 
