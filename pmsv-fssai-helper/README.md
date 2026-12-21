@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R685 · 21 December 2026 (Product 325 Kangra Tea full catalogue audit)
+R686 · 21 December 2026 (Product 326 Khandsari Sugar full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R685.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R686.html.gz and open the HTML.
 
-Current status: use PMSV-R685-Unique-Product-Tracker.csv and PMSV-R685-Audit-Full.csv; Product 325 (checkpoint 328) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test685.cjs for regression testing.
+Current status: use PMSV-R686-Unique-Product-Tracker.csv and PMSV-R686-Audit-Full.csv; Product 326 (checkpoint 329) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test686.cjs for regression testing.
 
-Live R685 status: 325/700 distinct audited products (46.43%), 328/703 completed checkpoints, 375 remaining. Next Product 326 Khandsari Sugar (checkpoint 329). SKU remains NOT APPROVED/HOLD.
+Live R686 status: 326/700 distinct audited products (46.57%), 329/703 completed checkpoints, 374 remaining. Next Product 327 Khoa (checkpoint 330). SKU remains NOT APPROVED/HOLD.
+
+## R686 • Product 326 — Khandsari Sugar (checkpoint 329), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 15 primary rule/limit comparisons added. Desi/Sulphur composition and additive routes, source-unit conductivity control, separate sulphated-ash lead classification, contaminant/residue, microbiology, nutrition, packaging and label/release holds are documented in PMSV-R686-Product-326-Khandsari-Sugar-Audit.md.
 
 ## R685 • Product 325 — Kangra Tea (checkpoint 328), FULL CATALOGUE AUDIT COMPLETED
 
