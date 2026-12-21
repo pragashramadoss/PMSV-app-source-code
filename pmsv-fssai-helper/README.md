@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R652 · 21 December 2026 (Product 292 Gelling Agent or Thickener or Stabilizer Gum Arabic or Acacia Gum full catalogue audit)
+R653 · 21 December 2026 (Product 293 Gelling Agent or Thickener or Stabilizer Gum Ghatti full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R652.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R653.html.gz and open the HTML.
 
-Current status: use PMSV-R652-Unique-Product-Tracker.csv and PMSV-R652-Audit-Full.csv; Product 292 (checkpoint 295) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test652.cjs for regression testing.
+Current status: use PMSV-R653-Unique-Product-Tracker.csv and PMSV-R653-Audit-Full.csv; Product 293 (checkpoint 296) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test653.cjs for regression testing.
 
-Live R652 status: 292/700 distinct audited products (41.71%), 295/703 completed checkpoints, 408 remaining. Next Product 293 Gelling Agent or Thickener or Stabilizer Gum Ghatti (checkpoint 296). SKU remains NOT APPROVED/HOLD.
+Live R653 status: 293/700 distinct audited products (41.86%), 296/703 completed checkpoints, 407 remaining. Next Product 294 Gelling Agent or Thickener or Stabilizer Gum Karaya (checkpoint 297). SKU remains NOT APPROVED/HOLD.
+
+## R653 • Product 293 — Gelling Agent or Thickener or Stabilizer Gum Ghatti (checkpoint 296), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 10 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R653-Product-293-Gelling-Agent-or-Thickener-or-Stabilizer-Gum-Ghatti-Audit.md.
 
 ## R652 • Product 292 — Gelling Agent or Thickener or Stabilizer Gum Arabic or Acacia Gum (checkpoint 295), FULL CATALOGUE AUDIT COMPLETED
 
