@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R679 · 21 December 2026 (Product 319 Infant Milk Food full catalogue audit)
+R680 · 21 December 2026 (Product 320 Instant Tea in Solid Form full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R679.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R680.html.gz and open the HTML.
 
-Current status: use PMSV-R679-Unique-Product-Tracker.csv and PMSV-R679-Audit-Full.csv; Product 319 (checkpoint 322) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test679.cjs for regression testing.
+Current status: use PMSV-R680-Unique-Product-Tracker.csv and PMSV-R680-Audit-Full.csv; Product 320 (checkpoint 323) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test680.cjs for regression testing.
 
-Live R679 status: 319/700 distinct audited products (45.57%), 322/703 completed checkpoints, 381 remaining. Next Product 320 Instant Tea in Solid Form (checkpoint 323). SKU remains NOT APPROVED/HOLD.
+Live R680 status: 320/700 distinct audited products (45.71%), 323/703 completed checkpoints, 380 remaining. Next Product 321 Interesterified vegetable fat/Oil (checkpoint 324). SKU remains NOT APPROVED/HOLD.
+
+## R680 • Product 320 — Instant Tea in Solid Form (checkpoint 323), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 4 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R680-Product-320-Instant-Tea-in-Solid-Form-Audit.md.
 
 ## R679 • Product 319 — Infant Milk Food (checkpoint 322), FULL CATALOGUE AUDIT COMPLETED
 
