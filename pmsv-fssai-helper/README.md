@@ -1,26 +1,18 @@
 # PMSV FSSAI Product Helper
-R639 · 21 December 2026 (Product 279 Fruits/Vegetable Sauces full catalogue audit)
+R640 · 21 December 2026 (Product 280 Full Cream Milk full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R639.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R640.html.gz and open the HTML.
 
-Current status: use PMSV-R639-Unique-Product-Tracker.csv and PMSV-R639-Audit-Full.csv; Product 279 (checkpoint 282) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test639.cjs for regression testing.
+Current status: use PMSV-R640-Unique-Product-Tracker.csv and PMSV-R640-Audit-Full.csv; Product 280 (checkpoint 283) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test640.cjs for regression testing.
 
-Live R639 status: 279/700 distinct audited products (39.86%), 282/703 completed checkpoints, 421 remaining. Next Product 280 Full Cream Milk (checkpoint 283). SKU remains NOT APPROVED/HOLD.
+Live R640 status: 280/700 distinct audited products (40.00%), 283/703 completed checkpoints, 420 remaining. Next Product 281 Fungi extract and Fungi Concentrate (checkpoint 284). SKU remains NOT APPROVED/HOLD.
 
-## R639 • Product 279 — Fruits/Vegetable Sauces (checkpoint 282), FULL CATALOGUE AUDIT COMPLETED
+## R640 • Product 280 — Full Cream Milk (checkpoint 283), FULL CATALOGUE AUDIT COMPLETED
 
-6 gap controls and 10 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R639-Product-279-Fruits-Vegetable-Sauces-Audit.md.
+6 gap controls and 9 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R640-Product-280-Full-Cream-Milk-Audit.md.
+## R639 — Product 279 Fruits/Vegetable Sauces
 
-## R638 • Product 278 — Fruits and Vegetable Chutney (checkpoint 281), FULL CATALOGUE AUDIT COMPLETED
-
-6 gap controls and 14 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R638-Product-278-Fruits-and-Vegetable-Chutney-Audit.md.
-
-## R637 • Product 277 — Fruit/Vegetable, Cereal Flakes (checkpoint 280), FULL CATALOGUE AUDIT COMPLETED
-
-6 gap controls and 11 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R637-Product-277-Fruit-Vegetable-Cereal-Flakes-Audit.md.
-## R636 — Product 276 Fruit Wine(other than grape wine)
-
-- Full catalogue audit completed at checkpoint 279; SKU release remains HOLD / NOT APPROVED.
-- Progress: 276/700 unique products; 279/703 checkpoints; 424 open.
-- Source: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Alcoholic_Beverages_V_04_12_2025.pdf#page=8
-- Corrected gaps: 6; added limit comparisons: 16.
+- Full catalogue audit completed at checkpoint 282; SKU release remains HOLD / NOT APPROVED.
+- Progress: 279/700 unique products; 282/703 checkpoints; 421 open.
+- Source: https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_3_Fruit_Vegetable_products.pdf#page=33
+- Corrected gaps: 6; added limit comparisons: 10.
