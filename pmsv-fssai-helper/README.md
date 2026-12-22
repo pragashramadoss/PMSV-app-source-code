@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R709 · 22 December 2026 (Product 349 Meat sausages – Cooked full catalogue audit)
+R710 · 22 December 2026 (Product 350 Meat sausages – Dry or Fermented full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R709.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R710.html.gz and open the HTML.
 
-Current status: use PMSV-R709-Unique-Product-Tracker.csv and PMSV-R709-Audit-Full.csv; Product 349 (checkpoint 352) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test709.cjs for regression testing.
+Current status: use PMSV-R710-Unique-Product-Tracker.csv and PMSV-R710-Audit-Full.csv; Product 350 (checkpoint 353) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test710.cjs for regression testing.
 
-Live R709 status: 349/700 distinct audited products (49.86%), 352/703 completed checkpoints, 351 remaining. Next Product 350 Meat sausages – Dry or Fermented (checkpoint 353). SKU remains NOT APPROVED/HOLD.
+Live R710 status: 350/700 distinct audited products (50.00%), 353/703 completed checkpoints, 350 remaining. Next Product 351 Meat sausages – Smoked (checkpoint 354). SKU remains NOT APPROVED/HOLD.
+
+## R710 • Product 350 — Meat sausages – Dry or Fermented (internal checkpoint 353), FULL CATALOGUE AUDIT COMPLETED
+
+18 gap controls and 59 primary comparisons added. The operative sausage standard, controlled drying, route-specific fermentation evidence, 65/50/3 composition, exact 8.3/8.3.1/8.3.1.3 additive hierarchy, Table 5 rows 6/7 microbiology, residues, nutrition, labelling and SKU HOLD controls are documented in PMSV-R710-Product-350-Meat-Sausages-Dry-or-Fermented-Audit.md.
 
 ## R709 • Product 349 — Meat sausages – Cooked (internal checkpoint 352), FULL CATALOGUE AUDIT COMPLETED
 
