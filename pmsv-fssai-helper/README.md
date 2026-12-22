@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R708 · 22 December 2026 (Product 348 Meat sausages - Fresh full catalogue audit)
+R709 · 22 December 2026 (Product 349 Meat sausages – Cooked full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R708.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R709.html.gz and open the HTML.
 
-Current status: use PMSV-R708-Unique-Product-Tracker.csv and PMSV-R708-Audit-Full.csv; Product 348 (checkpoint 351) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test708.cjs for regression testing.
+Current status: use PMSV-R709-Unique-Product-Tracker.csv and PMSV-R709-Audit-Full.csv; Product 349 (checkpoint 352) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test709.cjs for regression testing.
 
-Live R708 status: 348/700 distinct audited products (49.71%), 351/703 completed checkpoints, 352 remaining. Next Product 349 Meat sausages – Cooked (checkpoint 352). SKU remains NOT APPROVED/HOLD.
+Live R709 status: 349/700 distinct audited products (49.86%), 352/703 completed checkpoints, 351 remaining. Next Product 350 Meat sausages – Dry or Fermented (checkpoint 353). SKU remains NOT APPROVED/HOLD.
+
+## R709 • Product 349 — Meat sausages – Cooked (internal checkpoint 352), FULL CATALOGUE AUDIT COMPLETED
+
+18 gap controls and 62 primary comparisons added. The operative sausage standard, 75 C core cook, below-40 C cooling, 60/60/3 composition, chilled/frozen chain, exact 8.3/8.3.2 additive hierarchy, cooked-meat Table 5 row 8 microbiology, residues, nutrition, labelling and SKU HOLD controls are documented in PMSV-R709-Product-349-Meat-Sausages-Cooked-Audit.md.
 
 ## R708 • Product 348 — Meat sausages - Fresh (internal checkpoint 351), FULL CATALOGUE AUDIT COMPLETED
 
