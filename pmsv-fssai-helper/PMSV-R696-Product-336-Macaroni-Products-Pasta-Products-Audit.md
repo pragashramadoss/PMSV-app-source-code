@@ -1,0 +1,19 @@
+# Product 336 — Macaroni Products (Pasta Products) (internal checkpoint 339)
+
+**Catalogue audit: FULL AUDIT COMPLETED. SKU release: HOLD / NOT APPROVED.**
+
+Current Chapter 2.4 Version 4 (07.05.2025), FSSR 2.4.10(1), covers dried pasta products made from one or a combination of suji, maida, rice flour, groundnut flour, tapioca flour, edible soy flour or another cereal flour in sub-regulation 2.4, by kneading and extending or another process. Listed optional ingredients include milk powder; fruit/vegetable products or extracts; salt; nutritive sweeteners; meat, fish or egg products; spices, condiments and herbs; vitamins/minerals; fats/oils; yeast products; hydrolysed vegetable protein and soy sauce powder. The finished product must be free from dirt, insect larvae, impurities and other extraneous matter.
+
+FoSCoS retains Macaroni Products (Pasta Products) under FCS 06.4.2. That category is for dried untreated pasta/noodles: not heated, boiled, steamed, cooked, pregelatinised or frozen, and dehydrated. Fresh, precooked, pregelatinised, frozen or instant products require their own category. The two statutory limits are moisture ≤12.5% and acid-insoluble ash ≤0.1% on dry basis.
+
+Appendix A FCS 06.4.2 is route-sensitive. Note 211 means noodles only. Note 256 means noodles, gluten-free pasta and pasta intended for hypoproteic diets only. Accordingly, caramel IV ≤50,000 mg/kg, canthaxanthin ≤15 mg/kg, vegetable beta-carotene ≤1,000 mg/kg and PHOSPHATES ≤900 mg/kg as phosphorus are noodles-only. Calcium ascorbate and sodium ascorbate are each ≤200 mg/kg only for note-256 routes. DATEM ≤5,000 mg/kg and POLYSORBATES ≤5,000 mg/kg apply at the stated 06.4.2 level. GMP entries still require exact INS, function, note gate, technological need and the lowest effective level. No 06.4.3 instant-noodle permission is transferred.
+
+Appendix B Table 9A applies Enterobacteriaceae n=5,c=2,m=10,M=100 CFU/g and lists Staphylococcus aureus as NA. Table 9B requires Salmonella n=5,c=0, absent/25 g; the footnote says instant noodles and pasta products are tested for Salmonella but not Listeria monocytogenes. Process-hygiene failure drives correction, whereas the food-safety criterion governs lot and market acceptance.
+
+CTR Version IX applies total aflatoxins ≤15 and aflatoxin B1 ≤10 µg/kg to cereal/cereal products. Wheat or barley routes also trigger their named ochratoxin A ≤5 and deoxynivalenol ≤1,000 µg/kg requirements where applicable. Generic finished-product metals/melamine and the exact groundnut, soy, dairy, egg, meat/fish, spice/vegetable, pesticide and veterinary-residue matrices must be reconciled to the actual formula.
+
+Retail nutrition is required for the dried product as sold. Cooking or prepared-basis values may supplement but cannot replace it. The actual formula determines total/added sugars, sodium, allergens and the veg/non-veg symbol. No generic pasta nutrient profile or statutory sodium cap is invented. Ingredient/additive declarations, standardised name, storage and cooking instructions, migration evidence, seal integrity and validated shelf life remain SKU-specific.
+
+The current cereal methods manual lists FSSAI 03.006:2023 for moisture, including macaroni sample preparation, and FSSAI 03.012:2023 for acid-insoluble ash. Laboratory basis, LOQ, uncertainty and representative lot remain release evidence.
+
+This run also corrects the historical R695 source label: the current Chapter 2.4 is Version 4 (07.05.2025), not Version 3. The instant-noodle numeric limits implemented at R695 are unchanged. Labelling Version VIII is operative; Version IX transitioning from 1 July 2027 is tracked separately and is not applied early. Actual route, formula, additives, contaminants, laboratory results, packaging, shelf life, artwork, claims and authorized release remain HOLD.

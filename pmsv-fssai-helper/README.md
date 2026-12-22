@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R695 · 22 December 2026 (Product 335 Macaroni Products (Instant noodle) full catalogue audit)
+R696 · 22 December 2026 (Product 336 Macaroni Products (Pasta Products) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R695.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R696.html.gz and open the HTML.
 
-Current status: use PMSV-R695-Unique-Product-Tracker.csv and PMSV-R695-Audit-Full.csv; Product 335 (checkpoint 338) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test695.cjs for regression testing.
+Current status: use PMSV-R696-Unique-Product-Tracker.csv and PMSV-R696-Audit-Full.csv; Product 336 (checkpoint 339) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test696.cjs for regression testing.
 
-Live R695 status: 335/700 distinct audited products (47.86%), 338/703 completed checkpoints, 365 remaining. Next Product 336 Macaroni Products (Pasta Products) (checkpoint 339). SKU remains NOT APPROVED/HOLD.
+Live R696 status: 336/700 distinct audited products (48.00%), 339/703 completed checkpoints, 364 remaining. Next Product 337 Mace (Jaipatri) (checkpoint 340). SKU remains NOT APPROVED/HOLD.
+
+## R696 • Product 336 — Macaroni Products (Pasta Products) (internal checkpoint 339), FULL CATALOGUE AUDIT COMPLETED
+
+11 gap controls and 54 primary comparisons added. Current Chapter 2.4 Version 4 dried-route identity, exact composition, Appendix A notes 211/256, Table 9 microbiology, contaminant matrices, nutrition, allergen, pack/method and SKU HOLD controls are documented in PMSV-R696-Product-336-Macaroni-Products-Pasta-Products-Audit.md. R695 source-version text is corrected without changing its numeric instant-noodle limits.
 
 ## R695 • Product 335 — Macaroni Products (Instant noodle) (internal checkpoint 338), FULL CATALOGUE AUDIT COMPLETED
 
