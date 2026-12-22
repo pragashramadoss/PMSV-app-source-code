@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R691 · 22 December 2026 (Product 331 Liquid Egg Products full catalogue audit)
+R692 · 22 December 2026 (Product 332 Live and Raw Bivalve Molluscs full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R691.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R692.html.gz and open the HTML.
 
-Current status: use PMSV-R691-Unique-Product-Tracker.csv and PMSV-R691-Audit-Full.csv; Product 331 (checkpoint 334) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test691.cjs for regression testing.
+Current status: use PMSV-R692-Unique-Product-Tracker.csv and PMSV-R692-Audit-Full.csv; Product 332 (checkpoint 335) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test692.cjs for regression testing.
 
-Live R691 status: 331/700 distinct audited products (47.29%), 334/703 completed checkpoints, 369 remaining. Next Product 332 Live and Raw Bivalve Molluscs (checkpoint 335). SKU remains NOT APPROVED/HOLD.
+Live R692 status: 332/700 distinct audited products (47.43%), 335/703 completed checkpoints, 368 remaining. Next Product 333 Low Lactose or Lactose free milk (checkpoint 336). SKU remains NOT APPROVED/HOLD.
+
+## R692 • Product 332 — Live and Raw Bivalve Molluscs (internal checkpoint 335), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 56 primary comparisons added. Current 2.6.1(18) live/raw scope, approved harvest/purification, vitality and exact defect limits, non-transferred additive route, distinct Appendix B plans, metals/PCB/melamine and five marine-biotoxin limits, nutrition/label/pack/method controls and SKU HOLD are documented in PMSV-R692-Product-332-Live-and-Raw-Bivalve-Molluscs-Audit.md.
 
 ## R691 • Product 331 — Liquid Egg Products (internal checkpoint 334), FULL CATALOGUE AUDIT COMPLETED
 
