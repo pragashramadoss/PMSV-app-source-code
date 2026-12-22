@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R697 · 22 December 2026 (Product 337 Mace (Jaipatri) full catalogue audit)
+R698 · 22 December 2026 (Product 338 Maida (Refined Wheat Flour) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R697.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R698.html.gz and open the HTML.
 
-Current status: use PMSV-R697-Unique-Product-Tracker.csv and PMSV-R697-Audit-Full.csv; Product 337 (checkpoint 340) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test697.cjs for regression testing.
+Current status: use PMSV-R698-Unique-Product-Tracker.csv and PMSV-R698-Audit-Full.csv; Product 338 (checkpoint 341) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test698.cjs for regression testing.
 
-Live R697 status: 337/700 distinct audited products (48.14%), 340/703 completed checkpoints, 363 remaining. Next Product 338 Maida (Refined Wheat Flour) (checkpoint 341). SKU remains NOT APPROVED/HOLD.
+Live R698 status: 338/700 distinct audited products (48.29%), 341/703 completed checkpoints, 362 remaining. Next Product 339 Maize (checkpoint 342). SKU remains NOT APPROVED/HOLD.
+
+## R698 • Product 338 — Maida (Refined Wheat Flour) (internal checkpoint 341), FULL CATALOGUE AUDIT COMPLETED
+
+16 gap controls and 70 primary comparisons added. All three 2.4.2 routes, exact 06.2.1 additive ceilings, plain-flour microbiology non-invention, cereal toxin/residue controls, conditional fortified-Maida sources/ranges/warnings, exact nutrition exemption, allergens, label, pack/method and SKU HOLD controls are documented in PMSV-R698-Product-338-Maida-Refined-Wheat-Flour-Audit.md.
 
 ## R697 • Product 337 — Mace (Jaipatri) (internal checkpoint 340), FULL CATALOGUE AUDIT COMPLETED
 
