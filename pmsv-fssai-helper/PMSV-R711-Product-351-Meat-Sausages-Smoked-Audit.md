@@ -1,0 +1,19 @@
+# Product 351 — Meat sausages – Smoked (internal checkpoint 354)
+
+**Catalogue audit: FULL AUDIT COMPLETED. SKU release: HOLD / NOT APPROVED.**
+
+FoSCoS maps this exact product to FCS 8.3.1.1 and FSSR 2.5.2(2A). The 10 July 2025 Gazette prescribed compliance from 1 February 2026. FSSAI extended the period by three months on 30 January 2026 and by a further six months from 1 May 2026 on 28 April 2026. The latter period ended on 31 October 2026. No later official extension was located in the official material checked on 23 December 2026, so the helper treats the standard as operative from 1 November 2026. This is an inference from the two directions and will be revisited if a later direction appears.
+
+Smoked sausage is made from one or more kinds of fresh, chilled or frozen meat and permitted ingredients in a natural or artificial casing. Smoking is restricted to hard wood or another non-resinous material. Mechanical mincing, applicable pork-fat freezing, optional bowl-chopper emulsification, mechanical stuffing and manual/mechanical linking are controlled. The exact animal species, authorised source, casing, fuel and whether the product is non-heat-treated smoked or semi-cooked/smoked remain mandatory identity evidence. A fully cooked-smoked SKU needs separate documented cooked-route review rather than automatic transfer of this FCS 8.3.1.1 audit.
+
+The finished product must contain at least 60% meat, not more than 60% moisture and not more than 3% total ash. Frozen sausage must be stored at or below −18 °C. For a non-frozen smoked product, this clause does not state a separate numeric storage temperature, so the helper requires product-specific validated storage and shelf life rather than copying the fresh or cooked chilled limit without evidence.
+
+Appendix A applies inherited 8.3 entries, direct 8.3.1 vegetable beta-carotenes at 20 mg/kg and direct 8.3.1.1 canthaxanthin at 100 mg/kg with notes 118 and 4. Every note, exclusion and purpose is gated. Cooked 8.3.2 and other sibling permissions do not transfer.
+
+Appendix B Table 5A row 4 applies to semi-cooked/smoked meat: APC n=5,c=2,m=10,000,M=100,000 cfu/g; yeast and mould n=5,c=2,m=10,M=100; E. coli n=5,c=2,m=10,M=100; and coagulase-positive S. aureus n=5,c=2,m=10,M=100. Table 5B row 4 requires Salmonella n=5,c=0, absent in 25 g and Campylobacter n=5,c=0, absent/g for poultry. Listeria, sulphite-reducing clostridia and C. botulinum are NA in this row and are not invented as statutory criteria. Table 5A corrective-action criteria remain separate from Table 5B end-of-process and shelf-life acceptability.
+
+The FSSAI-adopted PAH reduction code applies to smoking and direct drying process control. CTR Version IX states a 5 ppb benzo(a)pyrene limit for smoked fishery products, not smoked meat sausage; the helper therefore requires PAH-control evidence but does not misstate the fishery number as a sausage limit. CTR Version IX plus Amendment 17 effective 1 December 2026 remains the contaminant basis for exact species/tissue veterinary-drug MRLs, prohibited-drug EMRLs, meat/poultry pesticide MRLs and ingredient-specific limits.
+
+This is a processed composite, so actual as-sold nutrition is mandatory. Declare exact species/name and smoked designation, casing and ingredients/additives, non-vegetarian symbol, formula/cross-contact allergens, ready-to-eat or cook/reheat/use instructions, validated storage conditions and all statutory declarations. Use current Meat and Meat Products and microbiology manuals plus Table 5 IS/ISO methods.
+
+Actual species/source, casing, formula, meat percentage, smoking fuel/process and PAH controls, thermal classification, composition, additives/use levels, five-unit microbiology and residue results, storage/pack/life, artwork, claims and authorised SKU release remain HOLD.

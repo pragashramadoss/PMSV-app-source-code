@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R710 · 22 December 2026 (Product 350 Meat sausages – Dry or Fermented full catalogue audit)
+R711 · 23 December 2026 (Product 351 Meat sausages – Smoked full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R710.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R711.html.gz and open the HTML.
 
-Current status: use PMSV-R710-Unique-Product-Tracker.csv and PMSV-R710-Audit-Full.csv; Product 350 (checkpoint 353) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test710.cjs for regression testing.
+Current status: use PMSV-R711-Unique-Product-Tracker.csv and PMSV-R711-Audit-Full.csv; Product 351 (checkpoint 354) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test711.cjs for regression testing.
 
-Live R710 status: 350/700 distinct audited products (50.00%), 353/703 completed checkpoints, 350 remaining. Next Product 351 Meat sausages – Smoked (checkpoint 354). SKU remains NOT APPROVED/HOLD.
+Live R711 status: 351/700 distinct audited products (50.14%), 354/703 completed checkpoints, 349 remaining. Next Product 352 Milk fat (checkpoint 355). SKU remains NOT APPROVED/HOLD.
+
+## R711 • Product 351 — Meat sausages – Smoked (internal checkpoint 354), FULL CATALOGUE AUDIT COMPLETED
+
+18 gap controls and 59 primary comparisons added. The operative sausage standard, permitted fuel, PAH-reduction process controls, 60/60/3 composition, exact 8.3/8.3.1/8.3.1.1 additive hierarchy, Table 5 row 4 microbiology, residues, nutrition, labelling and SKU HOLD controls are documented in PMSV-R711-Product-351-Meat-Sausages-Smoked-Audit.md.
 
 ## R710 • Product 350 — Meat sausages – Dry or Fermented (internal checkpoint 353), FULL CATALOGUE AUDIT COMPLETED
 
