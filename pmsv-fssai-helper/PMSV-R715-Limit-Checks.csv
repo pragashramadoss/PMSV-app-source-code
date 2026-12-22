@@ -19464,3 +19464,83 @@
 354,Methods/COA,Actual SKU,evidence,"Accredited scope, sampling, LOQ and unrounded results retained",Implemented,Evidence / SKU HOLD,FSSAI methods
 354,Claims,Actual artwork,evidence,Every nutrition/health claim separately substantiated,Implemented,Claims / SKU HOLD,Advertising and Claims
 354,Release invariant,Actual SKU,evidence,Source/process/formula/results/pack/artwork/claims and authorised release attached,Implemented,Release / SKU HOLD,Evidence governance
+355,Catalogue route,FCS 13.2,scope,Regulation 8; age >6 to 24 months,Implemented,Identity / SKU HOLD,Regulation 8
+355,Forms,MCCF,scope,"Powder, small granules or flakes",Implemented,Identity / SKU HOLD,Regulation 8(1)
+355,Milk basis,MCCF,evidence,Milk plus listed cereal/legume/millet/nut/protein ingredients,Implemented,Identity / SKU HOLD,Regulation 8(2)
+355,Hydrogenated fats/oils,MCCF,scope,Prohibited,Implemented,Formula / SKU HOLD,Regulation 8(2)
+355,Moisture,per 100 g,%,<=5,Implemented,Composition / SKU HOLD,Regulation 8 table
+355,Total protein N x 6.25,selected basis,g,>=15/100g or >=3.2/100kcal,Implemented,Composition / SKU HOLD,Regulation 8 table
+355,Milk protein N x 6.38,selected basis,g,>=5/100g or >=1/100kcal,Implemented,Composition / SKU HOLD,Regulation 8 table
+355,Total fat,selected basis,g,>=7.5/100g or >=1.6/100kcal,Implemented,Composition / SKU HOLD,Regulation 8 table
+355,Milk fat,selected basis,g,>=5/100g or >=1/100kcal,Implemented,Composition / SKU HOLD,Regulation 8 table
+355,Carbohydrate,selected basis,g,>=55/100g or >=11.7/100kcal,Implemented,Composition / SKU HOLD,Regulation 8 table
+355,Total ash,per 100 g,%,<=5,Implemented,Composition / SKU HOLD,Regulation 8 table
+355,Acid-insoluble ash,per 100 g,%,<=0.10,Implemented,Composition / SKU HOLD,Regulation 8 table
+355,Crude fibre dry,per 100 g,%,<=1,Implemented,Composition / SKU HOLD,Regulation 8 table
+355,Vitamin A,selected basis,ug,350–823/100g or 75–175/100kcal,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Vitamin D,selected basis,ug,5–14 or 1–3,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Vitamin C,selected basis,mg,25–75 or 5.3–16,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Thiamine,selected basis,mg,0.2–0.5 or 0.04–0.1,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Riboflavin,selected basis,mg,0.4–2 or 0.08–0.4,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Niacin equivalents,selected basis,mg,3.8–9.9 or 0.8–2.1,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Dietary folate equivalents,selected basis,ug,15–50 or 3.2–10.6; 1 ug DFE=0.6 ug folic acid,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Iron,selected basis,mg,3–7 or 0.6–1.5,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Zinc,selected basis,mg,2.5–5.9 or 0.5–1.25,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Optional nutrients,when used,evidence,Every used optional nutrient within selected-basis table/source,Implemented,Nutrient / SKU HOLD,Regulation 8 table
+355,Selenium,when used; selected basis,ug,5–40/100g or 1–8.5/100kcal,Implemented,Nutrient / SKU HOLD,Direction 12 Mar 2024
+355,Dual-basis rule,mandatory/optional nutrient table,basis,Comply in either selected per-100g or per-100kcal basis; no mixing,Implemented,Basis / SKU HOLD,Regulation 3(2)(b)
+355,Sucrose+fructose,carbohydrate,%,<=20% of total carbohydrate,Implemented,Carbohydrate / SKU HOLD,Regulation 3
+355,DHA,total fatty acids,%,<=0.5; if claim then >=0.2,Implemented,Fatty acid / SKU HOLD,Regulation 3
+355,ARA:DHA,when DHA used,ratio,>=1:1,Implemented,Fatty acid / SKU HOLD,Regulation 3
+355,Lecithin INS 322,ready food,mg/100g,<=1500,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Emulsifier group 471/472a/b/c,ready food,mg/100g,<=5000 combined,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Tartrates 334/335ii/337,ready food,mg/100g,<=500 combined,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Orthophosphates,ready food,mg/100g,<=440 combined as P,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Tocopherols 306/307,fat/oil,mg/kg,<=300,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Ascorbyl palmitate 304,fat/oil,mg/kg,<=200,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Ascorbic group 300/301/303,ready food,mg/100g,<=50 as ascorbic acid,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Calcium ascorbate 302,ready food,mg/100g,<=20,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Gum group 410/412/414/415/440,ready food,mg/100g,<=1000; <=2000 only gluten-free cereal food,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Modified starch group,ready food,mg/100g,<=5000 combined,Implemented,Additive / SKU HOLD,Regulation 8 additive table
+355,Preservative/colour/flavour,MCCF,scope,"No preservatives, added colours or flavours",Implemented,Additive / SKU HOLD,Regulation 3
+355,Other listed GMP/Schedule I(d),actual use,evidence,"Exact listed substance, function, lowest level and carrier route",Implemented,Additive / SKU HOLD,Regulation 8 / Schedule I(d)
+355,APC,Table 2A,CFU/g,n5 c2 m1000 M10000,Implemented,Process hygiene / SKU HOLD,Appendix B v2
+355,Coliform,Table 2A,CFU/g,n10 c0 <10,Implemented,Process hygiene / SKU HOLD,Appendix B v2
+355,Coagulase-positive S. aureus,Table 2A,CFU/g,n5 c0 <10,Implemented,Process hygiene / SKU HOLD,Appendix B v2
+355,Yeast and mould,Table 2A,CFU/g,n5 c0 <10,Implemented,Process hygiene / SKU HOLD,Appendix B v2
+355,E. coli,Table 2A,result/g,n10 c0 absent,Implemented,Process hygiene / SKU HOLD,Appendix B v2
+355,Salmonella,Table 2B,result/25g,n15 c0 absent,Implemented,Food safety / SKU HOLD,Appendix B v2
+355,Listeria monocytogenes,Table 2B,result/25g,n10 c0 absent,Implemented,Food safety / SKU HOLD,Appendix B v2
+355,Bacillus cereus,Table 2B,CFU/g,n5 c2 m100 M500,Implemented,Food safety / SKU HOLD,Appendix B v2
+355,Sulphite-reducing clostridia,Table 2B,CFU/g,n5 c2 m10 M100,Implemented,Food safety / SKU HOLD,Appendix B v2
+355,Cronobacter,MCCF row,scope,N/A; no infant-formula transfer,Implemented,Non-transfer / SKU HOLD,Appendix B v2
+355,Lead,infant food,mg/kg,<=0.2,Implemented,Contaminant / SKU HOLD,CTR vIX
+355,Copper,infant food,mg/kg,2.8–15,Implemented,Contaminant / SKU HOLD,CTR vIX
+355,Arsenic,infant food,mg/kg,<=0.05,Implemented,Contaminant / SKU HOLD,CTR vIX
+355,Tin,infant food,mg/kg,<=5,Implemented,Contaminant / SKU HOLD,CTR vIX
+355,Cadmium,infant food,mg/kg,<=0.1,Implemented,Contaminant / SKU HOLD,CTR vIX
+355,Total aflatoxins,composite with listed articles,ug/kg,<=20,Implemented,Contaminant / SKU HOLD,CTR vIX
+355,Aflatoxin B1,composite with listed articles,ug/kg,<=10,Implemented,Contaminant / SKU HOLD,CTR vIX
+355,Melamine,other foods,mg/kg,<=2.5; not infant-formula limit,Implemented,Contaminant / SKU HOLD,CTR vIX
+355,Aflatoxin M1,finished MCCF,scope,No printed number; milk-input transfer/concentration assessment,Implemented,Contaminant / SKU HOLD,CTR vIX
+355,Ingredient residues,actual ingredients,evidence,Exact pesticide/veterinary/mycotoxin matrix and process factor,Implemented,Residue / SKU HOLD,CTR vIX
+355,Infant nutrition declaration,as sold,declaration,Composition per 100g/ml and selected basis; -10% tolerance cannot exceed maxima,Implemented,Nutrition / SKU HOLD,Infant Regulation 3
+355,IMPORTANT NOTICE,front panel,text,Prescribed 5 mm mother’s-milk statement,Implemented,Label / SKU HOLD,Infant Regulation 5
+355,Age introduction,label,text,Introduce only after 6 months and up to 2 years,Implemented,Label / SKU HOLD,Infant Regulation 5
+355,Health-worker/not sole food,label,text,Prescribed advice and not-sole-nourishment statements,Implemented,Label / SKU HOLD,Infant Regulation 5
+355,Preparation warning,label,text,Exact boiled/cooled water and infection warning,Implemented,Label / SKU HOLD,Infant Regulation 5
+355,Feeding/storage,label,evidence,"Chart, scoop, preparation, open-life, storage and discard leftovers",Implemented,Label / SKU HOLD,Infant Regulation 5
+355,Promotional restrictions,label/promotion,scope,"No infant/woman image, saleability graphic or prohibited terms",Implemented,IMS Act / SKU HOLD,Infant Regulation / IMS Act
+355,Allergens/additives/date,label,declaration,"Exact allergen, additive, batch/date/use-by and general declarations",Implemented,Label / SKU HOLD,Infant Regulation / L&D
+355,Packaging,infant food,evidence,"Hermetic/suitable flexible, inert atmosphere as appropriate, BPA-free, migration/closure",Implemented,Packaging / SKU HOLD,Infant Regulation 3
+355,Physical quality,as sold/prepared,evidence,Free from lumps and safe appropriate consistency for intended age,Implemented,Quality / SKU HOLD,Infant Regulation 3
+355,Declaration tolerance,declared nutrients,%,Minus 10% analytical tolerance; statutory maxima never exceeded,Implemented,Nutrition / SKU HOLD,Infant Regulation 3
+355,Nutrient sources,added nutrients,evidence,Only Schedule I approved sources at justified levels,Implemented,Nutrient / SKU HOLD,Infant Regulation Schedule I
+355,Preparation water,label and validation,evidence,Boiled and cooled water; validated quantity and hygienic sequence,Implemented,Label / SKU HOLD,Infant Regulation 5
+355,Open-pack control,consumer use,evidence,Defined period after opening and validated storage/discard directions,Implemented,Shelf life / SKU HOLD,Infant Regulation 5
+355,Hygiene,manufacture/preparation,evidence,Schedule 4 and CAC/RCP 66-2008,Implemented,Hygiene / SKU HOLD,Infant Regulation 3
+355,Methods,MCCF,evidence,"Current FSSAI cereal/dairy methods, sampling, LOQ and unrounded results",Implemented,Method / SKU HOLD,FSSAI methods 2026
+355,Claims,actual artwork,evidence,Only substantiated permitted claims; PER evidence if higher-quality-protein claim,Implemented,Claims / SKU HOLD,Infant Regulation / Claims
+355,Draft sucrose proposal,15 Oct 2026,status,Draft only; targets products up to 6 months and not applied to MCCF,Implemented,Draft separation / SKU HOLD,Draft amendment 2026
+355,Effective/future rules,actual date,evidence,Effective rules applied; future provisions not imposed early,Implemented,Effective date / SKU HOLD,FSSAI notifications
+355,Release invariant,actual SKU,evidence,Formula/results/pack/artwork/claims/shelf life and authorised release attached,Implemented,Release / SKU HOLD,Evidence governance

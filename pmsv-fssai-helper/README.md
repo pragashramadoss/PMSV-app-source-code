@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R714 · 23 December 2026 (Product 354 Milk Protein Concentrate full catalogue audit)
+R715 · 23 December 2026 (Product 355 Milk-cereal based complementary food full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R714.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R715.html.gz and open the HTML.
 
-Current status: use PMSV-R714-Unique-Product-Tracker.csv and PMSV-R714-Audit-Full.csv; Product 354 (checkpoint 357) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test714.cjs for regression testing.
+Current status: use PMSV-R715-Unique-Product-Tracker.csv and PMSV-R715-Audit-Full.csv; Product 355 (checkpoint 358) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test715.cjs for regression testing.
 
-Live R714 status: 354/700 distinct audited products (50.57%), 357/703 completed checkpoints, 346 remaining. Next Product 355 Milk-cereal based complementary food (checkpoint 358). SKU remains NOT APPROVED/HOLD.
+Live R715 status: 355/700 distinct audited products (50.71%), 358/703 completed checkpoints, 345 remaining. Next Product 356 Millets (checkpoint 359). SKU remains NOT APPROVED/HOLD.
+
+## R715 • Product 355 — Milk-cereal based complementary food (internal checkpoint 358), FULL CATALOGUE AUDIT COMPLETED
+
+30 gap controls and 80 primary comparisons added. Regulation 8 identity, dual nutrient bases, operational selenium, exact additives, Appendix B microbiology, current infant-food contaminants, prescribed labels/packaging and SKU HOLD are documented in PMSV-R715-Product-355-Milk-cereal-based-complementary-food-Audit.md.
 
 ## R714 • Product 354 — Milk Protein Concentrate (internal checkpoint 357), FULL CATALOGUE AUDIT COMPLETED
 
