@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R693 · 22 December 2026 (Product 333 Low Lactose or Lactose Free Milk full catalogue audit)
+R694 · 22 December 2026 (Product 334 Lozenges full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R693.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R694.html.gz and open the HTML.
 
-Current status: use PMSV-R693-Unique-Product-Tracker.csv and PMSV-R693-Audit-Full.csv; Product 333 (checkpoint 336) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test693.cjs for regression testing.
+Current status: use PMSV-R694-Unique-Product-Tracker.csv and PMSV-R694-Audit-Full.csv; Product 334 (checkpoint 337) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test694.cjs for regression testing.
 
-Live R693 status: 333/700 distinct audited products (47.57%), 336/703 completed checkpoints, 367 remaining. Next Product 334 Lozenges (checkpoint 337). SKU remains NOT APPROVED/HOLD.
+Live R694 status: 334/700 distinct audited products (47.71%), 337/703 completed checkpoints, 366 remaining. Next Product 335 Macaroni Products (Instant noodle) (checkpoint 338). SKU remains NOT APPROVED/HOLD.
+
+## R694 • Product 334 — Lozenges (internal checkpoint 337), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 50 primary comparisons added. Current 2.7.2 cold-mixed identity, alternate sucrose/artificial-only routes, exact ash/isomaltulose and Appendix A 05.2.1 additive boundaries, non-invented microbiology, generic-versus-hard-boiled CTR distinction, mandatory nutrition, sweetener/polyol/allergen/pack/method controls and SKU HOLD are documented in PMSV-R694-Product-334-Lozenges-Audit.md.
 
 ## R693 • Product 333 — Low Lactose or Lactose Free Milk (internal checkpoint 336), FULL CATALOGUE AUDIT COMPLETED
 
