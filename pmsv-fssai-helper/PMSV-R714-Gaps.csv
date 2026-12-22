@@ -2108,3 +2108,23 @@
 353 Milk Powders and Cream Powder,Moisture basis could include lactose crystallization water incorrectly,FSSR 2.1.10 note / FSSAI 01.056:2022,Locked free-moisture basis and current dried-milk method route,Method regression
 353 Milk Powders and Cream Powder,Future labelling amendments could be imposed early,L&D Version IX commencement,Tracked 2027/2028 changes without early enforcement,Future-rule regression
 353 Milk Powders and Cream Powder,Catalogue completion could be confused with SKU approval,Evidence governance,Kept actual SKU evidence and release on HOLD,Release invariant
+354 Milk Protein Concentrate,Open placeholder was not a full catalogue audit,FSSR 2.1.21 / FoSCoS,Completed distinct Product 354 audit while retaining SKU HOLD,Queue invariant
+354 Milk Protein Concentrate,"MPC could be conflated with WPC, casein, milk powder or dairy whitener",FSSR 2.1.21,Locked native casein+whey MPC identity and separate catalogue key,Identity regression
+354 Milk Protein Concentrate,Non-milk or unlisted raw materials could be accepted,FSSR 2.1.21(2)(a),"Limited raw materials to milk, skimmed milk, cream and water",Formula regression
+354 Milk Protein Concentrate,Protein concentration process could alter native ratio or retain wrong fraction,FSSR 2.1.21(1),"Required native casein/whey ratio, lactose/mineral removal, protein retention and drying evidence",Process regression
+354 Milk Protein Concentrate,Five composition limits could be rounded or reported on wrong basis,FSSR 2.1.21 table,"Implemented unrounded moisture, protein, insolubility, dry-basis ash and Disc B gates",Composition regression
+354 Milk Protein Concentrate,Protein factor or method could be inferred from label value,FSSR 2.1.21 note / FSSAI 01.063:2022,Required measured total nitrogen x 6.38 using MPC-scoped method,Method regression
+354 Milk Protein Concentrate,FoSCoS 01.3.1 could send additives to condensed-milk rows,FSSR 2.1.21(3),Applied the expressly incorporated milk-powder additive route,Additive-route regression
+354 Milk Protein Concentrate,Old/WPC additives could be imported,Appendix A v3 / 2.1.21,Limited current route to exact milk-powder entries and notes,Additive regression
+354 Milk Protein Concentrate,MPC could be assigned a generic or WPC microbiology plan,FSSR 2.1.21(4),Applied the expressly incorporated milk-powder Appendix B row,Microbiology route regression
+354 Milk Protein Concentrate,Two-class process-hygiene plans could be reduced to a single maximum,Appendix B Table 2A row 7,"Implemented n/c/m/M for APC, coliform, S. aureus and yeast/mould",Microbiology regression
+354 Milk Protein Concentrate,Food-safety c=3 plans could use mean or single result,Appendix B Table 2B row 7,Implemented five-unit B. cereus and SRC count-above-m plus M gates,Microbiology regression
+354 Milk Protein Concentrate,Infant Cronobacter could be copied,Appendix B row 7,Recorded N/A and blocked sibling-row transfer,Non-transfer regression
+354 Milk Protein Concentrate,AFM1 powder limits could be copied to MPC without printed article,CTR vIX,Required milk-input and concentration/transfer assessment; no invented MPC number,Contaminant regression
+354 Milk Protein Concentrate,Infant melamine limit could be copied,CTR vIX,Applied other-food melamine <=2.5 mg/kg,Contaminant regression
+354 Milk Protein Concentrate,Pesticide/veterinary basis could ignore exact milk matrix and concentration,CTR vIX,"Required exact residue definitions, F-basis and species/matrix evidence",Residue regression
+354 Milk Protein Concentrate,MPC number could be printed without matching protein evidence,FSSR 2.1.21(5),Made optional designation conditional on verified protein figure and mandatory % declaration,Label regression
+354 Milk Protein Concentrate,40% product standard could automatically authorise a high-protein claim,Claims Regulations,Kept claim energy-basis calculation and substantiation separate,Claim regression
+354 Milk Protein Concentrate,WPC/WPI proposal could be transferred to MPC,ePC draft / current 2.1.21,Blocked sibling standard proposal from current MPC,Draft/effective regression
+354 Milk Protein Concentrate,Dry-powder barrier and post-drying hygiene could be omitted,Packaging / Schedule 4,"Added moisture barrier, seal, humidity, contamination and shelf-life gates",Packaging regression
+354 Milk Protein Concentrate,Catalogue completion could be confused with SKU approval,Evidence governance,Kept actual SKU evidence and release on HOLD,Release invariant

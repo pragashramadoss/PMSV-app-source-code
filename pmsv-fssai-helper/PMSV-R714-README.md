@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R713 · 23 December 2026 (Product 353 Milk Powders and Cream Powder full catalogue audit)
+R714 · 23 December 2026 (Product 354 Milk Protein Concentrate full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R713.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R714.html.gz and open the HTML.
 
-Current status: use PMSV-R713-Unique-Product-Tracker.csv and PMSV-R713-Audit-Full.csv; Product 353 (checkpoint 356) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test713.cjs for regression testing.
+Current status: use PMSV-R714-Unique-Product-Tracker.csv and PMSV-R714-Audit-Full.csv; Product 354 (checkpoint 357) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test714.cjs for regression testing.
 
-Live R713 status: 353/700 distinct audited products (50.43%), 356/703 completed checkpoints, 347 remaining. Next Product 354 Milk Protein Concentrate (checkpoint 357). SKU remains NOT APPROVED/HOLD.
+Live R714 status: 354/700 distinct audited products (50.57%), 357/703 completed checkpoints, 346 remaining. Next Product 355 Milk-cereal based complementary food (checkpoint 358). SKU remains NOT APPROVED/HOLD.
+
+## R714 • Product 354 — Milk Protein Concentrate (internal checkpoint 357), FULL CATALOGUE AUDIT COMPLETED
+
+20 gap controls and 58 primary comparisons added. MPC identity/process, all five composition limits, the expressly incorporated milk-powder additive and microbiology routes, CTR non-invention, nutrition/claims, designation, current methods and SKU HOLD are documented in PMSV-R714-Product-354-Milk-Protein-Concentrate-Audit.md.
 
 ## R713 • Product 353 — Milk Powders and Cream Powder (internal checkpoint 356), FULL CATALOGUE AUDIT COMPLETED
 
