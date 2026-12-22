@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R704 · 22 December 2026 (Product 344 Malted Milk Food full catalogue audit)
+R705 · 22 December 2026 (Product 345 Mango Chutney full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R704.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R705.html.gz and open the HTML.
 
-Current status: use PMSV-R704-Unique-Product-Tracker.csv and PMSV-R704-Audit-Full.csv; Product 344 (checkpoint 347) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test704.cjs for regression testing.
+Current status: use PMSV-R705-Unique-Product-Tracker.csv and PMSV-R705-Audit-Full.csv; Product 345 (checkpoint 348) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test705.cjs for regression testing.
 
-Live R704 status: 344/700 distinct audited products (49.14%), 347/703 completed checkpoints, 356 remaining. Next Product 345 Mango Chutney (checkpoint 348). SKU remains NOT APPROVED/HOLD.
+Live R705 status: 345/700 distinct audited products (49.29%), 348/703 completed checkpoints, 355 remaining. Next Product 346 Marinated Meat Products - Whole pieces or cuts (checkpoint 349). SKU remains NOT APPROVED/HOLD.
+
+## R705 • Product 345 — Mango Chutney (internal checkpoint 348), FULL CATALOGUE AUDIT COMPLETED
+
+13 gap controls and 52 primary comparisons added. Exact 2.3.42 identity/composition/fill, the full 04.1.2.6 additive matrix, current process-route microbiology, metals/residues/mycotoxins, mandatory nutrition, allergens, label/pack/method and SKU HOLD controls are documented in PMSV-R705-Product-345-Mango-Chutney-Audit.md.
 
 ## R704 • Product 344 — Malted Milk Food (internal checkpoint 347), FULL CATALOGUE AUDIT COMPLETED
 
