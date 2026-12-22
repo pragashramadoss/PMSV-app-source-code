@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R703 · 22 December 2026 (Product 343 Malt Extract full catalogue audit)
+R704 · 22 December 2026 (Product 344 Malted Milk Food full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R703.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R704.html.gz and open the HTML.
 
-Current status: use PMSV-R703-Unique-Product-Tracker.csv and PMSV-R703-Audit-Full.csv; Product 343 (checkpoint 346) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test703.cjs for regression testing.
+Current status: use PMSV-R704-Unique-Product-Tracker.csv and PMSV-R704-Audit-Full.csv; Product 344 (checkpoint 347) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test704.cjs for regression testing.
 
-Live R703 status: 343/700 distinct audited products (49.00%), 346/703 completed checkpoints, 357 remaining. Next Product 344 Malted Milk Food (checkpoint 347). SKU remains NOT APPROVED/HOLD.
+Live R704 status: 344/700 distinct audited products (49.14%), 347/703 completed checkpoints, 356 remaining. Next Product 345 Mango Chutney (checkpoint 348). SKU remains NOT APPROVED/HOLD.
+
+## R704 • Product 344 — Malted Milk Food (internal checkpoint 347), FULL CATALOGUE AUDIT COMPLETED
+
+14 gap controls and 44 primary comparisons added. Exact 2.4.11(1) identity/process, cocoa/non-cocoa composition, prohibited ingredient/additive routes, direct and Appendix B microbiology, mixed-food/cereal/milk contaminant matrices, mandatory nutrition, allergens, label/pack/method and SKU HOLD controls are documented in PMSV-R704-Product-344-Malted-Milk-Food-Audit.md.
 
 ## R703 • Product 343 — Malt Extract (internal checkpoint 346), FULL CATALOGUE AUDIT COMPLETED
 
