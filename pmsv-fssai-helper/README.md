@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R702 · 22 December 2026 (Product 342 Malt Based Foods (Malt Food) full catalogue audit)
+R703 · 22 December 2026 (Product 343 Malt Extract full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R702.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R703.html.gz and open the HTML.
 
-Current status: use PMSV-R702-Unique-Product-Tracker.csv and PMSV-R702-Audit-Full.csv; Product 342 (checkpoint 345) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test702.cjs for regression testing.
+Current status: use PMSV-R703-Unique-Product-Tracker.csv and PMSV-R703-Audit-Full.csv; Product 343 (checkpoint 346) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test703.cjs for regression testing.
 
-Live R702 status: 342/700 distinct audited products (48.86%), 345/703 completed checkpoints, 358 remaining. Next Product 343 Malt Extract (checkpoint 346). SKU remains NOT APPROVED/HOLD.
+Live R703 status: 343/700 distinct audited products (49.00%), 346/703 completed checkpoints, 357 remaining. Next Product 344 Malted Milk Food (checkpoint 347). SKU remains NOT APPROVED/HOLD.
+
+## R703 • Product 343 — Malt Extract (internal checkpoint 346), FULL CATALOGUE AUDIT COMPLETED
+
+13 gap controls and 38 primary comparisons added. Exact 2.4.11(3) source/process and prohibited bases, three-type physical/composition boundaries, FCS 06.7 additives, processing-aid and microbiology non-transfer controls, cereal/input contaminants, mandatory nutrition, allergens, label/pack/method and SKU HOLD controls are documented in PMSV-R703-Product-343-Malt-Extract-Audit.md.
 
 ## R702 • Product 342 — Malt Based Foods (Malt Food) (internal checkpoint 345), FULL CATALOGUE AUDIT COMPLETED
 
