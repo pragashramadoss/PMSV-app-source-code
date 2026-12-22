@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R711 · 23 December 2026 (Product 351 Meat sausages – Smoked full catalogue audit)
+R712 · 23 December 2026 (Product 352 Milk fat full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R711.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R712.html.gz and open the HTML.
 
-Current status: use PMSV-R711-Unique-Product-Tracker.csv and PMSV-R711-Audit-Full.csv; Product 351 (checkpoint 354) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test711.cjs for regression testing.
+Current status: use PMSV-R712-Unique-Product-Tracker.csv and PMSV-R712-Audit-Full.csv; Product 352 (checkpoint 355) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test712.cjs for regression testing.
 
-Live R711 status: 351/700 distinct audited products (50.14%), 354/703 completed checkpoints, 349 remaining. Next Product 352 Milk fat (checkpoint 355). SKU remains NOT APPROVED/HOLD.
+Live R712 status: 352/700 distinct audited products (50.29%), 355/703 completed checkpoints, 348 remaining. Next Product 353 Milk Powders and Cream Powder (checkpoint 356). SKU remains NOT APPROVED/HOLD.
+
+## R712 • Product 352 — Milk fat (internal checkpoint 355), FULL CATALOGUE AUDIT COMPLETED
+
+20 gap controls and 61 primary comparisons added. The ordinary Milk fat / Butter Oil identity, inclusive composition limits, exact additive route and group ceiling, ghee/draft non-transfer, no-direct-microbiology-row conclusion, contaminants/residues, fat-specific nutrition, current/future labels and SKU HOLD controls are documented in PMSV-R712-Product-352-Milk-Fat-Audit.md.
 
 ## R711 • Product 351 — Meat sausages – Smoked (internal checkpoint 354), FULL CATALOGUE AUDIT COMPLETED
 
