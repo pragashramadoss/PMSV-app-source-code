@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R712 · 23 December 2026 (Product 352 Milk fat full catalogue audit)
+R713 · 23 December 2026 (Product 353 Milk Powders and Cream Powder full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R712.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R713.html.gz and open the HTML.
 
-Current status: use PMSV-R712-Unique-Product-Tracker.csv and PMSV-R712-Audit-Full.csv; Product 352 (checkpoint 355) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test712.cjs for regression testing.
+Current status: use PMSV-R713-Unique-Product-Tracker.csv and PMSV-R713-Audit-Full.csv; Product 353 (checkpoint 356) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test713.cjs for regression testing.
 
-Live R712 status: 352/700 distinct audited products (50.29%), 355/703 completed checkpoints, 348 remaining. Next Product 353 Milk Powders and Cream Powder (checkpoint 356). SKU remains NOT APPROVED/HOLD.
+Live R713 status: 353/700 distinct audited products (50.43%), 356/703 completed checkpoints, 347 remaining. Next Product 354 Milk Protein Concentrate (checkpoint 357). SKU remains NOT APPROVED/HOLD.
+
+## R713 • Product 353 — Milk Powders and Cream Powder (internal checkpoint 356), FULL CATALOGUE AUDIT COMPLETED
+
+22 gap controls and 65 primary comparisons added. Four exact powder variants, strict composition boundaries, exact current additives, five-unit microbiology, variant-specific contaminants, as-sold nutrition, label/method/draft separation and SKU HOLD are documented in PMSV-R713-Product-353-Milk-Powders-and-Cream-Powder-Audit.md.
 
 ## R712 • Product 352 — Milk fat (internal checkpoint 355), FULL CATALOGUE AUDIT COMPLETED
 
