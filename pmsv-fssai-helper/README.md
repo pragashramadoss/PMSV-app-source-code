@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R696 · 22 December 2026 (Product 336 Macaroni Products (Pasta Products) full catalogue audit)
+R697 · 22 December 2026 (Product 337 Mace (Jaipatri) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R696.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R697.html.gz and open the HTML.
 
-Current status: use PMSV-R696-Unique-Product-Tracker.csv and PMSV-R696-Audit-Full.csv; Product 336 (checkpoint 339) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test696.cjs for regression testing.
+Current status: use PMSV-R697-Unique-Product-Tracker.csv and PMSV-R697-Audit-Full.csv; Product 337 (checkpoint 340) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test697.cjs for regression testing.
 
-Live R696 status: 336/700 distinct audited products (48.00%), 339/703 completed checkpoints, 364 remaining. Next Product 337 Mace (Jaipatri) (checkpoint 340). SKU remains NOT APPROVED/HOLD.
+Live R697 status: 337/700 distinct audited products (48.14%), 340/703 completed checkpoints, 363 remaining. Next Product 338 Maida (Refined Wheat Flour) (checkpoint 341). SKU remains NOT APPROVED/HOLD.
+
+## R697 • Product 337 — Mace (Jaipatri) (internal checkpoint 340), FULL CATALOGUE AUDIT COMPLETED
+
+12 gap controls and 48 primary comparisons added. Current Chapter 2.9 Version 4 whole/powder identity and composition, all seven Appendix B spice criteria, Appendix A polysorbates/sulphites, CTR metals/aflatoxins/saffrole, exact nutrition exemption, label, treatment, pack/method and SKU HOLD controls are documented in PMSV-R697-Product-337-Mace-Jaipatri-Audit.md.
 
 ## R696 • Product 336 — Macaroni Products (Pasta Products) (internal checkpoint 339), FULL CATALOGUE AUDIT COMPLETED
 
