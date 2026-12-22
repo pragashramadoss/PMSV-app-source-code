@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R698 · 22 December 2026 (Product 338 Maida (Refined Wheat Flour) full catalogue audit)
+R699 · 22 December 2026 (Product 339 Maize full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R698.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R699.html.gz and open the HTML.
 
-Current status: use PMSV-R698-Unique-Product-Tracker.csv and PMSV-R698-Audit-Full.csv; Product 338 (checkpoint 341) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test698.cjs for regression testing.
+Current status: use PMSV-R699-Unique-Product-Tracker.csv and PMSV-R699-Audit-Full.csv; Product 339 (checkpoint 342) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test699.cjs for regression testing.
 
-Live R698 status: 338/700 distinct audited products (48.29%), 341/703 completed checkpoints, 362 remaining. Next Product 339 Maize (checkpoint 342). SKU remains NOT APPROVED/HOLD.
+Live R699 status: 339/700 distinct audited products (48.43%), 342/703 completed checkpoints, 361 remaining. Next Product 340 MAIZE STARCH (checkpoint 343). SKU remains NOT APPROVED/HOLD.
+
+## R699 • Product 339 — Maize (internal checkpoint 342), FULL CATALOGUE AUDIT COMPLETED
+
+13 gap controls and 35 primary comparisons added. Whole-grain identity, every individual and combined 2.4.6 limit, zero-additive FCS 06.1 rule, dry-kernel microbiology non-transfer, maize toxins/residues, exact nutrition exemption, label, claims, pack/method and SKU HOLD controls are documented in PMSV-R699-Product-339-Maize-Audit.md.
 
 ## R698 • Product 338 — Maida (Refined Wheat Flour) (internal checkpoint 341), FULL CATALOGUE AUDIT COMPLETED
 
