@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R701 · 22 December 2026 (Product 341 Malai full catalogue audit)
+R702 · 22 December 2026 (Product 342 Malt Based Foods (Malt Food) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R701.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R702.html.gz and open the HTML.
 
-Current status: use PMSV-R701-Unique-Product-Tracker.csv and PMSV-R701-Audit-Full.csv; Product 341 (checkpoint 344) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test701.cjs for regression testing.
+Current status: use PMSV-R702-Unique-Product-Tracker.csv and PMSV-R702-Audit-Full.csv; Product 342 (checkpoint 345) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test702.cjs for regression testing.
 
-Live R701 status: 341/700 distinct audited products (48.71%), 344/703 completed checkpoints, 359 remaining. Next Product 342 Malt Based Foods(Malt Food) (checkpoint 345). SKU remains NOT APPROVED/HOLD.
+Live R702 status: 342/700 distinct audited products (48.86%), 345/703 completed checkpoints, 358 remaining. Next Product 343 Malt Extract (checkpoint 346). SKU remains NOT APPROVED/HOLD.
+
+## R702 • Product 342 — Malt Based Foods (Malt Food) (internal checkpoint 345), FULL CATALOGUE AUDIT COMPLETED
+
+14 gap controls and 45 primary comparisons added. Exact 2.4.11(2) identity/process and raw-grain quality, five composition limits, direct microbiology, FCS 06.7 additives, cereal/input contaminants, mandatory nutrition, allergens/nutrient additions, label/pack/method and SKU HOLD controls are documented in PMSV-R702-Product-342-Malt-Based-Foods-Malt-Food-Audit.md.
 
 ## R701 • Product 341 — Malai (internal checkpoint 344), FULL CATALOGUE AUDIT COMPLETED
 
