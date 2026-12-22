@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R694 · 22 December 2026 (Product 334 Lozenges full catalogue audit)
+R695 · 22 December 2026 (Product 335 Macaroni Products (Instant noodle) full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R694.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R695.html.gz and open the HTML.
 
-Current status: use PMSV-R694-Unique-Product-Tracker.csv and PMSV-R694-Audit-Full.csv; Product 334 (checkpoint 337) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test694.cjs for regression testing.
+Current status: use PMSV-R695-Unique-Product-Tracker.csv and PMSV-R695-Audit-Full.csv; Product 335 (checkpoint 338) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test695.cjs for regression testing.
 
-Live R694 status: 334/700 distinct audited products (47.71%), 337/703 completed checkpoints, 366 remaining. Next Product 335 Macaroni Products (Instant noodle) (checkpoint 338). SKU remains NOT APPROVED/HOLD.
+Live R695 status: 335/700 distinct audited products (47.86%), 338/703 completed checkpoints, 365 remaining. Next Product 336 Macaroni Products (Pasta Products) (checkpoint 339). SKU remains NOT APPROVED/HOLD.
+
+## R695 • Product 335 — Macaroni Products (Instant noodle) (internal checkpoint 338), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 55 primary comparisons added. Current 2.4.10(2) identity, noodle-block/seasoning split, fried/non-fried composition, exact Appendix A 06.4.3 additions, Table 9 microbiology, oil/TPC/trans-fat, mycotoxin, nutrition, allergen, pack/method and SKU HOLD controls are documented in PMSV-R695-Product-335-Macaroni-Products-Instant-Noodle-Audit.md.
 
 ## R694 • Product 334 — Lozenges (internal checkpoint 337), FULL CATALOGUE AUDIT COMPLETED
 
