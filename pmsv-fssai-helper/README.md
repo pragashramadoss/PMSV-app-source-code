@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R699 · 22 December 2026 (Product 339 Maize full catalogue audit)
+R700 · 22 December 2026 (Product 340 MAIZE STARCH full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R699.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R700.html.gz and open the HTML.
 
-Current status: use PMSV-R699-Unique-Product-Tracker.csv and PMSV-R699-Audit-Full.csv; Product 339 (checkpoint 342) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test699.cjs for regression testing.
+Current status: use PMSV-R700-Unique-Product-Tracker.csv and PMSV-R700-Audit-Full.csv; Product 340 (checkpoint 343) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test700.cjs for regression testing.
 
-Live R699 status: 339/700 distinct audited products (48.43%), 342/703 completed checkpoints, 361 remaining. Next Product 340 MAIZE STARCH (checkpoint 343). SKU remains NOT APPROVED/HOLD.
+Live R700 status: 340/700 distinct audited products (48.57%), 343/703 completed checkpoints, 360 remaining. Next Product 341 Malai (checkpoint 344). SKU remains NOT APPROVED/HOLD.
+
+## R700 • Product 340 — MAIZE STARCH (internal checkpoint 343), FULL CATALOGUE AUDIT COMPLETED
+
+14 gap controls and 40 primary comparisons added. Exact 2.4.7 identity and all eight composition limits, product-specific sulphite permission and tighter SO2 ceiling, dry-starch microbiology non-transfer, cereal contaminants, mandatory retail nutrition, sulphite allergen, label, pack/method and SKU HOLD controls are documented in PMSV-R700-Product-340-Maize-Starch-Audit.md.
 
 ## R699 • Product 339 — Maize (internal checkpoint 342), FULL CATALOGUE AUDIT COMPLETED
 
