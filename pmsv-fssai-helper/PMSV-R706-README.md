@@ -1,0 +1,126 @@
+# PMSV FSSAI Product Helper
+R706 · 22 December 2026 (Product 346 Marinated Meat Products - Whole Pieces or Cuts full catalogue audit)
+
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R706.html.gz and open the HTML.
+
+Current status: use PMSV-R706-Unique-Product-Tracker.csv and PMSV-R706-Audit-Full.csv; Product 346 (checkpoint 349) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test706.cjs for regression testing.
+
+Live R706 status: 346/700 distinct audited products (49.43%), 349/703 completed checkpoints, 354 remaining. Next Product 347 Marinated Meat Products – Comminuted (checkpoint 350). SKU remains NOT APPROVED/HOLD.
+
+## R706 • Product 346 — Marinated Meat Products - Whole Pieces or Cuts (internal checkpoint 349), FULL CATALOGUE AUDIT COMPLETED
+
+15 gap controls and 44 primary comparisons added. Exact 2.5.2(12) whole-cut identity and marination, the inherited 8.2 plus direct 8.2.1 additive hierarchy, Table 5 raw-marinated criteria, chilled/frozen boundaries, effective species/tissue residue controls, mandatory nutrition, allergens, labels, pack/method and SKU HOLD controls are documented in PMSV-R706-Product-346-Marinated-Meat-Products-Whole-Pieces-or-Cuts-Audit.md.
+
+## R705 • Product 345 — Mango Chutney (internal checkpoint 348), FULL CATALOGUE AUDIT COMPLETED
+
+13 gap controls and 52 primary comparisons added. Exact 2.3.42 identity/composition/fill, the full 04.1.2.6 additive matrix, current process-route microbiology, metals/residues/mycotoxins, mandatory nutrition, allergens, label/pack/method and SKU HOLD controls are documented in PMSV-R705-Product-345-Mango-Chutney-Audit.md.
+
+## R704 • Product 344 — Malted Milk Food (internal checkpoint 347), FULL CATALOGUE AUDIT COMPLETED
+
+14 gap controls and 44 primary comparisons added. Exact 2.4.11(1) identity/process, cocoa/non-cocoa composition, prohibited ingredient/additive routes, direct and Appendix B microbiology, mixed-food/cereal/milk contaminant matrices, mandatory nutrition, allergens, label/pack/method and SKU HOLD controls are documented in PMSV-R704-Product-344-Malted-Milk-Food-Audit.md.
+
+## R703 • Product 343 — Malt Extract (internal checkpoint 346), FULL CATALOGUE AUDIT COMPLETED
+
+13 gap controls and 38 primary comparisons added. Exact 2.4.11(3) source/process and prohibited bases, three-type physical/composition boundaries, FCS 06.7 additives, processing-aid and microbiology non-transfer controls, cereal/input contaminants, mandatory nutrition, allergens, label/pack/method and SKU HOLD controls are documented in PMSV-R703-Product-343-Malt-Extract-Audit.md.
+
+## R702 • Product 342 — Malt Based Foods (Malt Food) (internal checkpoint 345), FULL CATALOGUE AUDIT COMPLETED
+
+14 gap controls and 45 primary comparisons added. Exact 2.4.11(2) identity/process and raw-grain quality, five composition limits, direct microbiology, FCS 06.7 additives, cereal/input contaminants, mandatory nutrition, allergens/nutrient additions, label/pack/method and SKU HOLD controls are documented in PMSV-R702-Product-342-Malt-Based-Foods-Malt-Food-Audit.md.
+
+## R701 • Product 341 — Malai (internal checkpoint 344), FULL CATALOGUE AUDIT COMPLETED
+
+13 gap controls and 40 primary comparisons added. Exact 2.1.7 identity/process, milk-fat and acidity limits, 01.4.1 additives, qualified Appendix B sampling plans, milk-chain contaminants, mandatory nutrition, allergen, label, cold-chain/method and SKU HOLD controls are documented in PMSV-R701-Product-341-Malai-Audit.md.
+
+## R700 • Product 340 — MAIZE STARCH (internal checkpoint 343), FULL CATALOGUE AUDIT COMPLETED
+
+14 gap controls and 40 primary comparisons added. Exact 2.4.7 identity and all eight composition limits, product-specific sulphite permission and tighter SO2 ceiling, dry-starch microbiology non-transfer, cereal contaminants, mandatory retail nutrition, sulphite allergen, label, pack/method and SKU HOLD controls are documented in PMSV-R700-Product-340-Maize-Starch-Audit.md.
+
+## R699 • Product 339 — Maize (internal checkpoint 342), FULL CATALOGUE AUDIT COMPLETED
+
+13 gap controls and 35 primary comparisons added. Whole-grain identity, every individual and combined 2.4.6 limit, zero-additive FCS 06.1 rule, dry-kernel microbiology non-transfer, maize toxins/residues, exact nutrition exemption, label, claims, pack/method and SKU HOLD controls are documented in PMSV-R699-Product-339-Maize-Audit.md.
+
+## R698 • Product 338 — Maida (Refined Wheat Flour) (internal checkpoint 341), FULL CATALOGUE AUDIT COMPLETED
+
+16 gap controls and 70 primary comparisons added. All three 2.4.2 routes, exact 06.2.1 additive ceilings, plain-flour microbiology non-invention, cereal toxin/residue controls, conditional fortified-Maida sources/ranges/warnings, exact nutrition exemption, allergens, label, pack/method and SKU HOLD controls are documented in PMSV-R698-Product-338-Maida-Refined-Wheat-Flour-Audit.md.
+
+## R697 • Product 337 — Mace (Jaipatri) (internal checkpoint 340), FULL CATALOGUE AUDIT COMPLETED
+
+12 gap controls and 48 primary comparisons added. Current Chapter 2.9 Version 4 whole/powder identity and composition, all seven Appendix B spice criteria, Appendix A polysorbates/sulphites, CTR metals/aflatoxins/saffrole, exact nutrition exemption, label, treatment, pack/method and SKU HOLD controls are documented in PMSV-R697-Product-337-Mace-Jaipatri-Audit.md.
+
+## R696 • Product 336 — Macaroni Products (Pasta Products) (internal checkpoint 339), FULL CATALOGUE AUDIT COMPLETED
+
+11 gap controls and 54 primary comparisons added. Current Chapter 2.4 Version 4 dried-route identity, exact composition, Appendix A notes 211/256, Table 9 microbiology, contaminant matrices, nutrition, allergen, pack/method and SKU HOLD controls are documented in PMSV-R696-Product-336-Macaroni-Products-Pasta-Products-Audit.md. R695 source-version text is corrected without changing its numeric instant-noodle limits.
+
+## R695 • Product 335 — Macaroni Products (Instant noodle) (internal checkpoint 338), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 55 primary comparisons added. Current 2.4.10(2) identity, noodle-block/seasoning split, fried/non-fried composition, exact Appendix A 06.4.3 additions, Table 9 microbiology, oil/TPC/trans-fat, mycotoxin, nutrition, allergen, pack/method and SKU HOLD controls are documented in PMSV-R695-Product-335-Macaroni-Products-Instant-Noodle-Audit.md.
+
+## R694 • Product 334 — Lozenges (internal checkpoint 337), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 50 primary comparisons added. Current 2.7.2 cold-mixed identity, alternate sucrose/artificial-only routes, exact ash/isomaltulose and Appendix A 05.2.1 additive boundaries, non-invented microbiology, generic-versus-hard-boiled CTR distinction, mandatory nutrition, sweetener/polyol/allergen/pack/method controls and SKU HOLD are documented in PMSV-R694-Product-334-Lozenges-Audit.md.
+
+## R693 • Product 333 — Low Lactose or Lactose Free Milk (internal checkpoint 336), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 50 primary comparisons added. Current 2.1.2(1)(d) identity, strict lactose thresholds, all parent-class fat/SNF routes, lactase processing-aid evidence, heat-route microbiology, sodium/urea and milk contaminants, mandatory nutrition, identity/allergen/pack/method controls and SKU HOLD are documented in PMSV-R693-Product-333-Low-Lactose-or-Lactose-Free-Milk-Audit.md.
+
+## R692 • Product 332 — Live and Raw Bivalve Molluscs (internal checkpoint 335), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 56 primary comparisons added. Current 2.6.1(18) live/raw scope, approved harvest/purification, vitality and exact defect limits, non-transferred additive route, distinct Appendix B plans, metals/PCB/melamine and five marine-biotoxin limits, nutrition/label/pack/method controls and SKU HOLD are documented in PMSV-R692-Product-332-Live-and-Raw-Bivalve-Molluscs-Audit.md.
+
+## R691 • Product 331 — Liquid Egg Products (internal checkpoint 334), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 49 primary comparisons added. FSSR 2.5.3(4) species/process, three composition routes, cold-chain, extraneous/acid indices, current Appendix A permissions, separate Table 8A process-hygiene and Table 8B food-safety plans, current egg residue evidence, nutrition/label/pack controls and SKU HOLD are documented in PMSV-R691-Product-331-Liquid-Egg-Products-Audit.md.
+
+## R690 • Product 330 — Liqueur or cordial or apertifs (internal checkpoint 333), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 60 primary comparisons added. Regulation 2.7 identity, alcoholic/non-alcoholic route collision, Table 1 column 10, declared-strength tolerances, manufacturer-only bulk exception, current Appendix A permissions versus draft Indigotine, direct and ingredient contaminants, microbiological non-transfer, alcohol-specific nutrition/label/warning/expiry/standard-drink controls and SKU HOLD are documented in PMSV-R690-Product-330-Liqueur-Cordial-Aperitif-Audit.md.
+
+## R689 • Product 329 — Lactose free infant milk substitutes (checkpoint 332), FULL CATALOGUE AUDIT COMPLETED
+
+9 gap controls and 60 primary comparisons added. Regulation 14 identity/source routes, infant versus follow-up nutrient baselines, lactose and vegetable-oil-fat limits, the current sucrose/fructose rule versus the October 2026 draft, nutrient carriers, Appendix B infant-milk-substitute sampling plans, direct and ingredient contaminants, exact medical-use labels, general infant labelling, IMS Act controls and SKU HOLD are documented in PMSV-R689-Product-329-Lactose-Free-Infant-Milk-Substitutes-Audit.md.
+
+## R688 • Product 328 — Khoa Based Sweets (checkpoint 331), FULL CATALOGUE AUDIT COMPLETED
+
+8 gap controls and 38 primary comparisons added. Category 18/proprietary licensing routes, Khoa-input versus finished-sweet composition, Appendix A 1.7 additive limits and exclusions, Appendix B row 14 microbiology, foods-not-specified and base-ingredient contaminant routes, loose/pre-packaged label duties, nutrition, allergens, packaging, shelf life, claims and SKU HOLD are documented in PMSV-R688-Product-328-Khoa-Based-Sweets-Audit.md.
+
+## R687 • Product 327 — Khoa (checkpoint 330), FULL CATALOGUE AUDIT COMPLETED
+
+7 gap controls and 26 primary rule/limit comparisons added. Current 27% fat-DM composition, extracted-fat ghee indices, exact FCS 1.3.1 additive routes, Appendix B row 14 sampling plans, effective 1 December 2026 CTR treatment, contaminant/residue, nutrition, cold-chain/packaging and label/release holds are documented in PMSV-R687-Product-327-Khoa-Audit.md.
+
+## R686 • Product 326 — Khandsari Sugar (checkpoint 329), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 15 primary rule/limit comparisons added. Desi/Sulphur composition and additive routes, source-unit conductivity control, separate sulphated-ash lead classification, contaminant/residue, microbiology, nutrition, packaging and label/release holds are documented in PMSV-R686-Product-326-Khandsari-Sugar-Audit.md.
+
+## R685 • Product 325 — Kangra Tea (checkpoint 328), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 10 primary rule/limit comparisons added. The current 125 mg/kg iron ceiling controls; the older method interpretation table is explicitly non-relaxing and actual laboratory reporting remains SKU HOLD. Dedicated identity, composition, flavour/additive, contaminant, microbiology, labelling and release-HOLD controls are documented in PMSV-R685-Product-325-Kangra-Tea-Audit.md.
+
+## R684 • Product 324 — Jowar Flour (Sorghum Flour) (checkpoint 327), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 7 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R684-Product-324-Jowar-Flour-Sorghum-Flour-Audit.md.
+
+## R683 • Product 323 — Jams, Fruit Jellies and Marmalades (checkpoint 326), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 16 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R683-Product-323-Jams-Fruit-Jellies-and-Marmalades-Audit.md.
+
+## R682 • Product 322 — Iron Fortified Iodized Salt (double Fortified salt) (checkpoint 325), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 14 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R682-Product-322-Iron-Fortified-Iodized-Salt-double-Fortified-salt-Audit.md.
+
+## R681 • Product 321 — Interesterified vegetable fat/Oil (checkpoint 324), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 8 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R681-Product-321-Interesterified-vegetable-fat-Oil-Audit.md.
+
+## R680 • Product 320 — Instant Tea in Solid Form (checkpoint 323), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 4 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R680-Product-320-Instant-Tea-in-Solid-Form-Audit.md.
+
+## R679 • Product 319 — Infant Milk Food (checkpoint 322), FULL CATALOGUE AUDIT COMPLETED
+
+6 gap controls and 57 primary rule/limit comparisons added. Dedicated identity, nutrition, additive, microbiology, contaminant, labelling and release-HOLD controls are documented in PMSV-R679-Product-319-Infant-Milk-Food-Audit.md.
+## R678 — Product 318 Infant formula
+
+- Full catalogue audit completed at checkpoint 321; SKU release remains HOLD / NOT APPROVED.
+- Progress: 318/700 unique products; 321/703 checkpoints; 382 open.
+- Source: https://www.fssai.gov.in/upload/uploadfiles/files/Comp_IFR_VERSION-II_04_01_2024.pdf#page=7
+- Corrected gaps: 6; added limit comparisons: 56.
