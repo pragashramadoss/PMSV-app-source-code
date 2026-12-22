@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R692 · 22 December 2026 (Product 332 Live and Raw Bivalve Molluscs full catalogue audit)
+R693 · 22 December 2026 (Product 333 Low Lactose or Lactose Free Milk full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R692.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R693.html.gz and open the HTML.
 
-Current status: use PMSV-R692-Unique-Product-Tracker.csv and PMSV-R692-Audit-Full.csv; Product 332 (checkpoint 335) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test692.cjs for regression testing.
+Current status: use PMSV-R693-Unique-Product-Tracker.csv and PMSV-R693-Audit-Full.csv; Product 333 (checkpoint 336) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test693.cjs for regression testing.
 
-Live R692 status: 332/700 distinct audited products (47.43%), 335/703 completed checkpoints, 368 remaining. Next Product 333 Low Lactose or Lactose free milk (checkpoint 336). SKU remains NOT APPROVED/HOLD.
+Live R693 status: 333/700 distinct audited products (47.57%), 336/703 completed checkpoints, 367 remaining. Next Product 334 Lozenges (checkpoint 337). SKU remains NOT APPROVED/HOLD.
+
+## R693 • Product 333 — Low Lactose or Lactose Free Milk (internal checkpoint 336), FULL CATALOGUE AUDIT COMPLETED
+
+10 gap controls and 50 primary comparisons added. Current 2.1.2(1)(d) identity, strict lactose thresholds, all parent-class fat/SNF routes, lactase processing-aid evidence, heat-route microbiology, sodium/urea and milk contaminants, mandatory nutrition, identity/allergen/pack/method controls and SKU HOLD are documented in PMSV-R693-Product-333-Low-Lactose-or-Lactose-Free-Milk-Audit.md.
 
 ## R692 • Product 332 — Live and Raw Bivalve Molluscs (internal checkpoint 335), FULL CATALOGUE AUDIT COMPLETED
 
