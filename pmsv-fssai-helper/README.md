@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R707 · 22 December 2026 (Product 347 Marinated Meat Products – Comminuted full catalogue audit)
+R708 · 22 December 2026 (Product 348 Meat sausages - Fresh full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R707.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R708.html.gz and open the HTML.
 
-Current status: use PMSV-R707-Unique-Product-Tracker.csv and PMSV-R707-Audit-Full.csv; Product 347 (checkpoint 350) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test707.cjs for regression testing.
+Current status: use PMSV-R708-Unique-Product-Tracker.csv and PMSV-R708-Audit-Full.csv; Product 348 (checkpoint 351) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test708.cjs for regression testing.
 
-Live R707 status: 347/700 distinct audited products (49.57%), 350/703 completed checkpoints, 353 remaining. Next Product 348 Meat sausages - Fresh (checkpoint 351). SKU remains NOT APPROVED/HOLD.
+Live R708 status: 348/700 distinct audited products (49.71%), 351/703 completed checkpoints, 352 remaining. Next Product 349 Meat sausages – Cooked (checkpoint 352). SKU remains NOT APPROVED/HOLD.
+
+## R708 • Product 348 — Meat sausages - Fresh (internal checkpoint 351), FULL CATALOGUE AUDIT COMPLETED
+
+18 gap controls and 55 primary comparisons added. The new 2.5.2(2A) sausage standard and 2026 compliance directions, fresh/raw identity, 50/65/3 composition, mincing/stuffing/casing, 4 C within 12 h and -18 C cold chain, 8.3 plus 8.3.1 additive hierarchy, Table 5 row 3 microbiology, residue, nutrition, labelling and SKU HOLD controls are documented in PMSV-R708-Product-348-Meat-Sausages-Fresh-Audit.md.
 
 ## R707 • Product 347 — Marinated Meat Products – Comminuted (internal checkpoint 350), FULL CATALOGUE AUDIT COMPLETED
 
