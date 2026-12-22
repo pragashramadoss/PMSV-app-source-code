@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R706 · 22 December 2026 (Product 346 Marinated Meat Products - Whole Pieces or Cuts full catalogue audit)
+R707 · 22 December 2026 (Product 347 Marinated Meat Products – Comminuted full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R706.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R707.html.gz and open the HTML.
 
-Current status: use PMSV-R706-Unique-Product-Tracker.csv and PMSV-R706-Audit-Full.csv; Product 346 (checkpoint 349) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test706.cjs for regression testing.
+Current status: use PMSV-R707-Unique-Product-Tracker.csv and PMSV-R707-Audit-Full.csv; Product 347 (checkpoint 350) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test707.cjs for regression testing.
 
-Live R706 status: 346/700 distinct audited products (49.43%), 349/703 completed checkpoints, 354 remaining. Next Product 347 Marinated Meat Products – Comminuted (checkpoint 350). SKU remains NOT APPROVED/HOLD.
+Live R707 status: 347/700 distinct audited products (49.57%), 350/703 completed checkpoints, 353 remaining. Next Product 348 Meat sausages - Fresh (checkpoint 351). SKU remains NOT APPROVED/HOLD.
+
+## R707 • Product 347 — Marinated Meat Products – Comminuted (internal checkpoint 350), FULL CATALOGUE AUDIT COMPLETED
+
+16 gap controls and 47 primary comparisons added. The 2.5.2(12) comminuted identity, 8.3 parent plus direct 8.3.1 additive hierarchy, nitrite notes, Table 5 raw-marinated criteria, chilled/frozen boundaries, effective species/tissue residue controls, mandatory nutrition, allergens, labels, pack/method and SKU HOLD controls are documented in PMSV-R707-Product-347-Marinated-Meat-Products-Comminuted-Audit.md.
 
 ## R706 • Product 346 — Marinated Meat Products - Whole Pieces or Cuts (internal checkpoint 349), FULL CATALOGUE AUDIT COMPLETED
 
