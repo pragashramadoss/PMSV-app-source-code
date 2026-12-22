@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R700 · 22 December 2026 (Product 340 MAIZE STARCH full catalogue audit)
+R701 · 22 December 2026 (Product 341 Malai full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R700.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R701.html.gz and open the HTML.
 
-Current status: use PMSV-R700-Unique-Product-Tracker.csv and PMSV-R700-Audit-Full.csv; Product 340 (checkpoint 343) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test700.cjs for regression testing.
+Current status: use PMSV-R701-Unique-Product-Tracker.csv and PMSV-R701-Audit-Full.csv; Product 341 (checkpoint 344) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test701.cjs for regression testing.
 
-Live R700 status: 340/700 distinct audited products (48.57%), 343/703 completed checkpoints, 360 remaining. Next Product 341 Malai (checkpoint 344). SKU remains NOT APPROVED/HOLD.
+Live R701 status: 341/700 distinct audited products (48.71%), 344/703 completed checkpoints, 359 remaining. Next Product 342 Malt Based Foods(Malt Food) (checkpoint 345). SKU remains NOT APPROVED/HOLD.
+
+## R701 • Product 341 — Malai (internal checkpoint 344), FULL CATALOGUE AUDIT COMPLETED
+
+13 gap controls and 40 primary comparisons added. Exact 2.1.7 identity/process, milk-fat and acidity limits, 01.4.1 additives, qualified Appendix B sampling plans, milk-chain contaminants, mandatory nutrition, allergen, label, cold-chain/method and SKU HOLD controls are documented in PMSV-R701-Product-341-Malai-Audit.md.
 
 ## R700 • Product 340 — MAIZE STARCH (internal checkpoint 343), FULL CATALOGUE AUDIT COMPLETED
 
