@@ -1,7 +1,7 @@
 # PMSV FSSAI Product Helper
 R724 · 23 December 2026 (Product 364 Mozzarella Cheese full catalogue audit)
 
-Open index.html. The public branch launcher reconstructs the byte-exact gzip from the versioned `.part-*` files listed in `PMSV-FSSAI-Product-Helper-R722.html.gz.parts.json`, then decompresses it in the browser. The full uncompressed and single-file gzip builds are retained in the verified build/Library workflow. The cumulative comparison and trace logs are stored losslessly as `.csv.gz`; `test722.cjs` expands the compressed full regression suite.
+Open index.html. The public branch launcher reconstructs the byte-exact gzip from the versioned `.part-*` files listed in `PMSV-FSSAI-Product-Helper-R724.html.gz.parts.json`, then decompresses it in the browser. The full uncompressed and single-file gzip builds are retained in the verified build/Library workflow. The cumulative comparison and trace logs are stored losslessly as `.csv.gz`; `test724.cjs` expands the compressed full regression suite.
 
 Current status: use PMSV-R724-Unique-Product-Tracker.csv and PMSV-R724-Audit-Full.csv; Product 364 (checkpoint 367) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test724.cjs for regression testing.
 
