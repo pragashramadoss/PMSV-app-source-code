@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R718 · 23 December 2026 (Product 358 Mixed Milk full catalogue audit)
+R719 · 23 December 2026 (Product 359 Mixed Millet Flour full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R718.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R719.html.gz and open the HTML.
 
-Current status: use PMSV-R718-Unique-Product-Tracker.csv and PMSV-R718-Audit-Full.csv; Product 358 (checkpoint 361) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test718.cjs for regression testing.
+Current status: use PMSV-R719-Unique-Product-Tracker.csv and PMSV-R719-Audit-Full.csv; Product 359 (checkpoint 362) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test719.cjs for regression testing.
 
-Live R718 status: 358/700 distinct audited products (51.14%), 361/703 completed checkpoints, 342 remaining. Next Product 359 Mixed Millet Flour (checkpoint 362). SKU remains NOT APPROVED/HOLD.
+Live R719 status: 359/700 distinct audited products (51.29%), 362/703 completed checkpoints, 341 remaining. Next Product 360 Flavoring premix (checkpoint 363). SKU remains NOT APPROVED/HOLD.
+
+## R719 • Product 359 — Mixed Millet Flour (internal checkpoint 362), FULL CATALOGUE AUDIT COMPLETED
+
+27 gap controls and 50 primary comparisons added. Eleven-species blend identity, seven operative limits, direction chronology, current versus draft additives, no-row microbiology, formula-specific CTR routes, nutrition/labels, gluten-free claim, pack/storage, methods and release separation are documented in PMSV-R719-Product-359-Mixed-Millet-Flour-Audit.md.
 
 ## R718 • Product 358 — Mixed Milk (internal checkpoint 361), FULL CATALOGUE AUDIT COMPLETED
 
