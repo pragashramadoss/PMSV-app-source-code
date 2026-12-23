@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R719 · 23 December 2026 (Product 359 Mixed Millet Flour full catalogue audit)
+R720 · 23 December 2026 (Product 360 Flavoring premix full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R719.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R720.html.gz and open the HTML.
 
-Current status: use PMSV-R719-Unique-Product-Tracker.csv and PMSV-R719-Audit-Full.csv; Product 359 (checkpoint 362) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test719.cjs for regression testing.
+Current status: use PMSV-R720-Unique-Product-Tracker.csv and PMSV-R720-Audit-Full.csv; Product 360 (checkpoint 363) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test720.cjs for regression testing.
 
-Live R719 status: 359/700 distinct audited products (51.29%), 362/703 completed checkpoints, 341 remaining. Next Product 360 Flavoring premix (checkpoint 363). SKU remains NOT APPROVED/HOLD.
+Live R720 status: 360/700 distinct audited products (51.43%), 363/703 completed checkpoints, 340 remaining. Next Product 361 Food additive premix (checkpoint 364). SKU remains NOT APPROVED/HOLD.
+
+## R720 • Product 360 — Flavoring premix (internal checkpoint 363), FULL CATALOGUE AUDIT COMPLETED
+
+30 gap controls and 52 primary comparisons added. FCS 99.3 intermediary scope, flavour classes, prohibited substances/solvents, auxiliary additives and powder INS 551 boundary, destination carry-over, no-row microbiology, flavouring contaminants, nutrition/claim route, special B2B labels, pack, methods and release separation are documented in PMSV-R720-Product-360-Flavoring-Premix-Audit.md.
 
 ## R719 • Product 359 — Mixed Millet Flour (internal checkpoint 362), FULL CATALOGUE AUDIT COMPLETED
 
