@@ -2209,3 +2209,28 @@
 357 Mixed Masala,Actual allergens could be omitted,2.9.20 / Appendix A / Appendix B / CTR / labelling,Added formula-specific allergen and sulfite checks,Allergen regression
 357 Mixed Masala,Future July 2027 rules could be imposed early,2.9.20 / Appendix A / Appendix B / CTR / labelling,Separated operative and future labelling,Effective-date regression
 357 Mixed Masala,Catalogue completion could imply SKU approval or inflate unique progress,2.9.20 / Appendix A / Appendix B / CTR / labelling,Kept SKU HOLD and 357/700 unique progress,Release invariant
+358 Mixed Milk,Open placeholder could be mistaken for a full audit,2.1.2 / Appendix A / Appendix B / CTR / labelling,Completed Product 358 while retaining SKU HOLD,Queue invariant
+358 Mixed Milk,Mixed Milk could be confused with Standardized Milk,2.1.2 / Appendix A / Appendix B / CTR / labelling,Required a combination of at least two species-identified milks,Identity regression
+358 Mixed Milk,Species source or colostrum exclusion could be omitted,2.1.2 / Appendix A / Appendix B / CTR / labelling,Added exact species and milk-definition gates,Identity regression
+358 Mixed Milk,Fat and SNF could be assessed as a combined total,2.1.2 / Appendix A / Appendix B / CTR / labelling,Implemented independent 4.5% and 8.5% minima,Composition regression
+358 Mixed Milk,Sodium could be compared on the wrong basis,2.1.2 / Appendix A / Appendix B / CTR / labelling,Implemented 650 mg/100 g SNF basis,Composition regression
+358 Mixed Milk,Urea limit could be omitted,2.1.2 / Appendix A / Appendix B / CTR / labelling,Implemented total urea <=700 ppm,Contaminant regression
+358 Mixed Milk,Heat processes could share one validation,2.1.2 / Appendix A / Appendix B / CTR / labelling,"Separated raw, pasteurized, boiled, sterilized and UHT routes",Process regression
+358 Mixed Milk,Pasteurization endpoint or rapid cooling could be missed,2.1.2 / Appendix A / Appendix B / CTR / labelling,"Added process/equivalence, phosphatase and <=4 C gates",Process regression
+358 Mixed Milk,Sterilized and UHT definitions could be conflated,2.1.2 / Appendix A / Appendix B / CTR / labelling,Added exact route and commercial-sterility evidence,Process regression
+358 Mixed Milk,Additives could be allowed in ordinary plain milk,2.1.2 / Appendix A / Appendix B / CTR / labelling,Prohibited additives outside the sterilized phosphate exception,Additive regression
+358 Mixed Milk,Sterilized phosphate exception could be extended to UHT,2.1.2 / Appendix A / Appendix B / CTR / labelling,Kept exception process-specific and evidence-gated,Additive regression
+358 Mixed Milk,Pasteurized process-hygiene sampling could collapse to one result,2.1.2 / Appendix A / Appendix B / CTR / labelling,Implemented Table 2A n/c/m/M evidence,Microbiology regression
+358 Mixed Milk,Salmonella/Listeria plans could be omitted,2.1.2 / Appendix A / Appendix B / CTR / labelling,"Implemented Table 2B n=5,c=0 absence plans",Microbiology regression
+358 Mixed Milk,Sterilized/UHT could be tested against pasteurized counts,2.1.2 / Appendix A / Appendix B / CTR / labelling,Implemented IS 4238 commercial sterility instead,Microbiology regression
+358 Mixed Milk,A pasteurized Appendix B row could be invented for raw milk,2.1.2 / Appendix A / Appendix B / CTR / labelling,Separated raw source-hygiene/risk evidence without copying limits,Microbiology regression
+358 Mixed Milk,Lead or arsenic milk limits could be omitted,2.1.2 / Appendix A / Appendix B / CTR / labelling,Implemented 0.02 and 0.1 mg/kg,Contaminant regression
+358 Mixed Milk,AFM1 could use a powder value,2.1.2 / Appendix A / Appendix B / CTR / labelling,Implemented liquid-milk 0.5 ug/kg,Contaminant regression
+358 Mixed Milk,Melamine could use the infant-formula value,2.1.2 / Appendix A / Appendix B / CTR / labelling,Implemented other-food 2.5 mg/kg,Contaminant regression
+358 Mixed Milk,Species/lot residue matrices could be skipped,2.1.2 / Appendix A / Appendix B / CTR / labelling,Required current pesticide and veterinary-drug routes,Residue regression
+358 Mixed Milk,Prepacked Mixed Milk could receive an unsafe exemption,2.1.2 / Appendix A / Appendix B / CTR / labelling,Required current as-sold nutrition panel,Nutrition regression
+358 Mixed Milk,Non-prepacked milk could lose class/heat declarations,2.1.2 / Appendix A / Appendix B / CTR / labelling,Kept container declarations mandatory,Label regression
+358 Mixed Milk,"Milk allergen, ingredients, dairy logo or raw prefix could be omitted",2.1.2 / Appendix A / Appendix B / CTR / labelling,Added process- and sale-form label gates,Label regression
+358 Mixed Milk,Cold-chain or aseptic pack evidence could be generic,2.1.2 / Appendix A / Appendix B / CTR / labelling,Made packaging/storage process-specific,Packaging regression
+358 Mixed Milk,Draft ultra-pasteurization or future labels could be imposed early,2.1.2 / Appendix A / Appendix B / CTR / labelling,"Separated current, 2024 draft, 2027 and 2028 commencements",Effective-date regression
+358 Mixed Milk,Catalogue completion could imply SKU approval or inflate progress,2.1.2 / Appendix A / Appendix B / CTR / labelling,Kept SKU HOLD and 358/700 unique progress,Release invariant

@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R717 · 23 December 2026 (Product 357 Mixed Masala full catalogue audit)
+R718 · 23 December 2026 (Product 358 Mixed Milk full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R717.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R718.html.gz and open the HTML.
 
-Current status: use PMSV-R717-Unique-Product-Tracker.csv and PMSV-R717-Audit-Full.csv; Product 357 (checkpoint 360) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test717.cjs for regression testing.
+Current status: use PMSV-R718-Unique-Product-Tracker.csv and PMSV-R718-Audit-Full.csv; Product 358 (checkpoint 361) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test718.cjs for regression testing.
 
-Live R717 status: 357/700 distinct audited products (51.00%), 360/703 completed checkpoints, 343 remaining. Next Product 358 Mixed Milk (checkpoint 361). SKU remains NOT APPROVED/HOLD.
+Live R718 status: 358/700 distinct audited products (51.14%), 361/703 completed checkpoints, 342 remaining. Next Product 359 Mixed Millet Flour (checkpoint 362). SKU remains NOT APPROVED/HOLD.
+
+## R718 • Product 358 — Mixed Milk (internal checkpoint 361), FULL CATALOGUE AUDIT COMPLETED
+
+25 gap controls and 50 primary comparisons added. Mixed-species identity, point-of-sale composition, five process routes, sterilized-only additive exception, process-specific microbiology, CTR limits, nutrition/labels, pack/cold chain, methods and effective/draft separation are documented in PMSV-R718-Product-358-Mixed-Milk-Audit.md.
 
 ## R717 • Product 357 — Mixed Masala (internal checkpoint 360), FULL CATALOGUE AUDIT COMPLETED
 
