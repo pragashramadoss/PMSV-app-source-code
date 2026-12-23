@@ -2182,3 +2182,30 @@
 356 Millets,Future July 2027 label rules could be imposed early,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Separated current duties from future consolidated commencement,Effective-date regression
 356 Millets,Catalogue completion could imply claim or SKU approval,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Kept actual evidence and release separately on HOLD,Release invariant
 356 Millets,Progress could count checkpoints as unique products,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Maintained 356/700 unique and 359/703 checkpoint progress,Progress invariant
+357 Mixed Masala,Open placeholder could be mistaken for a full audit,2.9.20 / Appendix A / Appendix B / CTR / labelling,Completed Product 357 while preserving SKU HOLD,Queue invariant
+357 Mixed Masala,Whole and powder requirements could be conflated,2.9.20 / Appendix A / Appendix B / CTR / labelling,Implemented separate form-specific routes,Identity regression
+357 Mixed Masala,Whole extraneous subfractions could pass outside the 5% total,2.9.20 / Appendix A / Appendix B / CTR / labelling,Nested organic and inorganic fractions inside the total,Composition regression
+357 Mixed Masala,"Added colour, mould or infestation could be missed",2.9.20 / Appendix A / Appendix B / CTR / labelling,Added explicit whole-product safety gates,Safety regression
+357 Mixed Masala,Powder class could be selected without its declared spice basis,2.9.20 / Appendix A / Appendix B / CTR / labelling,Tied Class A/B/C to declared and measured spice percentages,Composition regression
+357 Mixed Masala,Class A boundary could be rounded,2.9.20 / Appendix A / Appendix B / CTR / labelling,"Implemented 85%, 0.4%, 12% and 2% exact limits",Composition regression
+357 Mixed Masala,Class B boundary could be rounded,2.9.20 / Appendix A / Appendix B / CTR / labelling,"Implemented 40%, 0.2%, 12% and 2% exact limits",Composition regression
+357 Mixed Masala,Class C boundary could be rounded,2.9.20 / Appendix A / Appendix B / CTR / labelling,"Implemented 25%, 0.1%, 12% and 2% exact limits",Composition regression
+357 Mixed Masala,Measured spice could fall below the label declaration,2.9.20 / Appendix A / Appendix B / CTR / labelling,Added actual >= declared check,Label regression
+357 Mixed Masala,Minimum spice percentage could be omitted,2.9.20 / Appendix A / Appendix B / CTR / labelling,Made it mandatory for powder,Label regression
+357 Mixed Masala,Salt at exactly 5% could trigger the wrong rule,2.9.20 / Appendix A / Appendix B / CTR / labelling,Implemented declaration only when salt is >5%,Label regression
+357 Mixed Masala,Parent FCS 12.2 permissions could be omitted,2.9.20 / Appendix A / Appendix B / CTR / labelling,Implemented hierarchy and nine parent ceilings,Additive regression
+357 Mixed Masala,12.2.1 polysorbate or sulfite ceilings could be missed,2.9.20 / Appendix A / Appendix B / CTR / labelling,Implemented 2000 and 150 mg/kg ceilings,Additive regression
+357 Mixed Masala,A colour permission could be inferred,2.9.20 / Appendix A / Appendix B / CTR / labelling,No colour permission is inferred for Mixed Masala,Additive regression
+357 Mixed Masala,Process hygiene criteria could be used as release criteria,2.9.20 / Appendix A / Appendix B / CTR / labelling,Separated Table 3A process control from Table 3B safety,Microbiology regression
+357 Mixed Masala,Five-unit sampling plan could be collapsed to one result,2.9.20 / Appendix A / Appendix B / CTR / labelling,Implemented n/c/m/M plan evidence,Microbiology regression
+357 Mixed Masala,Salmonella could be treated as numeric count,2.9.20 / Appendix A / Appendix B / CTR / labelling,"Implemented n=5,c=0 absent/25 g",Microbiology regression
+357 Mixed Masala,Lead dry-matter basis could be omitted,2.9.20 / Appendix A / Appendix B / CTR / labelling,Implemented 10 mg/kg dry-matter route,Contaminant regression
+357 Mixed Masala,Arsenic spice limit could be omitted,2.9.20 / Appendix A / Appendix B / CTR / labelling,Implemented 5 mg/kg,Contaminant regression
+357 Mixed Masala,Total aflatoxin and B1 could be conflated,2.9.20 / Appendix A / Appendix B / CTR / labelling,Implemented 30/15 ug/kg and B1<=total,Contaminant regression
+357 Mixed Masala,Composite and ingredient contaminant routes could be ignored,2.9.20 / Appendix A / Appendix B / CTR / labelling,Required exact recipe/article and MRL matrix,Residue regression
+357 Mixed Masala,Nutrition exemption could be granted to sprinkler masala,2.9.20 / Appendix A / Appendix B / CTR / labelling,Direct-consumption/sprinkler form blocks exemption,Nutrition regression
+357 Mixed Masala,Non-spice ingredients could be ignored for exemption,2.9.20 / Appendix A / Appendix B / CTR / labelling,Exemption requires documented genuine spice mixture,Nutrition regression
+357 Mixed Masala,Claims could retain exemption,2.9.20 / Appendix A / Appendix B / CTR / labelling,Claims trigger panel and substantiation,Claim regression
+357 Mixed Masala,Actual allergens could be omitted,2.9.20 / Appendix A / Appendix B / CTR / labelling,Added formula-specific allergen and sulfite checks,Allergen regression
+357 Mixed Masala,Future July 2027 rules could be imposed early,2.9.20 / Appendix A / Appendix B / CTR / labelling,Separated operative and future labelling,Effective-date regression
+357 Mixed Masala,Catalogue completion could imply SKU approval or inflate unique progress,2.9.20 / Appendix A / Appendix B / CTR / labelling,Kept SKU HOLD and 357/700 unique progress,Release invariant

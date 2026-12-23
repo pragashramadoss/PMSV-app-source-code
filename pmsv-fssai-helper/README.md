@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R716 · 23 December 2026 (Product 356 Millets full catalogue audit)
+R717 · 23 December 2026 (Product 357 Mixed Masala full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R716.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R717.html.gz and open the HTML.
 
-Current status: use PMSV-R716-Unique-Product-Tracker.csv and PMSV-R716-Audit-Full.csv; Product 356 (checkpoint 359) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test716.cjs for regression testing.
+Current status: use PMSV-R717-Unique-Product-Tracker.csv and PMSV-R717-Audit-Full.csv; Product 357 (checkpoint 360) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test717.cjs for regression testing.
 
-Live R716 status: 356/700 distinct audited products (50.86%), 359/703 completed checkpoints, 344 remaining. Next Product 357 Mixed Masala (checkpoint 360). SKU remains NOT APPROVED/HOLD.
+Live R717 status: 357/700 distinct audited products (51.00%), 360/703 completed checkpoints, 343 remaining. Next Product 358 Mixed Milk (checkpoint 361). SKU remains NOT APPROVED/HOLD.
+
+## R717 • Product 357 — Mixed Masala (internal checkpoint 360), FULL CATALOGUE AUDIT COMPLETED
+
+27 gap controls and 54 primary comparisons added. Whole and powder routes, Class A/B/C limits, minimum spice and salt labels, Appendix A permissions, Appendix B Tables 3A/3B, CTR limits, conditional nutrition exemption, allergens, methods/effective dates and SKU HOLD are documented in PMSV-R717-Product-357-Mixed-Masala-Audit.md.
 
 ## R716 • Product 356 — Millets (internal checkpoint 359), FULL CATALOGUE AUDIT COMPLETED
 
