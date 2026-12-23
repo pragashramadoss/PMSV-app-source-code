@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R720 · 23 December 2026 (Product 360 Flavoring premix full catalogue audit)
+R721 · 23 December 2026 (Product 361 Food additive premix full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R720.html.gz and open the HTML.
+Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R721.html.gz and open the HTML.
 
-Current status: use PMSV-R720-Unique-Product-Tracker.csv and PMSV-R720-Audit-Full.csv; Product 360 (checkpoint 363) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test720.cjs for regression testing.
+Current status: use PMSV-R721-Unique-Product-Tracker.csv and PMSV-R721-Audit-Full.csv; Product 361 (checkpoint 364) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test721.cjs for regression testing.
 
-Live R720 status: 360/700 distinct audited products (51.43%), 363/703 completed checkpoints, 340 remaining. Next Product 361 Food additive premix (checkpoint 364). SKU remains NOT APPROVED/HOLD.
+Live R721 status: 361/700 distinct audited products (51.57%), 364/703 completed checkpoints, 339 remaining. Next Product 362 Moringa oil (checkpoint 365). SKU remains NOT APPROVED/HOLD.
+
+## R721 • Product 361 — Food additive premix (internal checkpoint 364), FULL CATALOGUE AUDIT COMPLETED
+
+30 gap controls and 52 primary comparisons added. FCS 99.1 intermediary scope, constituent identity/purity, justification/GMP, destination hierarchy, group limits, carriers, carry-over, no-row microbiology, component contaminant routing, nutrition/claim route, special additive labels, pack, methods and release separation are documented in PMSV-R721-Product-361-Food-Additive-Premix-Audit.md.
 
 ## R720 • Product 360 — Flavoring premix (internal checkpoint 363), FULL CATALOGUE AUDIT COMPLETED
 
