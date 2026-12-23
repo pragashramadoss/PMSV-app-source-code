@@ -2158,3 +2158,27 @@
 355 Milk-cereal based complementary food,October 2026 sucrose draft could be applied early,Infant Nutrition Regulation 8 / current horizontal rules,Tracked it as draft and inapplicable to over-six-month product,Draft/effective regression
 355 Milk-cereal based complementary food,Catalogue completion could imply claim or SKU approval,Infant Nutrition Regulation 8 / current horizontal rules,Kept claims and actual commercial evidence separately on HOLD,Release invariant
 355 Milk-cereal based complementary food,Evidence counts could confuse checkpoints and unique products,Infant Nutrition Regulation 8 / current horizontal rules,Maintained 355/700 unique and 358/703 checkpoint progress,Progress invariant
+356 Millets,Open placeholder could be mistaken for a full audit,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Completed Product 356 while preserving SKU HOLD,Queue invariant
+356 Millets,Millet flour or mixed millet flour could be audited under this grain key,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Locked the scope to whole or dehulled grain under 2.4.6(23),Identity regression
+356 Millets,An unlisted cereal or pseudocereal could pass as millet,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Implemented all and only the 15 named millet identities/species,Identity regression
+356 Millets,Whole and dehulled forms could be conflated,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Required the exact state and tied nutrition treatment to it,State regression
+356 Millets,"Poisonous seeds, colour or rodent contamination could be missed",2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Implemented the express statutory prohibitions,Safety regression
+356 Millets,Moisture could be rounded at 13%,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Implemented an unrounded <=13.0% gate,Composition regression
+356 Millets,Extraneous matter sublimits could pass outside the total,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Implemented total plus mineral and animal-origin nested gates,Composition regression
+356 Millets,Other edible grains could be omitted,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Implemented <=2% by mass,Composition regression
+356 Millets,Serious and slight defects could be combined,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Implemented separate <=1% and <=7% mass gates,Composition regression
+356 Millets,Weevilled grains could be tested on the wrong basis,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,"Implemented <=4% by count, distinct from mass limits",Basis regression
+356 Millets,Immature or shrivelled grains could be omitted,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Implemented <=5% by mass,Composition regression
+356 Millets,Uric acid could be omitted or treated as percent,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Implemented <=100 mg/kg,Composition regression
+356 Millets,FCS 6.2 flour additives could be transferred,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Locked FCS 6.1 to no additives permitted,Additive regression
+356 Millets,A processed-grain microbiology plan could be copied to dry grain,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Recorded no named ordinary dry-grain row and required risk evidence,Microbiology non-transfer
+356 Millets,Aflatoxin total and B1 could be omitted,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Implemented <=15 and <=10 ug/kg plus B1<=total,Contaminant regression
+356 Millets,Generic cereal lead/cadmium could be applied to buckwheat,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Made 0.2/0.1 limits conditional on non-buckwheat cereal classification,Contaminant regression
+356 Millets,Pesticide MRLs could be generalized across millet species,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Required exact species/form MRL matrix and process factor,Residue regression
+356 Millets,Species examples could be ignored,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Recorded metalaxyl and paraquat species distinctions,Residue regression
+356 Millets,Whole-grain nutrition exemption could be granted automatically,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,"Required single ingredient, genuinely unprocessed and no claim",Nutrition regression
+356 Millets,Dehulled grain could be treated as unprocessed,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Made an as-sold nutrition panel mandatory for dehulled form,Nutrition regression
+356 Millets,Exact identity/state or storage declarations could be missed,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,"Added label, pack, moisture and infestation controls",Label regression
+356 Millets,Future July 2027 label rules could be imposed early,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Separated current duties from future consolidated commencement,Effective-date regression
+356 Millets,Catalogue completion could imply claim or SKU approval,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Kept actual evidence and release separately on HOLD,Release invariant
+356 Millets,Progress could count checkpoints as unique products,2.4.6(23) / Appendix A / Appendix B / CTR / labelling,Maintained 356/700 unique and 359/703 checkpoint progress,Progress invariant
