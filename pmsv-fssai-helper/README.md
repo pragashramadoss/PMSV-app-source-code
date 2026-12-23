@@ -1,11 +1,15 @@
 # PMSV FSSAI Product Helper
-R721 · 23 December 2026 (Product 361 Food additive premix full catalogue audit)
+R722 · 23 December 2026 (Product 362 Moringa oil full catalogue audit)
 
-Open index.html. The launcher contains the compressed helper. If browser decompression is unavailable, extract PMSV-FSSAI-Product-Helper-R721.html.gz and open the HTML.
+Open index.html. The public branch launcher reconstructs the byte-exact gzip from the versioned `.part-*` files listed in `PMSV-FSSAI-Product-Helper-R722.html.gz.parts.json`, then decompresses it in the browser. The full uncompressed and single-file gzip builds are retained in the verified build/Library workflow. The cumulative comparison and trace logs are stored losslessly as `.csv.gz`; `test722.cjs` expands the compressed full regression suite.
 
-Current status: use PMSV-R721-Unique-Product-Tracker.csv and PMSV-R721-Audit-Full.csv; Product 361 (checkpoint 364) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test721.cjs for regression testing.
+Current status: use PMSV-R722-Unique-Product-Tracker.csv and PMSV-R722-Audit-Full.csv; Product 362 (checkpoint 365) is Full audit completed, with SKU HOLD. Open products remain blocked from unverified nutrition calculations. Earlier history and stable checkpoint mappings are preserved. Run node test722.cjs for regression testing.
 
-Live R721 status: 361/700 distinct audited products (51.57%), 364/703 completed checkpoints, 339 remaining. Next Product 362 Moringa oil (checkpoint 365). SKU remains NOT APPROVED/HOLD.
+Live R722 status: 362/700 distinct audited products (51.71%), 365/703 completed checkpoints, 338 remaining. Next Product 363 Mould Ripened Cheese (checkpoint 366). SKU remains NOT APPROVED/HOLD.
+
+## R722 • Product 362 — Moringa oil (internal checkpoint 365), FULL CATALOGUE AUDIT COMPLETED
+
+30 gap controls and 50 primary comparisons added. Expressed Moringa oleifera identity, separate refined route, five strict composition boundaries, Argemone/free-from gates, additive non-transfer, no-row microbiology, effective contaminants, nutrition, labels, pack, methods and release separation are documented in PMSV-R722-Product-362-Moringa-Oil-Audit.md.
 
 ## R721 • Product 361 — Food additive premix (internal checkpoint 364), FULL CATALOGUE AUDIT COMPLETED
 

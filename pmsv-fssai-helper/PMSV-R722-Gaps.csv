@@ -2321,3 +2321,33 @@
 361 Food additive premix,"Names, order, limited quantities or FOR USE IN FOOD could be absent",FCS 99.1 / Chapter 3 / Appendix A / Appendix B / CTR / L&D,Implemented all special additive-package declarations,Label regression
 361 Food additive premix,"Non-retail documents, allergens or veg status could be missed",FCS 99.1 / Chapter 3 / Appendix A / Appendix B / CTR / L&D,Required current B2B route and formula-specific declarations,Label regression
 361 Food additive premix,Catalogue completion could imply SKU approval or inflate progress,FCS 99.1 / Chapter 3 / Appendix A / Appendix B / CTR / L&D,Kept SKU HOLD and 361/700 unique progress,Release invariant
+362 Moringa oil,Open placeholder and 34 historical links could be mistaken for a full audit,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Completed a fresh Product 362 audit; historical links were not accepted as completion,Queue invariant
+362 Moringa oil,Expressed Moringa oil could be conflated with Refined Moringa oil,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Separated Product 362 2.2.1(32) from the later 2.2.1(16)(xxxviii) product,Identity regression
+362 Moringa oil,A solvent-extracted oil could be released under the expressed-oil identity,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Blocked non-expressed routes; refined Moringa remains at its separate checkpoint,Process regression
+362 Moringa oil,Botanical source could be generic or wrong,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required clean and sound Moringa oleifera seed evidence,Identity regression
+362 Moringa oil,Clarity and rancidity could be omitted,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required clear oil free from rancidity,Sensory regression
+362 Moringa oil,Suspended or foreign matter could be accepted,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required absence of suspended and other foreign matter,Quality regression
+362 Moringa oil,Separated water could be accepted,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required absence of separated water,Quality regression
+362 Moringa oil,Added colour or flavour could be hidden,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required absence of added colouring and flavouring substance,Identity regression
+362 Moringa oil,Mineral oil could be omitted from the absence gate,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required mineral-oil absence evidence,Safety regression
+362 Moringa oil,RI lower boundary could be rounded away,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented inclusive 1.4520 lower boundary at 40 C,Numeric regression
+362 Moringa oil,RI upper boundary could be rounded away,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented inclusive 1.4680 upper boundary at 40 C,Numeric regression
+362 Moringa oil,Saponification range could be miscopied,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented inclusive 167-192 range,Numeric regression
+362 Moringa oil,Iodine range could be miscopied,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented inclusive 65-70 range,Numeric regression
+362 Moringa oil,Unsaponifiable matter maximum could be lost,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented <=1.5% by mass,Numeric regression
+362 Moringa oil,Acid value maximum could be confused with refined oil,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented <=6.0 for expressed Product 362; did not import refined <=0.6,Numeric regression
+362 Moringa oil,Argemone testing could be omitted,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required a negative Argemone oil test,Safety regression
+362 Moringa oil,A fatty-acid profile could be invented from another oil,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Recorded that no Moringa-specific profile row was found in this standard,Non-transfer regression
+362 Moringa oil,A proposal for other minor seed oils could be treated as operative,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Kept unrelated draft no-additive language out of Product 362,Effective-date regression
+362 Moringa oil,Additives could be assumed permitted by product name,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,"Required exact current Appendix A/FSSR category, additive, note and limit evidence",Additive regression
+362 Moringa oil,A named Appendix B row could be invented,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Recorded no named numerical Moringa-oil row,Microbiology regression
+362 Moringa oil,No named row could be interpreted as no controls,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required Schedule 4 risk-based microbiology and FSMS evidence,Microbiology regression
+362 Moringa oil,Lead limit could be missed,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented <=0.1 mg/kg for edible vegetable oils including other oils,Contaminant regression
+362 Moringa oil,Effective oil aflatoxin amendment could be missed,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented total aflatoxins <=15 ug/kg from 1 December 2026,Contaminant regression
+362 Moringa oil,AFB1 could be omitted or merged with total,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented separate AFB1 <=10 ug/kg,Contaminant regression
+362 Moringa oil,Generic arsenic or residue values could be invented,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required exact current article/crop mapping and fit-for-purpose matrix,Residue regression
+362 Moringa oil,Melamine other-food route could be omitted,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Implemented <=2.5 mg/kg,Contaminant regression
+362 Moringa oil,Nutrition panel could be omitted for prepacked edible oil,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required current nutrition declaration including saturated and trans fat,Nutrition regression
+362 Moringa oil,"Cold-pressed, virgin or health claims could be accepted without evidence",2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required process truth and claim eligibility/substantiation,Claim regression
+362 Moringa oil,"Oxidation, migration, storage and shelf-life evidence could be omitted",2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Required compatible protective pack and validated shelf life,Packaging regression
+362 Moringa oil,Catalogue completion could imply SKU approval or inflate progress,2.2.1(32) / Appendix A/B / CTR / L&D / Schedule 4,Kept SKU HOLD and 362/700 unique progress,Release invariant
