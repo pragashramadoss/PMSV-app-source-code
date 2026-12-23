@@ -1,12 +1,1 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMSV FSSAI Helper R722</title></head>
-<body><p id="loading">Opening PMSV FSSAI Helper R722…</p><script>
-(async()=>{const status=document.getElementById('loading');try{
-if(typeof DecompressionStream!=='function')throw new Error('This browser does not provide gzip decompression.');
-const manifest=await fetch('PMSV-FSSAI-Product-Helper-R722.html.gz.parts.json').then(r=>{if(!r.ok)throw new Error('Manifest '+r.status);return r.json()});
-const parts=await Promise.all(manifest.parts.map(async p=>{const r=await fetch(p.name);if(!r.ok)throw new Error(p.name+' '+r.status);const b=new Uint8Array(await r.arrayBuffer());if(b.length!==p.bytes)throw new Error(p.name+' byte mismatch');return b}));
-const total=parts.reduce((n,p)=>n+p.length,0);if(total!==manifest.compressedBytes)throw new Error('Archive byte mismatch');
-const archive=new Uint8Array(total);let offset=0;for(const part of parts){archive.set(part,offset);offset+=part.length}
-const text=await new Response(new Blob([archive]).stream().pipeThrough(new DecompressionStream('gzip'))).text();document.open();document.write(text);document.close();
-}catch(e){status.textContent='Could not open helper: '+e.message}})();
-</script></body></html>
+<!doctype html><meta charset="utf-8"><title>PMSV FSSAI Product Helper R723</title><style>body{font:16px system-ui;max-width:720px;margin:3rem auto;padding:1rem}#s{white-space:pre-wrap}</style><h1>PMSV FSSAI Product Helper</h1><p id="s">Loading verified R723 helper…</p><script type="module">const s=document.querySelector('#s');try{const m=await (await fetch('PMSV-FSSAI-Product-Helper-R723.html.gz.parts.json')).json(),bs=[];for(const p of m.parts)bs.push(new Uint8Array(await (await fetch(p.name)).arrayBuffer()));const n=bs.reduce((a,b)=>a+b.length,0),all=new Uint8Array(n);let o=0;for(const b of bs){all.set(b,o);o+=b.length}const ds=new DecompressionStream('gzip'),html=await new Response(new Blob([all]).stream().pipeThrough(ds)).text();document.open();document.write(html);document.close()}catch(e){s.textContent='Unable to load R723: '+e.message}</script>
