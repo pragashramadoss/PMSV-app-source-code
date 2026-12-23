@@ -9,7 +9,7 @@ Live R724 status: 364/700 distinct audited products (52.00%), 367/703 completed 
 
 ## R724 • Product 364 — Mozzarella Cheese (internal checkpoint 367), FULL CATALOGUE AUDIT COMPLETED
 
-47 gap controls and 81 primary comparisons added. The named unripened pasta-filata identity, seven FDM bands, low-/high-moisture dry-matter minima, mandatory designation qualifiers, exact Appendix A 1.6.1 scopes and notes, Appendix B row 11, effective CTR review, labels, packaging, methods and SKU HOLD are documented in PMSV-R724-Product-364-Mozzarella-Cheese-Audit.md.
+47 gap controls and 81 primary comparisons added. The named unripened pasta-filata identity, six FDM bands per low-/high-moisture route with route-specific dry-matter minima, mandatory designation qualifiers, exact Appendix A 1.6.1 scopes and notes, Appendix B row 11, effective CTR review, labels, packaging, methods and SKU HOLD are documented in PMSV-R724-Product-364-Mozzarella-Cheese-Audit.md.
 
 ## R723 • Product 363 — Mould Ripened Cheese (internal checkpoint 366), FULL CATALOGUE AUDIT COMPLETED
 
