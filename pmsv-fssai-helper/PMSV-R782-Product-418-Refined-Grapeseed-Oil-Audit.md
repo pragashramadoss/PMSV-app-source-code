@@ -1,0 +1,75 @@
+# Product 418 — Refined Grapeseed Oil
+
+26 December 2026 IST
+
+**Full catalogue audit completed (internal checkpoint 421). Actual SKU release remains HOLD.**
+
+Added refined-oil identity and process, exact source-oil analytical and GC fatty-acid column limits, refined acid/moisture/PV/TFA, applicable solvent and additive limits and combined groups, CTR/residues, nutrition and claim basis, packaging and explicit evidence HOLD.
+
+Ch2.2 version 5 (01.08.2025), source clause 31, refined parent 16, operative 2.2.7 GC and 2.2.8 PV. Appendix A v3 exact FCS 2.1.2 (no unrestricted Table GMP), contaminants IX (03.02.2026) and final amendment applicable 1 Dec 2026, Labelling and Display IX: distinguish provisions with deferred applicability from current label. 
+
+| Parameter | Decision | Basis | Official source |
+|---|---|---|---|
+| Identity | Clean and sound grape seeds (Vitis vinifera), expression or solvent extraction followed by refining. | evidence | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=31) |
+| Refining | Expression or authorized solvent extraction; alkali/physical/miscella refining with food-grade solvent, phosphoric/citric acid or food-grade enzyme degumming, adsorbent earth/activated carbon bleaching and steam deodorization. No other chemical agent. Named source oil, clear and free from rancidity, adulterants, foreign material, separated water, added colouring/flavour and mineral oil; argemone negative. | evidence | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=17) |
+| Refractive index at 40°C | 1.467–1.477 inclusive; source oil standard applies to refined source unless refined parent overrides. | as indicated | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=31) |
+| Saponification value mg KOH/g | 188–194 inclusive; source oil standard applies to refined source unless refined parent overrides. | as indicated | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=31) |
+| Iodine value | 128–150 inclusive; source oil standard applies to refined source unless refined parent overrides. | as indicated | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=31) |
+| Unsaponifiable matter % | 0–2 inclusive; source oil standard applies to refined source unless refined parent overrides. | as indicated | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=31) |
+| Acid value mg KOH/g | 0–0.6 inclusive; refined parent controls acid and moisture, PV from 2.2.8, TFA from 2.2.1(16). | as indicated | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=17) |
+| Moisture % w/w | 0–0.1 inclusive; refined parent controls acid and moisture, PV from 2.2.8, TFA from 2.2.1(16). | as indicated | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=17) |
+| Peroxide value meq active oxygen/kg | 0–10 inclusive; refined parent controls acid and moisture, PV from 2.2.8, TFA from 2.2.1(16). | as indicated | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=57) |
+| Trans fatty acids % w/w of oil | 0–2 inclusive; refined parent controls acid and moisture, PV from 2.2.8, TFA from 2.2.1(16). | as indicated | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=17) |
+| GC basis | 2.2.7 measured % total fatty acids; exactly printed column, numeric range inclusive; ND means ≤0.05% when printed; dash does not imply zero. Do not directly equate with nutrition mass basis. | evidence | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=54) |
+| GC C14_0 | 0–0.3% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C16_0 | 5.5–11% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C16_1 | 0–1.2% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C17_0 | 0–0.2% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C17_1 | 0–0.1% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C18_0 | 3–6.5% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C18_1 | 12–28% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C18_2 | 58–78% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C18_3 | 0–1% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C20_0 | 0–1% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C20_1 | 0–0.3% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C22_0 | 0–0.5% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C22_1 | 0–0.3% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| GC C24_0 | 0–0.4% of total fatty acids. | % total FA | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=55) |
+| Solvent route | Solvent extracted: residual hexane ≤5 mg/kg; expressed route free of solvent residues; require documented ND and validated method. | evidence | [Source](https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_2_Fats_oils%20and%20fat%20emulsions.pdf#page=31) |
+| Processing aids | Exact authorized processing aid, food-grade specification, purpose, maximum and residues; no unrestricted chemical agents; heptane ≤1 mg/kg on authorized vegetable oil use route. | evidence | [Source](https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Appendix%20C%282%29.pdf) |
+| Additive group | FCS 2.1.2 excludes unrestricted GMP; BHA/BHT/TBHQ/propyl gallate together ≤200 mg/kg fat basis; 472c/338 combined ≤100 mg/kg conservative same-group interpretation. | evidence | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 320 BHA | ≤200 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 321 BHT | ≤200 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 319 TBHQ | ≤200 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 310 propyl gallate | ≤200 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| Ascorbyl esters | ≤500 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 314 guaiac resin | ≤1000 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 384 isopropyl citrate mixture | ≤200 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 472c citric fatty acid esters of glycerol | ≤100 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 338 phosphoric acid | ≤100 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 900a polydimethylsiloxane | ≤10 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 472e DATEM | ≤10000 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| 477 propylene glycol esters | ≤10000 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| Thiodipropionates as acid | ≤200 mg/kg, exact FCS 2.1.2 row and notes, fat basis where specified; technical need, identity and purity. | mg/kg | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| GMP scope | Exact listed 322(i),(ii), 300, tocopherols, 330/334 subject to notes15/277, 331(i), 484. No general GMP transfer. 472b/471/475 restricted bakery shortening/interesterified baking by note408; polysorbates note102 baking fat emulsions; added colouring/flavour prohibited by vertical standard. Verify exact INS, purpose and carryover. | evidence | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf) |
+| Lead mg/kg | ≤0.1; exact named oil or applicable other foods row, verify sample matrix. | mg/kg | [Source](https://fssai.gov.in/upload/uploadfiles/files/Comp_Contaminants_Regulations_03_02_2026_IX.pdf) |
+| Copper mg/kg | ≤30; exact named oil or applicable other foods row, verify sample matrix. | mg/kg | [Source](https://fssai.gov.in/upload/uploadfiles/files/Comp_Contaminants_Regulations_03_02_2026_IX.pdf) |
+| Tin mg/kg | ≤250; exact named oil or applicable other foods row, verify sample matrix. | mg/kg | [Source](https://fssai.gov.in/upload/uploadfiles/files/Comp_Contaminants_Regulations_03_02_2026_IX.pdf) |
+| Cadmium mg/kg | ≤1.5; exact named oil or applicable other foods row, verify sample matrix. | mg/kg | [Source](https://fssai.gov.in/upload/uploadfiles/files/Comp_Contaminants_Regulations_03_02_2026_IX.pdf) |
+| Mercury mg/kg | ≤1; exact named oil or applicable other foods row, verify sample matrix. | mg/kg | [Source](https://fssai.gov.in/upload/uploadfiles/files/Comp_Contaminants_Regulations_03_02_2026_IX.pdf) |
+| Methylmercury as Hg mg/kg | ≤0.25; exact named oil or applicable other foods row, verify sample matrix. | mg/kg | [Source](https://fssai.gov.in/upload/uploadfiles/files/Comp_Contaminants_Regulations_03_02_2026_IX.pdf) |
+| Melamine mg/kg | ≤2.5; exact named oil or applicable other foods row, verify sample matrix. | mg/kg | [Source](https://fssai.gov.in/upload/uploadfiles/files/Comp_Contaminants_Regulations_03_02_2026_IX.pdf) |
+| Arsenic mg/kg | ≤0.1; exact named oil or applicable other foods row, verify sample matrix. | mg/kg | [Source](https://fssai.gov.in/upload/uploadfiles/files/Comp_Contaminants_Regulations_03_02_2026_IX.pdf) |
+| Aflatoxins | Final oil total aflatoxins ≤15 µg/kg, B1 ≤10 µg/kg, B1≤total. Effective 1 Dec 2026. | µg/kg | [Source](https://www.fssai.gov.in/docs/food-law/regulations/amendments/contaminants-toxins/272840.pdf) |
+| Pesticides | Edible oils phenthoate 0.01 mg/kg, refined oil trichlorfon 0.05 mg/kg. Check current complete ingredient/commodity residue matrix, residue definitions, process and evidence separately; no default transfer. | mg/kg | [Source](https://fssai.gov.in/upload/uploadfiles/files/Comp_Contaminants_Regulations_03_02_2026_IX.pdf) |
+| Microbiology | No fabricated numeric Appendix B oil sampling plan. Schedule 4 controls, actual hazard assessment, hygiene/storage and shelf life. | evidence | [Source](https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Appendix%20B%281%29.pdf) |
+| Nutrition | Present fat, SFA, TFA, MUFA/PUFA/omega-3/omega-6 with legally applicable declarations and serving/RDA; actual mass/volume and density; small-pack exception does not waive oil-specific declarations where applicable. | evidence | [Source](https://fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf) |
+| Claims | 2022 final Gazette Schedule I trans fat free edible oil 1 g per 100g/100mL; retain conservative strict-below interpretation; saturated low/free, high unsaturated and other claims only on documented eligibility; no exaggerated refined claims or misleading virgin/cold-pressed representation. | evidence | [Source](https://www.fssai.gov.in/upload/notifications/2022/12/63998e33c2ad6Gazette_Notification_Amendment_14_12_2022.pdf#page=12) |
+| Labelling/pack | Name and source vegetable oil; exact formula and mandatory declarations, veg status, current artwork, food-contact material and pack integrity/oxidation/shelf life. | evidence | [Source](https://fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf) |
+| Analytical method | Official oils and fats manual; verify exact GC preparation, temperature, matrix, units, LOQ and unrounded values. | evidence | [Source](https://www.fssai.gov.in/upload/uploadfiles/files/RevisedI%20Manual%20on%20Oils%20and%20Fats%20-upload_compressed.pdf) |
+
+## SKU evidence
+
+SKU release HOLD pending actual identity, source lot, refining route, solvent/processing aid dossier, GC/COA and contaminant/residue results, all additive permissions and quantities, Schedule 4 controls, nutritional composition and claim substantiation, approval of current package/artwork and shelf life.
+
+Next eligible Product 419 — Refined Moringa oil (internal checkpoint 422).
