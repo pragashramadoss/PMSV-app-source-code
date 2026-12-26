@@ -1,0 +1,24 @@
+# Product 482 — Tea (internal checkpoint 485): partial evidence review
+
+**Open, not Full audit completed. Actual SKU release: HOLD / NOT APPROVED.** 
+Reviewed in the hourly run initiated 26 December 2026 IST against full audit register R845, base `ca30aa31837d0dc91bdaf7d2a375e2f6724cdc83`. No catalogue status or completion totals changed, and no exception disposition authorized for this product.
+
+## Verified regulatory evidence for next implementation
+- FPSFA Chapter 2.10 v3, 07-05-2025, §2.10.1(1): black or oolong tea, exclusively derived from Camellia sinensis leaves, buds and tender stems, clean and characteristic, no added colour or extraneous matter. Natural botanical flavour obtained by physical processing is explicitly allowed for packaged tea subject to compliant tea base, declarations and Tea Board registration prior to marketing. Pectinase processing aid maximum 0.2% during manufacture.
+- On oven-dried material (103 ± 2 °C), total ash 4–8% m/m; water-soluble ash at least 45% of total ash (not whole tea); soluble ash alkalinity 1–3% m/m as KOH; acid-insoluble ash ≤1%; water extract ≥32%; crude fibre ≤16.5%. Iron filings ≤125 mg/kg under amendment 83, effective 1 May 2025. Do not use older 250/300 mg/kg tolerance values in the statutory limit. Check official FSSAI 04A.021:2023 rev 1.0, 2 April 2024, five-replicate procedure separately from its outdated acceptance table.
+- FSSAI order dated 24 Dec 2025, RCD-02004/7/2025-Regulatory-FSSAI: the term Tea is reserved for the relevant Camellia-derived products; unrelated herbal blends may require a proprietary or non-specified-food route. Tea Board FAQ identifies black/oolong, Kangra, green and instant solid tea as distinct flavoured tea registration routes.
+- Label and nutrition: tea exemption is conditional on absence of other added ingredients except flavourings not modifying nutritional value. For any other legally qualifying preparation, check actual nutrition and declaration requirements; do not derive as-sold leaf nutrition from an assumed brew. Obtain current applicable L&D rules (including operative vs future provisions), pack, claims and SKU documentation.
+
+## New material issue: horizontal additive category versus standardized dry tea
+Appendix A v3 (01-08-2025) category 14.1.5 includes hot tea beverages and mixes/concentrates. Table 14 has different scope notes for individual entries, including Note 160 limiting applicable entries to RTD and RTD premixes. The July 2025 final amendment removes Note 160 **for steviol glycosides only**, effective 1 February 2026; 200 mg/kg and Note 26 (steviol equivalents) remain. Do not carry forward an obsolete blanket Note 160 restriction. Table 14 also includes polyols at GMP without Note 160. Sucralose, for example, remains subject to Note 160. The category description and group maximum alone do not establish that a dry leaf tea can contain these additives while retaining standardized identity.
+
+Neither the 2025 Gazette amendment nor the 24 Dec 2025 identity order expressly resolves whether steviol glycosides or the unrestricted category polyols may be incorporated directly in the **dry standardized black/oolong tea leaves** under §2.10.1(1), as distinct from mixes or the prepared beverage. Confirm exact scope with an operative authoritative interpretation, including Note 26 basis and other Table 14 rows. Preserve the vertical botanical identity and colour prohibition; no automatic dry-leaf authorization, no invented absolute prohibition, no blanket GMP. This is a catalogue-rule issue, not solely missing SKU evidence. The product is left open. Continue the next run with this question, complete CTR exact current tea pesticide panel, Appendix B and packaging/labelling/claims, and implement/test actual code before closure. Do not proceed to untouched Product 483 before resolving Product 482.
+
+## Official references checked
+1. FSSAI Chapter 2.10 v3 §2.10.1(1), p1–2: https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_10_BEVERAGES_Other_than_Dairy_and_Fruits_Vegetables_based.pdf#page=1
+2. 2 April 2024 analytical-method revision order: https://fssai.gov.in/upload/uploadfiles/files/Order%20dated%2002_04_2024%20regarding%20revision%20of%20method%20for%20determnation%20of%20Iron%20filings%20in%20Tea.pdf
+3. FSSAI Appendix A v3 pp60–61 and 310, FCS 14.1.5: https://fssai.gov.in/upload/uploadfiles/files/Appendix%20A%284%29.pdf
+4. Official Gazette final amendment July 2025, paragraph 6, p15: https://www.fssai.gov.in/upload/notifications/2025/07/6879d8af12522Palm%20Oil_FPSFA_Notification.pdf#page=15
+5. FSSAI identity/naming order 24 Dec 2025: https://fssai.gov.in/upload/advisories/2025/12/694c01c199e30Orldler%20dated%2024%20Dec%2025.pdf#page=1
+6. Tea Board registration FAQ: https://onlineapps.teaboard.gov.in/FAQ.aspx
+7. Current compendium index, Gazette precedence: https://fssai.gov.in/food-law/regulations/compendium/food-products-standards
