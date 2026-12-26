@@ -1,0 +1,17 @@
+# Product 401 — Preterm infant milk substitute
+
+**Catalogue audit Open (internal checkpoint 404); SKU HOLD.** Evidence update 26 December 2026 IST. Prior R761 report retained; 74 cumulative comparisons/evidence rows.
+
+## New operative evidence and implementation
+
+- [2020 Gazette, page 41, Reg 3(14)](https://www.fssai.gov.in/docs/food-law/notice-comment/5fd719575c4d5Gazette_Notification_Food_Infant_14_12_2020.pdf#page=41) explicitly establishes the FBO nutritional composition assessment basis (per 100 g or per 100 kcal where specified). [Compendium V2, page 4](https://www.fssai.gov.in/upload/uploadfiles/files/Comp_IFR_VERSION-II_04_01_2024.pdf#page=4) retains this provision. The named product table specifies per 100 kcal. The app now emits an independent aggregate composition verdict based on all 37 finite analytical nutrient checks, matched sample/energy basis and inclusive statutory boundaries. The analytical verdict is not a daily-intake, label or SKU release verdict.
+- [2021 corrigendum](https://stg-old.fssai.gov.in/upload/notifications/2021/04/606ae9ee15c2bCorrigenda_Gazette_Notification_Food_Infant_05_04_2021.pdf#page=2) and [Compendium V2, pages 32–33](https://www.fssai.gov.in/upload/uploadfiles/files/Comp_IFR_VERSION-II_04_01_2024.pdf#page=33) preserve the 100–350 IU/100 kcal vitamin D composition range and 800–1,000 IU/kg/day printed daily entry. Under literal formula-only interval arithmetic the upper end is 455 IU/kg/day; no overlap with the printed daily range. The diagnostic exposes the fixed statutory conflict without calculating clinical intake, adjustment or a dose. Regulation 3(14) establishes the composition basis, but does not expressly exempt the §13 daily column or decide whether it is a separate clinical reference, an erroneous unit, or an additional legal requirement. Do not treat this as an official interpretation of §13.
+- [Health Canada technical guidance, Appendix 1 and footnote f](https://www.canada.ca/en/health-canada/services/food-nutrition/legislation-guidelines/guidance-documents/infant-formula-human-milk-fortifier/scientific-evidence-requirements-nutritional-adequacy-preterm-infant-formula-human-milk-fortifiers.html) documents separate daily recommendations independent of body weight and energy intake and a per-100-kcal composition comparator. Several numbers coincide with the FSSAI table. This is non-Indian context, not an adopted FSSAI interpretation. It supports asking about the unit/scope, not changing the printed legal values.
+
+## Outstanding decision and release gates
+
+The catalogue remains Open under the express Product 401 exception, not counted as audited. No official clarification resolving the daily column was located. Obtain a written determination specifically on §13(1), serial 33, column 4 and its relationship with Reg 3(14) and the corrigendum. Keep all previously verified composition, regulatory, additive, label, hygiene, contaminant and packaging rules and actual SKU evidence separate. No automatic approval or clinical recommendation. Product 402 remains separately Open.
+
+## Regression
+
+Independent aggregate composition result passes only when all named nutrient comparisons and basis pass; missing/invalid data, boundary excursions and zero-energy normalization fail. The statutory interval diagnostic is disjoint; the daily basis gate is false regardless of composition result and the catalogue and SKU retain Open/HOLD. Earlier test and history files retained.
