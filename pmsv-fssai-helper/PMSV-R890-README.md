@@ -1,9 +1,9 @@
 # PMSV FSSAI Product Helper
-R890 · 30 December 2026
+R889 · 29 December 2026
 
-Open index.html or run node test890.cjs.
+Open index.html or run node test889.cjs.
 
-510/698 fully audited; 10 exception-closed; 520 reviewed; 178 open working queue; 188 not fully audited including exceptions; 703 numbered checkpoints. Product 522 — Wheat Flour (Atta) and Resultant Wheat Flour (checkpoint 525) completed; next Product 523 — Whey Cheese (checkpoint 526).
+509/698 fully audited; 10 exception-closed; 519 reviewed; 179 open working queue; 189 not fully audited including exceptions; 703 numbered checkpoints. Product 521 — Wheat Bran (checkpoint 524) completed; next Product 522 — Wheat Flour (Atta) and Resultant Wheat Flour (checkpoint 525).
 
 ## R889 — Product 521 — Wheat Bran (checkpoint 524)
 
