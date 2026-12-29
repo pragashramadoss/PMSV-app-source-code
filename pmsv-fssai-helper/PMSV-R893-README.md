@@ -1,6 +1,6 @@
-# PMSV-R892 — Full FSSAI Catalogue Audit
+# PMSV-R893 — Full FSSAI Catalogue Audit
 
-## Product 524 — Whey Cheese (internal checkpoint 527)
+## Product 525 — Whey Powder (internal checkpoint 528)
 
 Completed as a verified Full catalogue audit, not an exception, on 30 December 2026 IST.
 
