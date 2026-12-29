@@ -1,0 +1,10 @@
+# Product 522 — Wheat Flour (Atta) and Resultant Wheat Flour (Resultant Atta)
+Internal checkpoint 525 | R890 | 30 December 2026 IST
+
+**Full catalogue audit completed. Actual SKU release: NOT APPROVED / HOLD.**
+
+Current FSSAI Chapter 2.4 Version 4 (07.05.2025), section 2.4.1, defines Wheat Flour (Atta) as obtained exclusively by milling or grinding clean wheat and Resultant Atta as blended roller-mill fractions after semolina or maida separation. Both must be free from abnormal flavours/odours, living insects and filth. The current eight-limit table is moisture <=14.0%, total ash <=2.0% dry basis, ash insoluble in dilute HCl <=0.15% dry basis, gluten >=6.0% dry basis, alcoholic acidity <=0.18% as H2SO4, crude fibre <=2.5% dry basis, granularity >=98% through 500 micron (35 mesh) where direct consumption, and uric acid <=100 mg/kg. The granularity intermediate-product note and 2023 amendment reconciliation were retained. [Official FSSR Chapter 2.4](https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_4_Cereals_and_Cereal_products.pdf#page=2)
+
+Verified route: Atta/Resultant Atta identity, eight composition limits, Amendment 82 reconciliation, Appendix A additives, contaminants/toxins/residues, Appendix B microbiology, Schedule 4 hygiene, nutrition, wheat/gluten allergen, Labelling and Display Regulations, packaging, methods and claims. SKU evidence remains required: exact Atta/Resultant Atta route and wheat source; validated moisture, total ash, acid-insoluble ash, gluten, alcoholic acidity, crude fibre, granularity and uric acid; exact Appendix A permissions; contaminant/toxin/residue matrix; Appendix B microbiology; Schedule 4 hygiene; nutrition, wheat/gluten allergen, packaging, artwork and claims. Granularity is conditional only for an independently documented intermediate product not meant for direct consumption. Catalogue closure does not approve a SKU.
+
+**Progress:** 510/698 fully audited; 10 exception-closed; 520 reviewed; 178 open working queue; 188 not fully audited including exceptions; 703 numbered checkpoints. Next eligible Product 523 — Whey Cheese (checkpoint 526).
