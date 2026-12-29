@@ -1,9 +1,13 @@
 # PMSV FSSAI Product Helper
-R884a · 29 December 2026
+R889 · 29 December 2026
 
-Open index.html or run node test884a.cjs.
+Open index.html or run node test889.cjs.
 
-504/698 fully audited; 10 exception-closed; 514 reviewed; 184 open working queue; 194 not fully audited including exceptions; 703 numbered checkpoints. Next Product 517 — Vodka (checkpoint 520).
+509/698 fully audited; 10 exception-closed; 519 reviewed; 179 open working queue; 189 not fully audited including exceptions; 703 numbered checkpoints. Product 521 — Wheat Bran (checkpoint 524) completed; next Product 522 — Wheat Flour (Atta) and Resultant Wheat Flour (checkpoint 525).
+
+## R889 — Product 521 — Wheat Bran (checkpoint 524)
+
+Verified Full catalogue audit, not an exception. Current FSSR Chapter 2.4 Version 4 (07.05.2025), section 2.4.29: moisture <=12.5% m/m; crude protein >=9.0% dry basis; crude fibre <=12.0%; acid-insoluble ash <=0.25% dry basis; acid value <=6; wheat-bran identity, hygiene, contaminants, microbiology, nutrition, allergen, labelling, packaging, methods and claims gates verified. SKU remains NOT APPROVED / HOLD pending product, laboratory, packaging, artwork and claims evidence.
 
 ## R884a — Product 516 — Vinegar closed with exception
 
