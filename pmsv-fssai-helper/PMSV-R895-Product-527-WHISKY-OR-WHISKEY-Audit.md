@@ -1,10 +1,12 @@
 # Product 527 — Whisky or Whiskey
-Internal checkpoint 530 | R895 | 29 December 2026 IST
+Internal checkpoint 530 | R895 | 30 December 2026 IST
 
 **Full catalogue audit completed. Actual SKU release: NOT APPROVED / HOLD.**
 
-Current FSSAI Chapter 2.4 Version 4 (07.05.2025), section 2.4.29, defines wheat bran as the outer layer of the grain comprising combined pericarp and aleurone; adhering endosperm may remain. The product must be light brown and free from musty/stale odour, sourness, lumps, dirt, extraneous matter, fungus and insect infestation. Limits are moisture <=12.5%, crude protein >=9.0% dry basis, crude fibre <=12.0%, acid-insoluble ash <=0.25% dry basis and acid value <=6. [Official FSSR Chapter 2.4](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Alcoholic_Beverages_V_04_12_2025.pdf)
+FSSAI Alcoholic Beverages Regulations Version V (04.12.2025), section 2.8, defines whisky as an alcoholic beverage made by distilling fermented malted cereal grains or using neutral/rectified grain spirit or neutral agricultural spirit. Malt/grain, single malt, single grain and blended malt/grain variants were separately reconciled.
 
-Verified route: whisky identity, Appendix A additives, contaminants/toxins/residues, Appendix B microbiology, Schedule 4 hygiene, nutrition, wheat/gluten allergen, Labelling and Display Regulations, packaging, methods and claims. SKU evidence remains required: exact whisky variant and grain/malt/distillery route; ABV and Table 1 analytical results; agricultural-origin spirit and IS 10500 water evidence; permitted additives/processing aids; contaminants/metals; Appendix B microbiology; Schedule 4 hygiene; statutory warning, energy-only nutrition, packaging and claims. Catalogue closure does not approve a SKU.
+Ordinary Whisky Table 1 limits: ABV 36–50% v/v at 20°C; residue on evaporation <=2.0% m/v; volatile acids <=50; higher alcohols <=750; methanol <=30; total esters <=200; furfural <=12; aldehydes <=50 g/100 L absolute alcohol; As/Cd/Cu/Pb/Hg <=0.25/0.01/5/0.2/0.25 mg/L.
+
+General Part 1 controls, effective amendments, agricultural-origin spirit, IS 10500 dilution water, additive/processing-aid permissions, prohibited substances, age/maturation, Appendix B, Schedule 4, Labelling and Display, packaging, methods and energy-only nutrition route were recorded. SKU evidence remains required for the exact variant, batch, laboratory, water, additives, contaminants, microbiology, hygiene, warning, packaging, artwork and claims. Catalogue closure does not approve a SKU.
 
 **Progress:** 515/698 fully audited; 10 exception-closed; 525 reviewed; 173 open working queue; 183 not fully audited including exceptions; 703 numbered checkpoints. Next eligible Product 528 — White wine (checkpoint 531).
