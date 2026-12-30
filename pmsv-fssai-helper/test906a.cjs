@@ -1,0 +1,1 @@
+const fs=require('fs'),zlib=require('zlib');eval(zlib.gunzipSync(fs.readFileSync('test906a-full.cjs.gz')).toString());
